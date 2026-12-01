@@ -13,7 +13,7 @@ the 40 board spaces and compares two "jail" strategies.
 | Role | Team Member |
 |---|---|
 | Communications Lead | TBD |
-| Implementation Lead | TBD |
+| Implementation Lead | Addie |
 | Verification Lead | TBD |
 
 ## 3. Project Scope
