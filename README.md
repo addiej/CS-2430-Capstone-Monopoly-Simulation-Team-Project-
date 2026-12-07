@@ -4,6 +4,9 @@
 
 CS 2430 – Discrete Structures  
 Fall 2026 – Programming Project 4
+Dylan Parry
+Addie Hurst
+Anupa Dulal
 
 ## Project Description
 
