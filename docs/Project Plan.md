@@ -1,39 +1,72 @@
-# Monopulator – Test Plan
+PROJECT PLAN
 
-## Objective
+# Project Plan – Monopoly Movement Simulator
 
-Verify that the Monopoly simulator correctly implements movement, card effects, jail strategies, landing probabilities, and data collection.
+## 1. Project Objective
 
-## Functional Tests
+Develop a single-player Monopoly movement simulator that
+calculates the landing probability of each of
+the 40 board spaces and compares two "jail" strategies.
 
-| Test | Expected Result |
+## 2. Team Roles
+
+| Role | Team Member |
 |---|---|
-| Dice rolling | Each die produces values between 1 and 6. |
-| Board movement | Player position remains between 0 and 39. |
-| Board wraparound | Movement beyond square 39 returns to the beginning of the board. |
-| Three consecutive doubles | Player is sent to Jail. |
-| Go to Jail | Player moves to square 10. |
-| Movement cards | Player moves to the appropriate destination. |
-| Empty deck | Discarded cards are shuffled into the draw pile. |
-| Get Out of Jail Free | Card is held until used and returned to its deck. |
-| Strategy A | Player leaves Jail immediately on the next turn. |
-| Strategy B | Player attempts doubles for up to three turns before leaving on the fourth turn. |
+| Communications Lead | TBD |
+| Implementation Lead | Addie |
+| Verification Lead | TBD |
 
-## Data Verification
+## 3. Project Scope
 
-- Confirm that 20 independent simulations are completed.
-- Confirm that 80 datasets are generated.
-- Verify that each dataset contains 40 board squares.
-- Verify that landing counts sum to the number of simulated turns.
-- Verify that landing percentages total approximately 100%.
-- Confirm that Go to Jail has zero final landings.
-- Compare landing distributions between both strategies.
-- Examine whether results stabilize as the number of turns increases.
+- Account for all 40 Monopoly board spaces.
+- Simulate rolling two 6-sided dice.
+- Implement player movement and board wraparound.
+- Implement Chance and Community Chest cards.
+- Implement doubles and the three-doubles rules.
+- Implement the jail mechanics and two jail strategies.
+- Track landing frequencies and calculate probabilities.
+- Compare simulation results between jail strategies.
 
-## Observed Results
+DO NOT WORRY ABOUT: money, property ownership, and rent!
 
-The program successfully completed 20 million simulated turns and reported 80 datasets. Strategy A recorded zero failed jail turns, while Strategy B recorded 607,935 failed jail turns.
+## 4. Project Milestones
 
-Both strategies consistently identified the same five most frequently occupied squares across their ten largest simulation runs.
+| Task | Assigned To | Status |
+|---|---|---|
+| Create GitHub repository | TBD | Complete |
+| Create project documentation | TBD | In Progress |
+| Review rules and requirements | TBD | Pending |
+| Write pseudocode | TBD | Pending |
+| Implement board structure | TBD | Pending |
+| Implement dice and movement | TBD | Pending |
+| Implement card mechanics | TBD | Pending |
+| Implement jail strategies | TBD | Pending |
+| Implement landing counter | TBD | Pending |
+| Calculate landing probabilities | TBD | Pending |
+| Execute simulations | TBD | Pending |
+| Test and verify results | TBD | Pending |
+| Compare and analyse results | TBD | Pending |
+| Complete README.md | TBD | Pending |
+| Complete Contributions.md | TBD | Pending |
+| Prepare final submission | TBD | Pending |
 
-Individual functional edge cases require additional isolated testing.
+## 5. Verification Plan
+
+- Verify that all 40 board spaces are represented.
+- Verify dice values and board wraparound.
+- Verify Chance and Community Chest movement effects.
+- Verify the three-doubles rule.
+- Verify both jail strategies.
+- Verify landing counts and probability calculations.
+- Confirm that landing probabilities sum to approximately 100%.
+- Compare results across multiple simulation runs.
+
+## 6. Deliverables
+
+- Source code
+- README.md
+- docs/ProjectPlan.md
+- docs/Pseudocode.md
+- docs/TestPlan.md
+- docs/Contributions.md
+- Simulation results and comparative analysis
