@@ -1,0 +1,24 @@
+MONOPOLY SIMULATION RESULTS
+Total turns: 20,000,000
+Total datasets: 80
+
+Strategy A:
+1. Jail / Just Visiting: 6.8983% (10/10 runs)
+2. Illinois Avenue: 3.1990% (10/10 runs)
+3. New York Avenue: 3.1595% (10/10 runs)
+4. GO: 3.1181% (10/10 runs)
+5. B&O Railroad: 3.0031% (10/10 runs)
+Failed Jail turns: 0
+
+Strategy B:
+1. Jail / Just Visiting: 12.5378% (10/10 runs)
+2. Illinois Avenue: 2.9624% (10/10 runs)
+3. GO: 2.9166% (10/10 runs)
+4. New York Avenue: 2.8730% (10/10 runs)
+5. B&O Railroad: 2.8407% (10/10 runs)
+Failed Jail turns: 607935
+
+Distribution comparison:
+Strategy A Jail: 6.8983%
+Strategy B Jail: 12.5378%
+Total variation distance: 5.6799

@@ -1,0 +1,3201 @@
+strategy,run,turns,index,square,type,count,percentage
+A,1,1000,0,GO,GO,28,2.8000
+A,1,1000,1,Mediterranean Avenue,Property,24,2.4000
+A,1,1000,2,Community Chest,Community Chest,17,1.7000
+A,1,1000,3,Baltic Avenue,Property,17,1.7000
+A,1,1000,4,Income Tax,Tax,23,2.3000
+A,1,1000,5,Reading Railroad,Railroad,24,2.4000
+A,1,1000,6,Oriental Avenue,Property,25,2.5000
+A,1,1000,7,Chance,Chance,8,0.8000
+A,1,1000,8,Vermont Avenue,Property,17,1.7000
+A,1,1000,9,Connecticut Avenue,Property,32,3.2000
+A,1,1000,10,Jail / Just Visiting,Jail,68,6.8000
+A,1,1000,11,St. Charles Place,Property,24,2.4000
+A,1,1000,12,Electric Company,Utility,23,2.3000
+A,1,1000,13,States Avenue,Property,34,3.4000
+A,1,1000,14,Virginia Avenue,Property,27,2.7000
+A,1,1000,15,Pennsylvania Railroad,Railroad,28,2.8000
+A,1,1000,16,St. James Place,Property,27,2.7000
+A,1,1000,17,Community Chest,Community Chest,29,2.9000
+A,1,1000,18,Tennessee Avenue,Property,31,3.1000
+A,1,1000,19,New York Avenue,Property,27,2.7000
+A,1,1000,20,Free Parking,Free Parking,26,2.6000
+A,1,1000,21,Kentucky Avenue,Property,28,2.8000
+A,1,1000,22,Chance,Chance,9,0.9000
+A,1,1000,23,Indiana Avenue,Property,35,3.5000
+A,1,1000,24,Illinois Avenue,Property,37,3.7000
+A,1,1000,25,B&O Railroad,Railroad,25,2.5000
+A,1,1000,26,Atlantic Avenue,Property,25,2.5000
+A,1,1000,27,Ventnor Avenue,Property,28,2.8000
+A,1,1000,28,Water Works,Utility,30,3.0000
+A,1,1000,29,Marvin Gardens,Property,26,2.6000
+A,1,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,1,1000,31,Pacific Avenue,Property,29,2.9000
+A,1,1000,32,North Carolina Avenue,Property,19,1.9000
+A,1,1000,33,Community Chest,Community Chest,18,1.8000
+A,1,1000,34,Pennsylvania Avenue,Property,28,2.8000
+A,1,1000,35,Short Line,Railroad,26,2.6000
+A,1,1000,36,Chance,Chance,7,0.7000
+A,1,1000,37,Park Place,Property,17,1.7000
+A,1,1000,38,Luxury Tax,Tax,29,2.9000
+A,1,1000,39,Boardwalk,Property,25,2.5000
+A,1,10000,0,GO,GO,329,3.2900
+A,1,10000,1,Mediterranean Avenue,Property,224,2.2400
+A,1,10000,2,Community Chest,Community Chest,184,1.8400
+A,1,10000,3,Baltic Avenue,Property,205,2.0500
+A,1,10000,4,Income Tax,Tax,254,2.5400
+A,1,10000,5,Reading Railroad,Railroad,291,2.9100
+A,1,10000,6,Oriental Avenue,Property,233,2.3300
+A,1,10000,7,Chance,Chance,83,0.8300
+A,1,10000,8,Vermont Avenue,Property,230,2.3000
+A,1,10000,9,Connecticut Avenue,Property,233,2.3300
+A,1,10000,10,Jail / Just Visiting,Jail,653,6.5300
+A,1,10000,11,St. Charles Place,Property,255,2.5500
+A,1,10000,12,Electric Company,Utility,249,2.4900
+A,1,10000,13,States Avenue,Property,258,2.5800
+A,1,10000,14,Virginia Avenue,Property,237,2.3700
+A,1,10000,15,Pennsylvania Railroad,Railroad,306,3.0600
+A,1,10000,16,St. James Place,Property,257,2.5700
+A,1,10000,17,Community Chest,Community Chest,277,2.7700
+A,1,10000,18,Tennessee Avenue,Property,298,2.9800
+A,1,10000,19,New York Avenue,Property,317,3.1700
+A,1,10000,20,Free Parking,Free Parking,274,2.7400
+A,1,10000,21,Kentucky Avenue,Property,283,2.8300
+A,1,10000,22,Chance,Chance,124,1.2400
+A,1,10000,23,Indiana Avenue,Property,284,2.8400
+A,1,10000,24,Illinois Avenue,Property,329,3.2900
+A,1,10000,25,B&O Railroad,Railroad,271,2.7100
+A,1,10000,26,Atlantic Avenue,Property,290,2.9000
+A,1,10000,27,Ventnor Avenue,Property,242,2.4200
+A,1,10000,28,Water Works,Utility,281,2.8100
+A,1,10000,29,Marvin Gardens,Property,241,2.4100
+A,1,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,1,10000,31,Pacific Avenue,Property,261,2.6100
+A,1,10000,32,North Carolina Avenue,Property,233,2.3300
+A,1,10000,33,Community Chest,Community Chest,221,2.2100
+A,1,10000,34,Pennsylvania Avenue,Property,278,2.7800
+A,1,10000,35,Short Line,Railroad,237,2.3700
+A,1,10000,36,Chance,Chance,107,1.0700
+A,1,10000,37,Park Place,Property,216,2.1600
+A,1,10000,38,Luxury Tax,Tax,210,2.1000
+A,1,10000,39,Boardwalk,Property,245,2.4500
+A,1,100000,0,GO,GO,3133,3.1330
+A,1,100000,1,Mediterranean Avenue,Property,2082,2.0820
+A,1,100000,2,Community Chest,Community Chest,1864,1.8640
+A,1,100000,3,Baltic Avenue,Property,2178,2.1780
+A,1,100000,4,Income Tax,Tax,2374,2.3740
+A,1,100000,5,Reading Railroad,Railroad,2869,2.8690
+A,1,100000,6,Oriental Avenue,Property,2266,2.2660
+A,1,100000,7,Chance,Chance,866,0.8660
+A,1,100000,8,Vermont Avenue,Property,2291,2.2910
+A,1,100000,9,Connecticut Avenue,Property,2301,2.3010
+A,1,100000,10,Jail / Just Visiting,Jail,6889,6.8890
+A,1,100000,11,St. Charles Place,Property,2597,2.5970
+A,1,100000,12,Electric Company,Utility,2532,2.5320
+A,1,100000,13,States Avenue,Property,2429,2.4290
+A,1,100000,14,Virginia Avenue,Property,2358,2.3580
+A,1,100000,15,Pennsylvania Railroad,Railroad,3055,3.0550
+A,1,100000,16,St. James Place,Property,2757,2.7570
+A,1,100000,17,Community Chest,Community Chest,2708,2.7080
+A,1,100000,18,Tennessee Avenue,Property,2908,2.9080
+A,1,100000,19,New York Avenue,Property,3069,3.0690
+A,1,100000,20,Free Parking,Free Parking,2749,2.7490
+A,1,100000,21,Kentucky Avenue,Property,2945,2.9450
+A,1,100000,22,Chance,Chance,1073,1.0730
+A,1,100000,23,Indiana Avenue,Property,2827,2.8270
+A,1,100000,24,Illinois Avenue,Property,3225,3.2250
+A,1,100000,25,B&O Railroad,Railroad,2973,2.9730
+A,1,100000,26,Atlantic Avenue,Property,2659,2.6590
+A,1,100000,27,Ventnor Avenue,Property,2654,2.6540
+A,1,100000,28,Water Works,Utility,2813,2.8130
+A,1,100000,29,Marvin Gardens,Property,2461,2.4610
+A,1,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,1,100000,31,Pacific Avenue,Property,2608,2.6080
+A,1,100000,32,North Carolina Avenue,Property,2579,2.5790
+A,1,100000,33,Community Chest,Community Chest,2286,2.2860
+A,1,100000,34,Pennsylvania Avenue,Property,2630,2.6300
+A,1,100000,35,Short Line,Railroad,2324,2.3240
+A,1,100000,36,Chance,Chance,943,0.9430
+A,1,100000,37,Park Place,Property,2085,2.0850
+A,1,100000,38,Luxury Tax,Tax,2218,2.2180
+A,1,100000,39,Boardwalk,Property,2422,2.4220
+A,1,1000000,0,GO,GO,31403,3.1403
+A,1,1000000,1,Mediterranean Avenue,Property,20705,2.0705
+A,1,1000000,2,Community Chest,Community Chest,19163,1.9163
+A,1,1000000,3,Baltic Avenue,Property,21204,2.1204
+A,1,1000000,4,Income Tax,Tax,23169,2.3169
+A,1,1000000,5,Reading Railroad,Railroad,28950,2.8950
+A,1,1000000,6,Oriental Avenue,Property,22464,2.2464
+A,1,1000000,7,Chance,Chance,8875,0.8875
+A,1,1000000,8,Vermont Avenue,Property,23393,2.3393
+A,1,1000000,9,Connecticut Avenue,Property,23145,2.3145
+A,1,1000000,10,Jail / Just Visiting,Jail,68854,6.8854
+A,1,1000000,11,St. Charles Place,Property,26678,2.6678
+A,1,1000000,12,Electric Company,Utility,24448,2.4448
+A,1,1000000,13,States Avenue,Property,24112,2.4112
+A,1,1000000,14,Virginia Avenue,Property,23498,2.3498
+A,1,1000000,15,Pennsylvania Railroad,Railroad,29867,2.9867
+A,1,1000000,16,St. James Place,Property,27067,2.7067
+A,1,1000000,17,Community Chest,Community Chest,26617,2.6617
+A,1,1000000,18,Tennessee Avenue,Property,28702,2.8702
+A,1,1000000,19,New York Avenue,Property,31738,3.1738
+A,1,1000000,20,Free Parking,Free Parking,28130,2.8130
+A,1,1000000,21,Kentucky Avenue,Property,28645,2.8645
+A,1,1000000,22,Chance,Chance,10576,1.0576
+A,1,1000000,23,Indiana Avenue,Property,27196,2.7196
+A,1,1000000,24,Illinois Avenue,Property,31914,3.1914
+A,1,1000000,25,B&O Railroad,Railroad,29911,2.9911
+A,1,1000000,26,Atlantic Avenue,Property,27348,2.7348
+A,1,1000000,27,Ventnor Avenue,Property,26345,2.6345
+A,1,1000000,28,Water Works,Utility,27916,2.7916
+A,1,1000000,29,Marvin Gardens,Property,25082,2.5082
+A,1,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,1,1000000,31,Pacific Avenue,Property,26181,2.6181
+A,1,1000000,32,North Carolina Avenue,Property,26878,2.6878
+A,1,1000000,33,Community Chest,Community Chest,22977,2.2977
+A,1,1000000,34,Pennsylvania Avenue,Property,25734,2.5734
+A,1,1000000,35,Short Line,Railroad,23741,2.3741
+A,1,1000000,36,Chance,Chance,9158,0.9158
+A,1,1000000,37,Park Place,Property,21043,2.1043
+A,1,1000000,38,Luxury Tax,Tax,22156,2.2156
+A,1,1000000,39,Boardwalk,Property,25017,2.5017
+A,2,1000,0,GO,GO,41,4.1000
+A,2,1000,1,Mediterranean Avenue,Property,26,2.6000
+A,2,1000,2,Community Chest,Community Chest,22,2.2000
+A,2,1000,3,Baltic Avenue,Property,15,1.5000
+A,2,1000,4,Income Tax,Tax,24,2.4000
+A,2,1000,5,Reading Railroad,Railroad,31,3.1000
+A,2,1000,6,Oriental Avenue,Property,25,2.5000
+A,2,1000,7,Chance,Chance,7,0.7000
+A,2,1000,8,Vermont Avenue,Property,22,2.2000
+A,2,1000,9,Connecticut Avenue,Property,20,2.0000
+A,2,1000,10,Jail / Just Visiting,Jail,71,7.1000
+A,2,1000,11,St. Charles Place,Property,28,2.8000
+A,2,1000,12,Electric Company,Utility,20,2.0000
+A,2,1000,13,States Avenue,Property,26,2.6000
+A,2,1000,14,Virginia Avenue,Property,21,2.1000
+A,2,1000,15,Pennsylvania Railroad,Railroad,39,3.9000
+A,2,1000,16,St. James Place,Property,20,2.0000
+A,2,1000,17,Community Chest,Community Chest,32,3.2000
+A,2,1000,18,Tennessee Avenue,Property,26,2.6000
+A,2,1000,19,New York Avenue,Property,31,3.1000
+A,2,1000,20,Free Parking,Free Parking,27,2.7000
+A,2,1000,21,Kentucky Avenue,Property,33,3.3000
+A,2,1000,22,Chance,Chance,8,0.8000
+A,2,1000,23,Indiana Avenue,Property,22,2.2000
+A,2,1000,24,Illinois Avenue,Property,28,2.8000
+A,2,1000,25,B&O Railroad,Railroad,36,3.6000
+A,2,1000,26,Atlantic Avenue,Property,27,2.7000
+A,2,1000,27,Ventnor Avenue,Property,27,2.7000
+A,2,1000,28,Water Works,Utility,34,3.4000
+A,2,1000,29,Marvin Gardens,Property,25,2.5000
+A,2,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,2,1000,31,Pacific Avenue,Property,25,2.5000
+A,2,1000,32,North Carolina Avenue,Property,19,1.9000
+A,2,1000,33,Community Chest,Community Chest,15,1.5000
+A,2,1000,34,Pennsylvania Avenue,Property,32,3.2000
+A,2,1000,35,Short Line,Railroad,25,2.5000
+A,2,1000,36,Chance,Chance,7,0.7000
+A,2,1000,37,Park Place,Property,18,1.8000
+A,2,1000,38,Luxury Tax,Tax,23,2.3000
+A,2,1000,39,Boardwalk,Property,22,2.2000
+A,2,10000,0,GO,GO,310,3.1000
+A,2,10000,1,Mediterranean Avenue,Property,211,2.1100
+A,2,10000,2,Community Chest,Community Chest,188,1.8800
+A,2,10000,3,Baltic Avenue,Property,231,2.3100
+A,2,10000,4,Income Tax,Tax,234,2.3400
+A,2,10000,5,Reading Railroad,Railroad,283,2.8300
+A,2,10000,6,Oriental Avenue,Property,235,2.3500
+A,2,10000,7,Chance,Chance,88,0.8800
+A,2,10000,8,Vermont Avenue,Property,220,2.2000
+A,2,10000,9,Connecticut Avenue,Property,223,2.2300
+A,2,10000,10,Jail / Just Visiting,Jail,728,7.2800
+A,2,10000,11,St. Charles Place,Property,267,2.6700
+A,2,10000,12,Electric Company,Utility,212,2.1200
+A,2,10000,13,States Avenue,Property,241,2.4100
+A,2,10000,14,Virginia Avenue,Property,238,2.3800
+A,2,10000,15,Pennsylvania Railroad,Railroad,330,3.3000
+A,2,10000,16,St. James Place,Property,265,2.6500
+A,2,10000,17,Community Chest,Community Chest,261,2.6100
+A,2,10000,18,Tennessee Avenue,Property,292,2.9200
+A,2,10000,19,New York Avenue,Property,332,3.3200
+A,2,10000,20,Free Parking,Free Parking,271,2.7100
+A,2,10000,21,Kentucky Avenue,Property,294,2.9400
+A,2,10000,22,Chance,Chance,104,1.0400
+A,2,10000,23,Indiana Avenue,Property,252,2.5200
+A,2,10000,24,Illinois Avenue,Property,317,3.1700
+A,2,10000,25,B&O Railroad,Railroad,297,2.9700
+A,2,10000,26,Atlantic Avenue,Property,261,2.6100
+A,2,10000,27,Ventnor Avenue,Property,265,2.6500
+A,2,10000,28,Water Works,Utility,286,2.8600
+A,2,10000,29,Marvin Gardens,Property,238,2.3800
+A,2,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,2,10000,31,Pacific Avenue,Property,259,2.5900
+A,2,10000,32,North Carolina Avenue,Property,310,3.1000
+A,2,10000,33,Community Chest,Community Chest,223,2.2300
+A,2,10000,34,Pennsylvania Avenue,Property,265,2.6500
+A,2,10000,35,Short Line,Railroad,228,2.2800
+A,2,10000,36,Chance,Chance,80,0.8000
+A,2,10000,37,Park Place,Property,203,2.0300
+A,2,10000,38,Luxury Tax,Tax,212,2.1200
+A,2,10000,39,Boardwalk,Property,246,2.4600
+A,2,100000,0,GO,GO,3133,3.1330
+A,2,100000,1,Mediterranean Avenue,Property,2052,2.0520
+A,2,100000,2,Community Chest,Community Chest,1884,1.8840
+A,2,100000,3,Baltic Avenue,Property,2097,2.0970
+A,2,100000,4,Income Tax,Tax,2315,2.3150
+A,2,100000,5,Reading Railroad,Railroad,2846,2.8460
+A,2,100000,6,Oriental Avenue,Property,2284,2.2840
+A,2,100000,7,Chance,Chance,920,0.9200
+A,2,100000,8,Vermont Avenue,Property,2232,2.2320
+A,2,100000,9,Connecticut Avenue,Property,2328,2.3280
+A,2,100000,10,Jail / Just Visiting,Jail,7086,7.0860
+A,2,100000,11,St. Charles Place,Property,2760,2.7600
+A,2,100000,12,Electric Company,Utility,2354,2.3540
+A,2,100000,13,States Avenue,Property,2363,2.3630
+A,2,100000,14,Virginia Avenue,Property,2406,2.4060
+A,2,100000,15,Pennsylvania Railroad,Railroad,2982,2.9820
+A,2,100000,16,St. James Place,Property,2676,2.6760
+A,2,100000,17,Community Chest,Community Chest,2682,2.6820
+A,2,100000,18,Tennessee Avenue,Property,2942,2.9420
+A,2,100000,19,New York Avenue,Property,3178,3.1780
+A,2,100000,20,Free Parking,Free Parking,2755,2.7550
+A,2,100000,21,Kentucky Avenue,Property,2947,2.9470
+A,2,100000,22,Chance,Chance,1033,1.0330
+A,2,100000,23,Indiana Avenue,Property,2691,2.6910
+A,2,100000,24,Illinois Avenue,Property,3153,3.1530
+A,2,100000,25,B&O Railroad,Railroad,3018,3.0180
+A,2,100000,26,Atlantic Avenue,Property,2732,2.7320
+A,2,100000,27,Ventnor Avenue,Property,2676,2.6760
+A,2,100000,28,Water Works,Utility,2746,2.7460
+A,2,100000,29,Marvin Gardens,Property,2469,2.4690
+A,2,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,2,100000,31,Pacific Avenue,Property,2569,2.5690
+A,2,100000,32,North Carolina Avenue,Property,2785,2.7850
+A,2,100000,33,Community Chest,Community Chest,2274,2.2740
+A,2,100000,34,Pennsylvania Avenue,Property,2543,2.5430
+A,2,100000,35,Short Line,Railroad,2362,2.3620
+A,2,100000,36,Chance,Chance,898,0.8980
+A,2,100000,37,Park Place,Property,2071,2.0710
+A,2,100000,38,Luxury Tax,Tax,2229,2.2290
+A,2,100000,39,Boardwalk,Property,2529,2.5290
+A,2,1000000,0,GO,GO,31346,3.1346
+A,2,1000000,1,Mediterranean Avenue,Property,20680,2.0680
+A,2,1000000,2,Community Chest,Community Chest,19039,1.9039
+A,2,1000000,3,Baltic Avenue,Property,20992,2.0992
+A,2,1000000,4,Income Tax,Tax,22936,2.2936
+A,2,1000000,5,Reading Railroad,Railroad,29137,2.9137
+A,2,1000000,6,Oriental Avenue,Property,22549,2.2549
+A,2,1000000,7,Chance,Chance,9073,0.9073
+A,2,1000000,8,Vermont Avenue,Property,23189,2.3189
+A,2,1000000,9,Connecticut Avenue,Property,23218,2.3218
+A,2,1000000,10,Jail / Just Visiting,Jail,69179,6.9179
+A,2,1000000,11,St. Charles Place,Property,26597,2.6597
+A,2,1000000,12,Electric Company,Utility,24526,2.4526
+A,2,1000000,13,States Avenue,Property,23728,2.3728
+A,2,1000000,14,Virginia Avenue,Property,23378,2.3378
+A,2,1000000,15,Pennsylvania Railroad,Railroad,29976,2.9976
+A,2,1000000,16,St. James Place,Property,27204,2.7204
+A,2,1000000,17,Community Chest,Community Chest,26940,2.6940
+A,2,1000000,18,Tennessee Avenue,Property,28680,2.8680
+A,2,1000000,19,New York Avenue,Property,31715,3.1715
+A,2,1000000,20,Free Parking,Free Parking,28024,2.8024
+A,2,1000000,21,Kentucky Avenue,Property,28315,2.8315
+A,2,1000000,22,Chance,Chance,10760,1.0760
+A,2,1000000,23,Indiana Avenue,Property,26922,2.6922
+A,2,1000000,24,Illinois Avenue,Property,32069,3.2069
+A,2,1000000,25,B&O Railroad,Railroad,29977,2.9977
+A,2,1000000,26,Atlantic Avenue,Property,27064,2.7064
+A,2,1000000,27,Ventnor Avenue,Property,26370,2.6370
+A,2,1000000,28,Water Works,Utility,28034,2.8034
+A,2,1000000,29,Marvin Gardens,Property,25409,2.5409
+A,2,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,2,1000000,31,Pacific Avenue,Property,25920,2.5920
+A,2,1000000,32,North Carolina Avenue,Property,27266,2.7266
+A,2,1000000,33,Community Chest,Community Chest,23070,2.3070
+A,2,1000000,34,Pennsylvania Avenue,Property,25593,2.5593
+A,2,1000000,35,Short Line,Railroad,23686,2.3686
+A,2,1000000,36,Chance,Chance,8995,0.8995
+A,2,1000000,37,Park Place,Property,21103,2.1103
+A,2,1000000,38,Luxury Tax,Tax,22070,2.2070
+A,2,1000000,39,Boardwalk,Property,25271,2.5271
+A,3,1000,0,GO,GO,30,3.0000
+A,3,1000,1,Mediterranean Avenue,Property,16,1.6000
+A,3,1000,2,Community Chest,Community Chest,28,2.8000
+A,3,1000,3,Baltic Avenue,Property,24,2.4000
+A,3,1000,4,Income Tax,Tax,7,0.7000
+A,3,1000,5,Reading Railroad,Railroad,32,3.2000
+A,3,1000,6,Oriental Avenue,Property,23,2.3000
+A,3,1000,7,Chance,Chance,8,0.8000
+A,3,1000,8,Vermont Avenue,Property,25,2.5000
+A,3,1000,9,Connecticut Avenue,Property,22,2.2000
+A,3,1000,10,Jail / Just Visiting,Jail,74,7.4000
+A,3,1000,11,St. Charles Place,Property,32,3.2000
+A,3,1000,12,Electric Company,Utility,20,2.0000
+A,3,1000,13,States Avenue,Property,22,2.2000
+A,3,1000,14,Virginia Avenue,Property,26,2.6000
+A,3,1000,15,Pennsylvania Railroad,Railroad,30,3.0000
+A,3,1000,16,St. James Place,Property,31,3.1000
+A,3,1000,17,Community Chest,Community Chest,25,2.5000
+A,3,1000,18,Tennessee Avenue,Property,26,2.6000
+A,3,1000,19,New York Avenue,Property,34,3.4000
+A,3,1000,20,Free Parking,Free Parking,30,3.0000
+A,3,1000,21,Kentucky Avenue,Property,28,2.8000
+A,3,1000,22,Chance,Chance,12,1.2000
+A,3,1000,23,Indiana Avenue,Property,30,3.0000
+A,3,1000,24,Illinois Avenue,Property,34,3.4000
+A,3,1000,25,B&O Railroad,Railroad,29,2.9000
+A,3,1000,26,Atlantic Avenue,Property,19,1.9000
+A,3,1000,27,Ventnor Avenue,Property,32,3.2000
+A,3,1000,28,Water Works,Utility,26,2.6000
+A,3,1000,29,Marvin Gardens,Property,23,2.3000
+A,3,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,3,1000,31,Pacific Avenue,Property,27,2.7000
+A,3,1000,32,North Carolina Avenue,Property,23,2.3000
+A,3,1000,33,Community Chest,Community Chest,26,2.6000
+A,3,1000,34,Pennsylvania Avenue,Property,28,2.8000
+A,3,1000,35,Short Line,Railroad,20,2.0000
+A,3,1000,36,Chance,Chance,7,0.7000
+A,3,1000,37,Park Place,Property,27,2.7000
+A,3,1000,38,Luxury Tax,Tax,18,1.8000
+A,3,1000,39,Boardwalk,Property,26,2.6000
+A,3,10000,0,GO,GO,302,3.0200
+A,3,10000,1,Mediterranean Avenue,Property,183,1.8300
+A,3,10000,2,Community Chest,Community Chest,206,2.0600
+A,3,10000,3,Baltic Avenue,Property,210,2.1000
+A,3,10000,4,Income Tax,Tax,227,2.2700
+A,3,10000,5,Reading Railroad,Railroad,293,2.9300
+A,3,10000,6,Oriental Avenue,Property,232,2.3200
+A,3,10000,7,Chance,Chance,108,1.0800
+A,3,10000,8,Vermont Avenue,Property,232,2.3200
+A,3,10000,9,Connecticut Avenue,Property,218,2.1800
+A,3,10000,10,Jail / Just Visiting,Jail,717,7.1700
+A,3,10000,11,St. Charles Place,Property,281,2.8100
+A,3,10000,12,Electric Company,Utility,242,2.4200
+A,3,10000,13,States Avenue,Property,236,2.3600
+A,3,10000,14,Virginia Avenue,Property,218,2.1800
+A,3,10000,15,Pennsylvania Railroad,Railroad,284,2.8400
+A,3,10000,16,St. James Place,Property,309,3.0900
+A,3,10000,17,Community Chest,Community Chest,278,2.7800
+A,3,10000,18,Tennessee Avenue,Property,303,3.0300
+A,3,10000,19,New York Avenue,Property,311,3.1100
+A,3,10000,20,Free Parking,Free Parking,265,2.6500
+A,3,10000,21,Kentucky Avenue,Property,286,2.8600
+A,3,10000,22,Chance,Chance,97,0.9700
+A,3,10000,23,Indiana Avenue,Property,259,2.5900
+A,3,10000,24,Illinois Avenue,Property,337,3.3700
+A,3,10000,25,B&O Railroad,Railroad,326,3.2600
+A,3,10000,26,Atlantic Avenue,Property,245,2.4500
+A,3,10000,27,Ventnor Avenue,Property,259,2.5900
+A,3,10000,28,Water Works,Utility,265,2.6500
+A,3,10000,29,Marvin Gardens,Property,268,2.6800
+A,3,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,3,10000,31,Pacific Avenue,Property,281,2.8100
+A,3,10000,32,North Carolina Avenue,Property,253,2.5300
+A,3,10000,33,Community Chest,Community Chest,205,2.0500
+A,3,10000,34,Pennsylvania Avenue,Property,260,2.6000
+A,3,10000,35,Short Line,Railroad,247,2.4700
+A,3,10000,36,Chance,Chance,91,0.9100
+A,3,10000,37,Park Place,Property,237,2.3700
+A,3,10000,38,Luxury Tax,Tax,186,1.8600
+A,3,10000,39,Boardwalk,Property,243,2.4300
+A,3,100000,0,GO,GO,3046,3.0460
+A,3,100000,1,Mediterranean Avenue,Property,2029,2.0290
+A,3,100000,2,Community Chest,Community Chest,1931,1.9310
+A,3,100000,3,Baltic Avenue,Property,2157,2.1570
+A,3,100000,4,Income Tax,Tax,2348,2.3480
+A,3,100000,5,Reading Railroad,Railroad,2857,2.8570
+A,3,100000,6,Oriental Avenue,Property,2211,2.2110
+A,3,100000,7,Chance,Chance,881,0.8810
+A,3,100000,8,Vermont Avenue,Property,2349,2.3490
+A,3,100000,9,Connecticut Avenue,Property,2282,2.2820
+A,3,100000,10,Jail / Just Visiting,Jail,6952,6.9520
+A,3,100000,11,St. Charles Place,Property,2669,2.6690
+A,3,100000,12,Electric Company,Utility,2491,2.4910
+A,3,100000,13,States Avenue,Property,2387,2.3870
+A,3,100000,14,Virginia Avenue,Property,2405,2.4050
+A,3,100000,15,Pennsylvania Railroad,Railroad,2955,2.9550
+A,3,100000,16,St. James Place,Property,2655,2.6550
+A,3,100000,17,Community Chest,Community Chest,2710,2.7100
+A,3,100000,18,Tennessee Avenue,Property,2950,2.9500
+A,3,100000,19,New York Avenue,Property,3156,3.1560
+A,3,100000,20,Free Parking,Free Parking,2817,2.8170
+A,3,100000,21,Kentucky Avenue,Property,2915,2.9150
+A,3,100000,22,Chance,Chance,1073,1.0730
+A,3,100000,23,Indiana Avenue,Property,2648,2.6480
+A,3,100000,24,Illinois Avenue,Property,3186,3.1860
+A,3,100000,25,B&O Railroad,Railroad,3026,3.0260
+A,3,100000,26,Atlantic Avenue,Property,2711,2.7110
+A,3,100000,27,Ventnor Avenue,Property,2598,2.5980
+A,3,100000,28,Water Works,Utility,2831,2.8310
+A,3,100000,29,Marvin Gardens,Property,2596,2.5960
+A,3,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,3,100000,31,Pacific Avenue,Property,2622,2.6220
+A,3,100000,32,North Carolina Avenue,Property,2719,2.7190
+A,3,100000,33,Community Chest,Community Chest,2268,2.2680
+A,3,100000,34,Pennsylvania Avenue,Property,2454,2.4540
+A,3,100000,35,Short Line,Railroad,2440,2.4400
+A,3,100000,36,Chance,Chance,929,0.9290
+A,3,100000,37,Park Place,Property,2131,2.1310
+A,3,100000,38,Luxury Tax,Tax,2102,2.1020
+A,3,100000,39,Boardwalk,Property,2513,2.5130
+A,3,1000000,0,GO,GO,31210,3.1210
+A,3,1000000,1,Mediterranean Avenue,Property,20351,2.0351
+A,3,1000000,2,Community Chest,Community Chest,19225,1.9225
+A,3,1000000,3,Baltic Avenue,Property,21027,2.1027
+A,3,1000000,4,Income Tax,Tax,23194,2.3194
+A,3,1000000,5,Reading Railroad,Railroad,29248,2.9248
+A,3,1000000,6,Oriental Avenue,Property,22444,2.2444
+A,3,1000000,7,Chance,Chance,8894,0.8894
+A,3,1000000,8,Vermont Avenue,Property,23552,2.3552
+A,3,1000000,9,Connecticut Avenue,Property,22985,2.2985
+A,3,1000000,10,Jail / Just Visiting,Jail,68986,6.8986
+A,3,1000000,11,St. Charles Place,Property,26783,2.6783
+A,3,1000000,12,Electric Company,Utility,24448,2.4448
+A,3,1000000,13,States Avenue,Property,24106,2.4106
+A,3,1000000,14,Virginia Avenue,Property,23575,2.3575
+A,3,1000000,15,Pennsylvania Railroad,Railroad,29586,2.9586
+A,3,1000000,16,St. James Place,Property,27175,2.7175
+A,3,1000000,17,Community Chest,Community Chest,26948,2.6948
+A,3,1000000,18,Tennessee Avenue,Property,28772,2.8772
+A,3,1000000,19,New York Avenue,Property,31432,3.1432
+A,3,1000000,20,Free Parking,Free Parking,28100,2.8100
+A,3,1000000,21,Kentucky Avenue,Property,28597,2.8597
+A,3,1000000,22,Chance,Chance,10635,1.0635
+A,3,1000000,23,Indiana Avenue,Property,26879,2.6879
+A,3,1000000,24,Illinois Avenue,Property,32001,3.2001
+A,3,1000000,25,B&O Railroad,Railroad,30247,3.0247
+A,3,1000000,26,Atlantic Avenue,Property,27109,2.7109
+A,3,1000000,27,Ventnor Avenue,Property,26168,2.6168
+A,3,1000000,28,Water Works,Utility,27836,2.7836
+A,3,1000000,29,Marvin Gardens,Property,24989,2.4989
+A,3,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,3,1000000,31,Pacific Avenue,Property,26550,2.6550
+A,3,1000000,32,North Carolina Avenue,Property,27148,2.7148
+A,3,1000000,33,Community Chest,Community Chest,23151,2.3151
+A,3,1000000,34,Pennsylvania Avenue,Property,25620,2.5620
+A,3,1000000,35,Short Line,Railroad,23533,2.3533
+A,3,1000000,36,Chance,Chance,8922,0.8922
+A,3,1000000,37,Park Place,Property,20932,2.0932
+A,3,1000000,38,Luxury Tax,Tax,22288,2.2288
+A,3,1000000,39,Boardwalk,Property,25354,2.5354
+A,4,1000,0,GO,GO,29,2.9000
+A,4,1000,1,Mediterranean Avenue,Property,21,2.1000
+A,4,1000,2,Community Chest,Community Chest,16,1.6000
+A,4,1000,3,Baltic Avenue,Property,26,2.6000
+A,4,1000,4,Income Tax,Tax,26,2.6000
+A,4,1000,5,Reading Railroad,Railroad,30,3.0000
+A,4,1000,6,Oriental Avenue,Property,26,2.6000
+A,4,1000,7,Chance,Chance,7,0.7000
+A,4,1000,8,Vermont Avenue,Property,20,2.0000
+A,4,1000,9,Connecticut Avenue,Property,25,2.5000
+A,4,1000,10,Jail / Just Visiting,Jail,69,6.9000
+A,4,1000,11,St. Charles Place,Property,29,2.9000
+A,4,1000,12,Electric Company,Utility,22,2.2000
+A,4,1000,13,States Avenue,Property,32,3.2000
+A,4,1000,14,Virginia Avenue,Property,22,2.2000
+A,4,1000,15,Pennsylvania Railroad,Railroad,26,2.6000
+A,4,1000,16,St. James Place,Property,26,2.6000
+A,4,1000,17,Community Chest,Community Chest,31,3.1000
+A,4,1000,18,Tennessee Avenue,Property,29,2.9000
+A,4,1000,19,New York Avenue,Property,28,2.8000
+A,4,1000,20,Free Parking,Free Parking,31,3.1000
+A,4,1000,21,Kentucky Avenue,Property,24,2.4000
+A,4,1000,22,Chance,Chance,10,1.0000
+A,4,1000,23,Indiana Avenue,Property,28,2.8000
+A,4,1000,24,Illinois Avenue,Property,37,3.7000
+A,4,1000,25,B&O Railroad,Railroad,24,2.4000
+A,4,1000,26,Atlantic Avenue,Property,37,3.7000
+A,4,1000,27,Ventnor Avenue,Property,18,1.8000
+A,4,1000,28,Water Works,Utility,31,3.1000
+A,4,1000,29,Marvin Gardens,Property,30,3.0000
+A,4,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,4,1000,31,Pacific Avenue,Property,19,1.9000
+A,4,1000,32,North Carolina Avenue,Property,24,2.4000
+A,4,1000,33,Community Chest,Community Chest,23,2.3000
+A,4,1000,34,Pennsylvania Avenue,Property,25,2.5000
+A,4,1000,35,Short Line,Railroad,23,2.3000
+A,4,1000,36,Chance,Chance,9,0.9000
+A,4,1000,37,Park Place,Property,20,2.0000
+A,4,1000,38,Luxury Tax,Tax,29,2.9000
+A,4,1000,39,Boardwalk,Property,18,1.8000
+A,4,10000,0,GO,GO,308,3.0800
+A,4,10000,1,Mediterranean Avenue,Property,207,2.0700
+A,4,10000,2,Community Chest,Community Chest,203,2.0300
+A,4,10000,3,Baltic Avenue,Property,224,2.2400
+A,4,10000,4,Income Tax,Tax,250,2.5000
+A,4,10000,5,Reading Railroad,Railroad,297,2.9700
+A,4,10000,6,Oriental Avenue,Property,215,2.1500
+A,4,10000,7,Chance,Chance,73,0.7300
+A,4,10000,8,Vermont Avenue,Property,237,2.3700
+A,4,10000,9,Connecticut Avenue,Property,219,2.1900
+A,4,10000,10,Jail / Just Visiting,Jail,704,7.0400
+A,4,10000,11,St. Charles Place,Property,299,2.9900
+A,4,10000,12,Electric Company,Utility,249,2.4900
+A,4,10000,13,States Avenue,Property,238,2.3800
+A,4,10000,14,Virginia Avenue,Property,235,2.3500
+A,4,10000,15,Pennsylvania Railroad,Railroad,283,2.8300
+A,4,10000,16,St. James Place,Property,262,2.6200
+A,4,10000,17,Community Chest,Community Chest,293,2.9300
+A,4,10000,18,Tennessee Avenue,Property,289,2.8900
+A,4,10000,19,New York Avenue,Property,316,3.1600
+A,4,10000,20,Free Parking,Free Parking,286,2.8600
+A,4,10000,21,Kentucky Avenue,Property,261,2.6100
+A,4,10000,22,Chance,Chance,89,0.8900
+A,4,10000,23,Indiana Avenue,Property,252,2.5200
+A,4,10000,24,Illinois Avenue,Property,316,3.1600
+A,4,10000,25,B&O Railroad,Railroad,283,2.8300
+A,4,10000,26,Atlantic Avenue,Property,300,3.0000
+A,4,10000,27,Ventnor Avenue,Property,264,2.6400
+A,4,10000,28,Water Works,Utility,293,2.9300
+A,4,10000,29,Marvin Gardens,Property,231,2.3100
+A,4,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,4,10000,31,Pacific Avenue,Property,263,2.6300
+A,4,10000,32,North Carolina Avenue,Property,255,2.5500
+A,4,10000,33,Community Chest,Community Chest,233,2.3300
+A,4,10000,34,Pennsylvania Avenue,Property,254,2.5400
+A,4,10000,35,Short Line,Railroad,243,2.4300
+A,4,10000,36,Chance,Chance,104,1.0400
+A,4,10000,37,Park Place,Property,222,2.2200
+A,4,10000,38,Luxury Tax,Tax,219,2.1900
+A,4,10000,39,Boardwalk,Property,231,2.3100
+A,4,100000,0,GO,GO,3115,3.1150
+A,4,100000,1,Mediterranean Avenue,Property,2060,2.0600
+A,4,100000,2,Community Chest,Community Chest,2000,2.0000
+A,4,100000,3,Baltic Avenue,Property,2073,2.0730
+A,4,100000,4,Income Tax,Tax,2217,2.2170
+A,4,100000,5,Reading Railroad,Railroad,2928,2.9280
+A,4,100000,6,Oriental Avenue,Property,2352,2.3520
+A,4,100000,7,Chance,Chance,850,0.8500
+A,4,100000,8,Vermont Avenue,Property,2403,2.4030
+A,4,100000,9,Connecticut Avenue,Property,2313,2.3130
+A,4,100000,10,Jail / Just Visiting,Jail,6931,6.9310
+A,4,100000,11,St. Charles Place,Property,2782,2.7820
+A,4,100000,12,Electric Company,Utility,2366,2.3660
+A,4,100000,13,States Avenue,Property,2440,2.4400
+A,4,100000,14,Virginia Avenue,Property,2317,2.3170
+A,4,100000,15,Pennsylvania Railroad,Railroad,3004,3.0040
+A,4,100000,16,St. James Place,Property,2794,2.7940
+A,4,100000,17,Community Chest,Community Chest,2735,2.7350
+A,4,100000,18,Tennessee Avenue,Property,2860,2.8600
+A,4,100000,19,New York Avenue,Property,3138,3.1380
+A,4,100000,20,Free Parking,Free Parking,2818,2.8180
+A,4,100000,21,Kentucky Avenue,Property,2811,2.8110
+A,4,100000,22,Chance,Chance,1096,1.0960
+A,4,100000,23,Indiana Avenue,Property,2668,2.6680
+A,4,100000,24,Illinois Avenue,Property,3140,3.1400
+A,4,100000,25,B&O Railroad,Railroad,2962,2.9620
+A,4,100000,26,Atlantic Avenue,Property,2777,2.7770
+A,4,100000,27,Ventnor Avenue,Property,2570,2.5700
+A,4,100000,28,Water Works,Utility,2812,2.8120
+A,4,100000,29,Marvin Gardens,Property,2540,2.5400
+A,4,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,4,100000,31,Pacific Avenue,Property,2562,2.5620
+A,4,100000,32,North Carolina Avenue,Property,2705,2.7050
+A,4,100000,33,Community Chest,Community Chest,2361,2.3610
+A,4,100000,34,Pennsylvania Avenue,Property,2510,2.5100
+A,4,100000,35,Short Line,Railroad,2350,2.3500
+A,4,100000,36,Chance,Chance,923,0.9230
+A,4,100000,37,Park Place,Property,2040,2.0400
+A,4,100000,38,Luxury Tax,Tax,2227,2.2270
+A,4,100000,39,Boardwalk,Property,2450,2.4500
+A,4,1000000,0,GO,GO,30941,3.0941
+A,4,1000000,1,Mediterranean Avenue,Property,20340,2.0340
+A,4,1000000,2,Community Chest,Community Chest,19270,1.9270
+A,4,1000000,3,Baltic Avenue,Property,21214,2.1214
+A,4,1000000,4,Income Tax,Tax,23153,2.3153
+A,4,1000000,5,Reading Railroad,Railroad,28993,2.8993
+A,4,1000000,6,Oriental Avenue,Property,22786,2.2786
+A,4,1000000,7,Chance,Chance,8766,0.8766
+A,4,1000000,8,Vermont Avenue,Property,23567,2.3567
+A,4,1000000,9,Connecticut Avenue,Property,22867,2.2867
+A,4,1000000,10,Jail / Just Visiting,Jail,69250,6.9250
+A,4,1000000,11,St. Charles Place,Property,27265,2.7265
+A,4,1000000,12,Electric Company,Utility,24060,2.4060
+A,4,1000000,13,States Avenue,Property,24274,2.4274
+A,4,1000000,14,Virginia Avenue,Property,23521,2.3521
+A,4,1000000,15,Pennsylvania Railroad,Railroad,29444,2.9444
+A,4,1000000,16,St. James Place,Property,27106,2.7106
+A,4,1000000,17,Community Chest,Community Chest,27146,2.7146
+A,4,1000000,18,Tennessee Avenue,Property,28763,2.8763
+A,4,1000000,19,New York Avenue,Property,31646,3.1646
+A,4,1000000,20,Free Parking,Free Parking,27712,2.7712
+A,4,1000000,21,Kentucky Avenue,Property,28458,2.8458
+A,4,1000000,22,Chance,Chance,10715,1.0715
+A,4,1000000,23,Indiana Avenue,Property,27052,2.7052
+A,4,1000000,24,Illinois Avenue,Property,32048,3.2048
+A,4,1000000,25,B&O Railroad,Railroad,30024,3.0024
+A,4,1000000,26,Atlantic Avenue,Property,27260,2.7260
+A,4,1000000,27,Ventnor Avenue,Property,26306,2.6306
+A,4,1000000,28,Water Works,Utility,27921,2.7921
+A,4,1000000,29,Marvin Gardens,Property,25264,2.5264
+A,4,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,4,1000000,31,Pacific Avenue,Property,26092,2.6092
+A,4,1000000,32,North Carolina Avenue,Property,27046,2.7046
+A,4,1000000,33,Community Chest,Community Chest,23228,2.3228
+A,4,1000000,34,Pennsylvania Avenue,Property,25478,2.5478
+A,4,1000000,35,Short Line,Railroad,23490,2.3490
+A,4,1000000,36,Chance,Chance,9180,0.9180
+A,4,1000000,37,Park Place,Property,20762,2.0762
+A,4,1000000,38,Luxury Tax,Tax,22201,2.2201
+A,4,1000000,39,Boardwalk,Property,25391,2.5391
+A,5,1000,0,GO,GO,25,2.5000
+A,5,1000,1,Mediterranean Avenue,Property,23,2.3000
+A,5,1000,2,Community Chest,Community Chest,14,1.4000
+A,5,1000,3,Baltic Avenue,Property,19,1.9000
+A,5,1000,4,Income Tax,Tax,26,2.6000
+A,5,1000,5,Reading Railroad,Railroad,37,3.7000
+A,5,1000,6,Oriental Avenue,Property,22,2.2000
+A,5,1000,7,Chance,Chance,6,0.6000
+A,5,1000,8,Vermont Avenue,Property,22,2.2000
+A,5,1000,9,Connecticut Avenue,Property,21,2.1000
+A,5,1000,10,Jail / Just Visiting,Jail,71,7.1000
+A,5,1000,11,St. Charles Place,Property,33,3.3000
+A,5,1000,12,Electric Company,Utility,34,3.4000
+A,5,1000,13,States Avenue,Property,23,2.3000
+A,5,1000,14,Virginia Avenue,Property,23,2.3000
+A,5,1000,15,Pennsylvania Railroad,Railroad,33,3.3000
+A,5,1000,16,St. James Place,Property,30,3.0000
+A,5,1000,17,Community Chest,Community Chest,27,2.7000
+A,5,1000,18,Tennessee Avenue,Property,36,3.6000
+A,5,1000,19,New York Avenue,Property,24,2.4000
+A,5,1000,20,Free Parking,Free Parking,30,3.0000
+A,5,1000,21,Kentucky Avenue,Property,19,1.9000
+A,5,1000,22,Chance,Chance,9,0.9000
+A,5,1000,23,Indiana Avenue,Property,26,2.6000
+A,5,1000,24,Illinois Avenue,Property,31,3.1000
+A,5,1000,25,B&O Railroad,Railroad,31,3.1000
+A,5,1000,26,Atlantic Avenue,Property,29,2.9000
+A,5,1000,27,Ventnor Avenue,Property,32,3.2000
+A,5,1000,28,Water Works,Utility,27,2.7000
+A,5,1000,29,Marvin Gardens,Property,22,2.2000
+A,5,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,5,1000,31,Pacific Avenue,Property,23,2.3000
+A,5,1000,32,North Carolina Avenue,Property,28,2.8000
+A,5,1000,33,Community Chest,Community Chest,18,1.8000
+A,5,1000,34,Pennsylvania Avenue,Property,23,2.3000
+A,5,1000,35,Short Line,Railroad,26,2.6000
+A,5,1000,36,Chance,Chance,7,0.7000
+A,5,1000,37,Park Place,Property,26,2.6000
+A,5,1000,38,Luxury Tax,Tax,24,2.4000
+A,5,1000,39,Boardwalk,Property,20,2.0000
+A,5,10000,0,GO,GO,303,3.0300
+A,5,10000,1,Mediterranean Avenue,Property,198,1.9800
+A,5,10000,2,Community Chest,Community Chest,197,1.9700
+A,5,10000,3,Baltic Avenue,Property,215,2.1500
+A,5,10000,4,Income Tax,Tax,237,2.3700
+A,5,10000,5,Reading Railroad,Railroad,281,2.8100
+A,5,10000,6,Oriental Avenue,Property,216,2.1600
+A,5,10000,7,Chance,Chance,83,0.8300
+A,5,10000,8,Vermont Avenue,Property,244,2.4400
+A,5,10000,9,Connecticut Avenue,Property,223,2.2300
+A,5,10000,10,Jail / Just Visiting,Jail,702,7.0200
+A,5,10000,11,St. Charles Place,Property,287,2.8700
+A,5,10000,12,Electric Company,Utility,262,2.6200
+A,5,10000,13,States Avenue,Property,245,2.4500
+A,5,10000,14,Virginia Avenue,Property,227,2.2700
+A,5,10000,15,Pennsylvania Railroad,Railroad,316,3.1600
+A,5,10000,16,St. James Place,Property,281,2.8100
+A,5,10000,17,Community Chest,Community Chest,259,2.5900
+A,5,10000,18,Tennessee Avenue,Property,306,3.0600
+A,5,10000,19,New York Avenue,Property,299,2.9900
+A,5,10000,20,Free Parking,Free Parking,266,2.6600
+A,5,10000,21,Kentucky Avenue,Property,294,2.9400
+A,5,10000,22,Chance,Chance,115,1.1500
+A,5,10000,23,Indiana Avenue,Property,245,2.4500
+A,5,10000,24,Illinois Avenue,Property,289,2.8900
+A,5,10000,25,B&O Railroad,Railroad,306,3.0600
+A,5,10000,26,Atlantic Avenue,Property,293,2.9300
+A,5,10000,27,Ventnor Avenue,Property,272,2.7200
+A,5,10000,28,Water Works,Utility,279,2.7900
+A,5,10000,29,Marvin Gardens,Property,238,2.3800
+A,5,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,5,10000,31,Pacific Avenue,Property,250,2.5000
+A,5,10000,32,North Carolina Avenue,Property,287,2.8700
+A,5,10000,33,Community Chest,Community Chest,212,2.1200
+A,5,10000,34,Pennsylvania Avenue,Property,256,2.5600
+A,5,10000,35,Short Line,Railroad,257,2.5700
+A,5,10000,36,Chance,Chance,86,0.8600
+A,5,10000,37,Park Place,Property,211,2.1100
+A,5,10000,38,Luxury Tax,Tax,213,2.1300
+A,5,10000,39,Boardwalk,Property,250,2.5000
+A,5,100000,0,GO,GO,3065,3.0650
+A,5,100000,1,Mediterranean Avenue,Property,2032,2.0320
+A,5,100000,2,Community Chest,Community Chest,1950,1.9500
+A,5,100000,3,Baltic Avenue,Property,2114,2.1140
+A,5,100000,4,Income Tax,Tax,2260,2.2600
+A,5,100000,5,Reading Railroad,Railroad,2906,2.9060
+A,5,100000,6,Oriental Avenue,Property,2265,2.2650
+A,5,100000,7,Chance,Chance,875,0.8750
+A,5,100000,8,Vermont Avenue,Property,2382,2.3820
+A,5,100000,9,Connecticut Avenue,Property,2281,2.2810
+A,5,100000,10,Jail / Just Visiting,Jail,7011,7.0110
+A,5,100000,11,St. Charles Place,Property,2664,2.6640
+A,5,100000,12,Electric Company,Utility,2446,2.4460
+A,5,100000,13,States Avenue,Property,2418,2.4180
+A,5,100000,14,Virginia Avenue,Property,2374,2.3740
+A,5,100000,15,Pennsylvania Railroad,Railroad,3011,3.0110
+A,5,100000,16,St. James Place,Property,2765,2.7650
+A,5,100000,17,Community Chest,Community Chest,2694,2.6940
+A,5,100000,18,Tennessee Avenue,Property,2774,2.7740
+A,5,100000,19,New York Avenue,Property,3164,3.1640
+A,5,100000,20,Free Parking,Free Parking,2785,2.7850
+A,5,100000,21,Kentucky Avenue,Property,2878,2.8780
+A,5,100000,22,Chance,Chance,1068,1.0680
+A,5,100000,23,Indiana Avenue,Property,2670,2.6700
+A,5,100000,24,Illinois Avenue,Property,3169,3.1690
+A,5,100000,25,B&O Railroad,Railroad,3014,3.0140
+A,5,100000,26,Atlantic Avenue,Property,2785,2.7850
+A,5,100000,27,Ventnor Avenue,Property,2677,2.6770
+A,5,100000,28,Water Works,Utility,2737,2.7370
+A,5,100000,29,Marvin Gardens,Property,2366,2.3660
+A,5,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,5,100000,31,Pacific Avenue,Property,2597,2.5970
+A,5,100000,32,North Carolina Avenue,Property,2759,2.7590
+A,5,100000,33,Community Chest,Community Chest,2260,2.2600
+A,5,100000,34,Pennsylvania Avenue,Property,2605,2.6050
+A,5,100000,35,Short Line,Railroad,2420,2.4200
+A,5,100000,36,Chance,Chance,934,0.9340
+A,5,100000,37,Park Place,Property,2066,2.0660
+A,5,100000,38,Luxury Tax,Tax,2206,2.2060
+A,5,100000,39,Boardwalk,Property,2553,2.5530
+A,5,1000000,0,GO,GO,31178,3.1178
+A,5,1000000,1,Mediterranean Avenue,Property,20513,2.0513
+A,5,1000000,2,Community Chest,Community Chest,19052,1.9052
+A,5,1000000,3,Baltic Avenue,Property,21482,2.1482
+A,5,1000000,4,Income Tax,Tax,23071,2.3071
+A,5,1000000,5,Reading Railroad,Railroad,28960,2.8960
+A,5,1000000,6,Oriental Avenue,Property,22559,2.2559
+A,5,1000000,7,Chance,Chance,8877,0.8877
+A,5,1000000,8,Vermont Avenue,Property,23485,2.3485
+A,5,1000000,9,Connecticut Avenue,Property,22909,2.2909
+A,5,1000000,10,Jail / Just Visiting,Jail,69137,6.9137
+A,5,1000000,11,St. Charles Place,Property,26847,2.6847
+A,5,1000000,12,Electric Company,Utility,24502,2.4502
+A,5,1000000,13,States Avenue,Property,23719,2.3719
+A,5,1000000,14,Virginia Avenue,Property,23472,2.3472
+A,5,1000000,15,Pennsylvania Railroad,Railroad,29920,2.9920
+A,5,1000000,16,St. James Place,Property,27205,2.7205
+A,5,1000000,17,Community Chest,Community Chest,26919,2.6919
+A,5,1000000,18,Tennessee Avenue,Property,28722,2.8722
+A,5,1000000,19,New York Avenue,Property,31613,3.1613
+A,5,1000000,20,Free Parking,Free Parking,27866,2.7866
+A,5,1000000,21,Kentucky Avenue,Property,28633,2.8633
+A,5,1000000,22,Chance,Chance,10576,1.0576
+A,5,1000000,23,Indiana Avenue,Property,26879,2.6879
+A,5,1000000,24,Illinois Avenue,Property,32241,3.2241
+A,5,1000000,25,B&O Railroad,Railroad,29983,2.9983
+A,5,1000000,26,Atlantic Avenue,Property,27324,2.7324
+A,5,1000000,27,Ventnor Avenue,Property,26082,2.6082
+A,5,1000000,28,Water Works,Utility,27692,2.7692
+A,5,1000000,29,Marvin Gardens,Property,25102,2.5102
+A,5,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,5,1000000,31,Pacific Avenue,Property,26382,2.6382
+A,5,1000000,32,North Carolina Avenue,Property,27153,2.7153
+A,5,1000000,33,Community Chest,Community Chest,23099,2.3099
+A,5,1000000,34,Pennsylvania Avenue,Property,25821,2.5821
+A,5,1000000,35,Short Line,Railroad,23655,2.3655
+A,5,1000000,36,Chance,Chance,9135,0.9135
+A,5,1000000,37,Park Place,Property,20854,2.0854
+A,5,1000000,38,Luxury Tax,Tax,22087,2.2087
+A,5,1000000,39,Boardwalk,Property,25294,2.5294
+A,6,1000,0,GO,GO,29,2.9000
+A,6,1000,1,Mediterranean Avenue,Property,15,1.5000
+A,6,1000,2,Community Chest,Community Chest,19,1.9000
+A,6,1000,3,Baltic Avenue,Property,13,1.3000
+A,6,1000,4,Income Tax,Tax,27,2.7000
+A,6,1000,5,Reading Railroad,Railroad,32,3.2000
+A,6,1000,6,Oriental Avenue,Property,24,2.4000
+A,6,1000,7,Chance,Chance,8,0.8000
+A,6,1000,8,Vermont Avenue,Property,32,3.2000
+A,6,1000,9,Connecticut Avenue,Property,25,2.5000
+A,6,1000,10,Jail / Just Visiting,Jail,64,6.4000
+A,6,1000,11,St. Charles Place,Property,23,2.3000
+A,6,1000,12,Electric Company,Utility,26,2.6000
+A,6,1000,13,States Avenue,Property,24,2.4000
+A,6,1000,14,Virginia Avenue,Property,30,3.0000
+A,6,1000,15,Pennsylvania Railroad,Railroad,27,2.7000
+A,6,1000,16,St. James Place,Property,29,2.9000
+A,6,1000,17,Community Chest,Community Chest,26,2.6000
+A,6,1000,18,Tennessee Avenue,Property,28,2.8000
+A,6,1000,19,New York Avenue,Property,21,2.1000
+A,6,1000,20,Free Parking,Free Parking,32,3.2000
+A,6,1000,21,Kentucky Avenue,Property,23,2.3000
+A,6,1000,22,Chance,Chance,12,1.2000
+A,6,1000,23,Indiana Avenue,Property,28,2.8000
+A,6,1000,24,Illinois Avenue,Property,25,2.5000
+A,6,1000,25,B&O Railroad,Railroad,32,3.2000
+A,6,1000,26,Atlantic Avenue,Property,23,2.3000
+A,6,1000,27,Ventnor Avenue,Property,33,3.3000
+A,6,1000,28,Water Works,Utility,22,2.2000
+A,6,1000,29,Marvin Gardens,Property,30,3.0000
+A,6,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,6,1000,31,Pacific Avenue,Property,29,2.9000
+A,6,1000,32,North Carolina Avenue,Property,27,2.7000
+A,6,1000,33,Community Chest,Community Chest,22,2.2000
+A,6,1000,34,Pennsylvania Avenue,Property,27,2.7000
+A,6,1000,35,Short Line,Railroad,19,1.9000
+A,6,1000,36,Chance,Chance,11,1.1000
+A,6,1000,37,Park Place,Property,21,2.1000
+A,6,1000,38,Luxury Tax,Tax,29,2.9000
+A,6,1000,39,Boardwalk,Property,33,3.3000
+A,6,10000,0,GO,GO,306,3.0600
+A,6,10000,1,Mediterranean Avenue,Property,211,2.1100
+A,6,10000,2,Community Chest,Community Chest,208,2.0800
+A,6,10000,3,Baltic Avenue,Property,194,1.9400
+A,6,10000,4,Income Tax,Tax,249,2.4900
+A,6,10000,5,Reading Railroad,Railroad,258,2.5800
+A,6,10000,6,Oriental Avenue,Property,213,2.1300
+A,6,10000,7,Chance,Chance,94,0.9400
+A,6,10000,8,Vermont Avenue,Property,250,2.5000
+A,6,10000,9,Connecticut Avenue,Property,265,2.6500
+A,6,10000,10,Jail / Just Visiting,Jail,679,6.7900
+A,6,10000,11,St. Charles Place,Property,275,2.7500
+A,6,10000,12,Electric Company,Utility,232,2.3200
+A,6,10000,13,States Avenue,Property,245,2.4500
+A,6,10000,14,Virginia Avenue,Property,233,2.3300
+A,6,10000,15,Pennsylvania Railroad,Railroad,291,2.9100
+A,6,10000,16,St. James Place,Property,272,2.7200
+A,6,10000,17,Community Chest,Community Chest,283,2.8300
+A,6,10000,18,Tennessee Avenue,Property,304,3.0400
+A,6,10000,19,New York Avenue,Property,295,2.9500
+A,6,10000,20,Free Parking,Free Parking,275,2.7500
+A,6,10000,21,Kentucky Avenue,Property,257,2.5700
+A,6,10000,22,Chance,Chance,110,1.1000
+A,6,10000,23,Indiana Avenue,Property,275,2.7500
+A,6,10000,24,Illinois Avenue,Property,344,3.4400
+A,6,10000,25,B&O Railroad,Railroad,293,2.9300
+A,6,10000,26,Atlantic Avenue,Property,268,2.6800
+A,6,10000,27,Ventnor Avenue,Property,268,2.6800
+A,6,10000,28,Water Works,Utility,277,2.7700
+A,6,10000,29,Marvin Gardens,Property,269,2.6900
+A,6,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,6,10000,31,Pacific Avenue,Property,253,2.5300
+A,6,10000,32,North Carolina Avenue,Property,288,2.8800
+A,6,10000,33,Community Chest,Community Chest,222,2.2200
+A,6,10000,34,Pennsylvania Avenue,Property,256,2.5600
+A,6,10000,35,Short Line,Railroad,201,2.0100
+A,6,10000,36,Chance,Chance,108,1.0800
+A,6,10000,37,Park Place,Property,192,1.9200
+A,6,10000,38,Luxury Tax,Tax,217,2.1700
+A,6,10000,39,Boardwalk,Property,270,2.7000
+A,6,100000,0,GO,GO,3093,3.0930
+A,6,100000,1,Mediterranean Avenue,Property,2072,2.0720
+A,6,100000,2,Community Chest,Community Chest,1915,1.9150
+A,6,100000,3,Baltic Avenue,Property,2069,2.0690
+A,6,100000,4,Income Tax,Tax,2377,2.3770
+A,6,100000,5,Reading Railroad,Railroad,2867,2.8670
+A,6,100000,6,Oriental Avenue,Property,2244,2.2440
+A,6,100000,7,Chance,Chance,907,0.9070
+A,6,100000,8,Vermont Avenue,Property,2388,2.3880
+A,6,100000,9,Connecticut Avenue,Property,2316,2.3160
+A,6,100000,10,Jail / Just Visiting,Jail,6864,6.8640
+A,6,100000,11,St. Charles Place,Property,2664,2.6640
+A,6,100000,12,Electric Company,Utility,2457,2.4570
+A,6,100000,13,States Avenue,Property,2415,2.4150
+A,6,100000,14,Virginia Avenue,Property,2367,2.3670
+A,6,100000,15,Pennsylvania Railroad,Railroad,2936,2.9360
+A,6,100000,16,St. James Place,Property,2746,2.7460
+A,6,100000,17,Community Chest,Community Chest,2631,2.6310
+A,6,100000,18,Tennessee Avenue,Property,2896,2.8960
+A,6,100000,19,New York Avenue,Property,3172,3.1720
+A,6,100000,20,Free Parking,Free Parking,2770,2.7700
+A,6,100000,21,Kentucky Avenue,Property,2746,2.7460
+A,6,100000,22,Chance,Chance,1061,1.0610
+A,6,100000,23,Indiana Avenue,Property,2762,2.7620
+A,6,100000,24,Illinois Avenue,Property,3137,3.1370
+A,6,100000,25,B&O Railroad,Railroad,3014,3.0140
+A,6,100000,26,Atlantic Avenue,Property,2738,2.7380
+A,6,100000,27,Ventnor Avenue,Property,2653,2.6530
+A,6,100000,28,Water Works,Utility,2770,2.7700
+A,6,100000,29,Marvin Gardens,Property,2519,2.5190
+A,6,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,6,100000,31,Pacific Avenue,Property,2635,2.6350
+A,6,100000,32,North Carolina Avenue,Property,2795,2.7950
+A,6,100000,33,Community Chest,Community Chest,2309,2.3090
+A,6,100000,34,Pennsylvania Avenue,Property,2570,2.5700
+A,6,100000,35,Short Line,Railroad,2319,2.3190
+A,6,100000,36,Chance,Chance,918,0.9180
+A,6,100000,37,Park Place,Property,2154,2.1540
+A,6,100000,38,Luxury Tax,Tax,2174,2.1740
+A,6,100000,39,Boardwalk,Property,2560,2.5600
+A,6,1000000,0,GO,GO,31209,3.1209
+A,6,1000000,1,Mediterranean Avenue,Property,20495,2.0495
+A,6,1000000,2,Community Chest,Community Chest,19207,1.9207
+A,6,1000000,3,Baltic Avenue,Property,21059,2.1059
+A,6,1000000,4,Income Tax,Tax,23214,2.3214
+A,6,1000000,5,Reading Railroad,Railroad,28943,2.8943
+A,6,1000000,6,Oriental Avenue,Property,22504,2.2504
+A,6,1000000,7,Chance,Chance,8798,0.8798
+A,6,1000000,8,Vermont Avenue,Property,23701,2.3701
+A,6,1000000,9,Connecticut Avenue,Property,23064,2.3064
+A,6,1000000,10,Jail / Just Visiting,Jail,69060,6.9060
+A,6,1000000,11,St. Charles Place,Property,26812,2.6812
+A,6,1000000,12,Electric Company,Utility,24476,2.4476
+A,6,1000000,13,States Avenue,Property,23768,2.3768
+A,6,1000000,14,Virginia Avenue,Property,23579,2.3579
+A,6,1000000,15,Pennsylvania Railroad,Railroad,29771,2.9771
+A,6,1000000,16,St. James Place,Property,27286,2.7286
+A,6,1000000,17,Community Chest,Community Chest,26901,2.6901
+A,6,1000000,18,Tennessee Avenue,Property,28706,2.8706
+A,6,1000000,19,New York Avenue,Property,31507,3.1507
+A,6,1000000,20,Free Parking,Free Parking,27860,2.7860
+A,6,1000000,21,Kentucky Avenue,Property,28448,2.8448
+A,6,1000000,22,Chance,Chance,10693,1.0693
+A,6,1000000,23,Indiana Avenue,Property,27109,2.7109
+A,6,1000000,24,Illinois Avenue,Property,31857,3.1857
+A,6,1000000,25,B&O Railroad,Railroad,30032,3.0032
+A,6,1000000,26,Atlantic Avenue,Property,27348,2.7348
+A,6,1000000,27,Ventnor Avenue,Property,26323,2.6323
+A,6,1000000,28,Water Works,Utility,27847,2.7847
+A,6,1000000,29,Marvin Gardens,Property,25030,2.5030
+A,6,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,6,1000000,31,Pacific Avenue,Property,26409,2.6409
+A,6,1000000,32,North Carolina Avenue,Property,27214,2.7214
+A,6,1000000,33,Community Chest,Community Chest,23063,2.3063
+A,6,1000000,34,Pennsylvania Avenue,Property,25759,2.5759
+A,6,1000000,35,Short Line,Railroad,23636,2.3636
+A,6,1000000,36,Chance,Chance,9101,0.9101
+A,6,1000000,37,Park Place,Property,20959,2.0959
+A,6,1000000,38,Luxury Tax,Tax,22029,2.2029
+A,6,1000000,39,Boardwalk,Property,25223,2.5223
+A,7,1000,0,GO,GO,25,2.5000
+A,7,1000,1,Mediterranean Avenue,Property,18,1.8000
+A,7,1000,2,Community Chest,Community Chest,23,2.3000
+A,7,1000,3,Baltic Avenue,Property,26,2.6000
+A,7,1000,4,Income Tax,Tax,25,2.5000
+A,7,1000,5,Reading Railroad,Railroad,28,2.8000
+A,7,1000,6,Oriental Avenue,Property,20,2.0000
+A,7,1000,7,Chance,Chance,8,0.8000
+A,7,1000,8,Vermont Avenue,Property,18,1.8000
+A,7,1000,9,Connecticut Avenue,Property,20,2.0000
+A,7,1000,10,Jail / Just Visiting,Jail,66,6.6000
+A,7,1000,11,St. Charles Place,Property,29,2.9000
+A,7,1000,12,Electric Company,Utility,22,2.2000
+A,7,1000,13,States Avenue,Property,25,2.5000
+A,7,1000,14,Virginia Avenue,Property,22,2.2000
+A,7,1000,15,Pennsylvania Railroad,Railroad,28,2.8000
+A,7,1000,16,St. James Place,Property,32,3.2000
+A,7,1000,17,Community Chest,Community Chest,30,3.0000
+A,7,1000,18,Tennessee Avenue,Property,25,2.5000
+A,7,1000,19,New York Avenue,Property,24,2.4000
+A,7,1000,20,Free Parking,Free Parking,33,3.3000
+A,7,1000,21,Kentucky Avenue,Property,32,3.2000
+A,7,1000,22,Chance,Chance,13,1.3000
+A,7,1000,23,Indiana Avenue,Property,29,2.9000
+A,7,1000,24,Illinois Avenue,Property,25,2.5000
+A,7,1000,25,B&O Railroad,Railroad,35,3.5000
+A,7,1000,26,Atlantic Avenue,Property,29,2.9000
+A,7,1000,27,Ventnor Avenue,Property,30,3.0000
+A,7,1000,28,Water Works,Utility,22,2.2000
+A,7,1000,29,Marvin Gardens,Property,31,3.1000
+A,7,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,7,1000,31,Pacific Avenue,Property,23,2.3000
+A,7,1000,32,North Carolina Avenue,Property,27,2.7000
+A,7,1000,33,Community Chest,Community Chest,21,2.1000
+A,7,1000,34,Pennsylvania Avenue,Property,24,2.4000
+A,7,1000,35,Short Line,Railroad,26,2.6000
+A,7,1000,36,Chance,Chance,8,0.8000
+A,7,1000,37,Park Place,Property,23,2.3000
+A,7,1000,38,Luxury Tax,Tax,31,3.1000
+A,7,1000,39,Boardwalk,Property,24,2.4000
+A,7,10000,0,GO,GO,298,2.9800
+A,7,10000,1,Mediterranean Avenue,Property,199,1.9900
+A,7,10000,2,Community Chest,Community Chest,183,1.8300
+A,7,10000,3,Baltic Avenue,Property,221,2.2100
+A,7,10000,4,Income Tax,Tax,236,2.3600
+A,7,10000,5,Reading Railroad,Railroad,298,2.9800
+A,7,10000,6,Oriental Avenue,Property,239,2.3900
+A,7,10000,7,Chance,Chance,89,0.8900
+A,7,10000,8,Vermont Avenue,Property,212,2.1200
+A,7,10000,9,Connecticut Avenue,Property,209,2.0900
+A,7,10000,10,Jail / Just Visiting,Jail,721,7.2100
+A,7,10000,11,St. Charles Place,Property,248,2.4800
+A,7,10000,12,Electric Company,Utility,248,2.4800
+A,7,10000,13,States Avenue,Property,264,2.6400
+A,7,10000,14,Virginia Avenue,Property,224,2.2400
+A,7,10000,15,Pennsylvania Railroad,Railroad,309,3.0900
+A,7,10000,16,St. James Place,Property,264,2.6400
+A,7,10000,17,Community Chest,Community Chest,261,2.6100
+A,7,10000,18,Tennessee Avenue,Property,275,2.7500
+A,7,10000,19,New York Avenue,Property,301,3.0100
+A,7,10000,20,Free Parking,Free Parking,291,2.9100
+A,7,10000,21,Kentucky Avenue,Property,297,2.9700
+A,7,10000,22,Chance,Chance,105,1.0500
+A,7,10000,23,Indiana Avenue,Property,281,2.8100
+A,7,10000,24,Illinois Avenue,Property,301,3.0100
+A,7,10000,25,B&O Railroad,Railroad,306,3.0600
+A,7,10000,26,Atlantic Avenue,Property,280,2.8000
+A,7,10000,27,Ventnor Avenue,Property,279,2.7900
+A,7,10000,28,Water Works,Utility,278,2.7800
+A,7,10000,29,Marvin Gardens,Property,280,2.8000
+A,7,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,7,10000,31,Pacific Avenue,Property,247,2.4700
+A,7,10000,32,North Carolina Avenue,Property,257,2.5700
+A,7,10000,33,Community Chest,Community Chest,218,2.1800
+A,7,10000,34,Pennsylvania Avenue,Property,267,2.6700
+A,7,10000,35,Short Line,Railroad,226,2.2600
+A,7,10000,36,Chance,Chance,87,0.8700
+A,7,10000,37,Park Place,Property,210,2.1000
+A,7,10000,38,Luxury Tax,Tax,254,2.5400
+A,7,10000,39,Boardwalk,Property,237,2.3700
+A,7,100000,0,GO,GO,3009,3.0090
+A,7,100000,1,Mediterranean Avenue,Property,2116,2.1160
+A,7,100000,2,Community Chest,Community Chest,1976,1.9760
+A,7,100000,3,Baltic Avenue,Property,2166,2.1660
+A,7,100000,4,Income Tax,Tax,2340,2.3400
+A,7,100000,5,Reading Railroad,Railroad,2866,2.8660
+A,7,100000,6,Oriental Avenue,Property,2210,2.2100
+A,7,100000,7,Chance,Chance,900,0.9000
+A,7,100000,8,Vermont Avenue,Property,2351,2.3510
+A,7,100000,9,Connecticut Avenue,Property,2219,2.2190
+A,7,100000,10,Jail / Just Visiting,Jail,6926,6.9260
+A,7,100000,11,St. Charles Place,Property,2696,2.6960
+A,7,100000,12,Electric Company,Utility,2484,2.4840
+A,7,100000,13,States Avenue,Property,2395,2.3950
+A,7,100000,14,Virginia Avenue,Property,2424,2.4240
+A,7,100000,15,Pennsylvania Railroad,Railroad,3020,3.0200
+A,7,100000,16,St. James Place,Property,2602,2.6020
+A,7,100000,17,Community Chest,Community Chest,2622,2.6220
+A,7,100000,18,Tennessee Avenue,Property,2902,2.9020
+A,7,100000,19,New York Avenue,Property,3190,3.1900
+A,7,100000,20,Free Parking,Free Parking,2906,2.9060
+A,7,100000,21,Kentucky Avenue,Property,2780,2.7800
+A,7,100000,22,Chance,Chance,1055,1.0550
+A,7,100000,23,Indiana Avenue,Property,2732,2.7320
+A,7,100000,24,Illinois Avenue,Property,3133,3.1330
+A,7,100000,25,B&O Railroad,Railroad,3000,3.0000
+A,7,100000,26,Atlantic Avenue,Property,2765,2.7650
+A,7,100000,27,Ventnor Avenue,Property,2675,2.6750
+A,7,100000,28,Water Works,Utility,2763,2.7630
+A,7,100000,29,Marvin Gardens,Property,2570,2.5700
+A,7,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,7,100000,31,Pacific Avenue,Property,2607,2.6070
+A,7,100000,32,North Carolina Avenue,Property,2628,2.6280
+A,7,100000,33,Community Chest,Community Chest,2330,2.3300
+A,7,100000,34,Pennsylvania Avenue,Property,2619,2.6190
+A,7,100000,35,Short Line,Railroad,2311,2.3110
+A,7,100000,36,Chance,Chance,921,0.9210
+A,7,100000,37,Park Place,Property,2085,2.0850
+A,7,100000,38,Luxury Tax,Tax,2225,2.2250
+A,7,100000,39,Boardwalk,Property,2481,2.4810
+A,7,1000000,0,GO,GO,30944,3.0944
+A,7,1000000,1,Mediterranean Avenue,Property,20576,2.0576
+A,7,1000000,2,Community Chest,Community Chest,19241,1.9241
+A,7,1000000,3,Baltic Avenue,Property,21408,2.1408
+A,7,1000000,4,Income Tax,Tax,23025,2.3025
+A,7,1000000,5,Reading Railroad,Railroad,28896,2.8896
+A,7,1000000,6,Oriental Avenue,Property,22703,2.2703
+A,7,1000000,7,Chance,Chance,8956,0.8956
+A,7,1000000,8,Vermont Avenue,Property,23385,2.3385
+A,7,1000000,9,Connecticut Avenue,Property,22940,2.2940
+A,7,1000000,10,Jail / Just Visiting,Jail,68980,6.8980
+A,7,1000000,11,St. Charles Place,Property,26881,2.6881
+A,7,1000000,12,Electric Company,Utility,24375,2.4375
+A,7,1000000,13,States Avenue,Property,24030,2.4030
+A,7,1000000,14,Virginia Avenue,Property,23571,2.3571
+A,7,1000000,15,Pennsylvania Railroad,Railroad,29638,2.9638
+A,7,1000000,16,St. James Place,Property,27223,2.7223
+A,7,1000000,17,Community Chest,Community Chest,26908,2.6908
+A,7,1000000,18,Tennessee Avenue,Property,28685,2.8685
+A,7,1000000,19,New York Avenue,Property,31714,3.1714
+A,7,1000000,20,Free Parking,Free Parking,28128,2.8128
+A,7,1000000,21,Kentucky Avenue,Property,28241,2.8241
+A,7,1000000,22,Chance,Chance,10325,1.0325
+A,7,1000000,23,Indiana Avenue,Property,27275,2.7275
+A,7,1000000,24,Illinois Avenue,Property,31986,3.1986
+A,7,1000000,25,B&O Railroad,Railroad,30116,3.0116
+A,7,1000000,26,Atlantic Avenue,Property,27261,2.7261
+A,7,1000000,27,Ventnor Avenue,Property,26362,2.6362
+A,7,1000000,28,Water Works,Utility,27759,2.7759
+A,7,1000000,29,Marvin Gardens,Property,25421,2.5421
+A,7,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,7,1000000,31,Pacific Avenue,Property,26481,2.6481
+A,7,1000000,32,North Carolina Avenue,Property,26918,2.6918
+A,7,1000000,33,Community Chest,Community Chest,23504,2.3504
+A,7,1000000,34,Pennsylvania Avenue,Property,25449,2.5449
+A,7,1000000,35,Short Line,Railroad,23477,2.3477
+A,7,1000000,36,Chance,Chance,9178,0.9178
+A,7,1000000,37,Park Place,Property,20863,2.0863
+A,7,1000000,38,Luxury Tax,Tax,22072,2.2072
+A,7,1000000,39,Boardwalk,Property,25105,2.5105
+A,8,1000,0,GO,GO,27,2.7000
+A,8,1000,1,Mediterranean Avenue,Property,23,2.3000
+A,8,1000,2,Community Chest,Community Chest,13,1.3000
+A,8,1000,3,Baltic Avenue,Property,26,2.6000
+A,8,1000,4,Income Tax,Tax,28,2.8000
+A,8,1000,5,Reading Railroad,Railroad,25,2.5000
+A,8,1000,6,Oriental Avenue,Property,20,2.0000
+A,8,1000,7,Chance,Chance,12,1.2000
+A,8,1000,8,Vermont Avenue,Property,19,1.9000
+A,8,1000,9,Connecticut Avenue,Property,30,3.0000
+A,8,1000,10,Jail / Just Visiting,Jail,70,7.0000
+A,8,1000,11,St. Charles Place,Property,23,2.3000
+A,8,1000,12,Electric Company,Utility,18,1.8000
+A,8,1000,13,States Avenue,Property,23,2.3000
+A,8,1000,14,Virginia Avenue,Property,27,2.7000
+A,8,1000,15,Pennsylvania Railroad,Railroad,30,3.0000
+A,8,1000,16,St. James Place,Property,29,2.9000
+A,8,1000,17,Community Chest,Community Chest,16,1.6000
+A,8,1000,18,Tennessee Avenue,Property,31,3.1000
+A,8,1000,19,New York Avenue,Property,33,3.3000
+A,8,1000,20,Free Parking,Free Parking,32,3.2000
+A,8,1000,21,Kentucky Avenue,Property,30,3.0000
+A,8,1000,22,Chance,Chance,9,0.9000
+A,8,1000,23,Indiana Avenue,Property,20,2.0000
+A,8,1000,24,Illinois Avenue,Property,31,3.1000
+A,8,1000,25,B&O Railroad,Railroad,34,3.4000
+A,8,1000,26,Atlantic Avenue,Property,36,3.6000
+A,8,1000,27,Ventnor Avenue,Property,24,2.4000
+A,8,1000,28,Water Works,Utility,32,3.2000
+A,8,1000,29,Marvin Gardens,Property,19,1.9000
+A,8,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,8,1000,31,Pacific Avenue,Property,21,2.1000
+A,8,1000,32,North Carolina Avenue,Property,37,3.7000
+A,8,1000,33,Community Chest,Community Chest,15,1.5000
+A,8,1000,34,Pennsylvania Avenue,Property,38,3.8000
+A,8,1000,35,Short Line,Railroad,23,2.3000
+A,8,1000,36,Chance,Chance,8,0.8000
+A,8,1000,37,Park Place,Property,17,1.7000
+A,8,1000,38,Luxury Tax,Tax,23,2.3000
+A,8,1000,39,Boardwalk,Property,28,2.8000
+A,8,10000,0,GO,GO,300,3.0000
+A,8,10000,1,Mediterranean Avenue,Property,228,2.2800
+A,8,10000,2,Community Chest,Community Chest,178,1.7800
+A,8,10000,3,Baltic Avenue,Property,207,2.0700
+A,8,10000,4,Income Tax,Tax,231,2.3100
+A,8,10000,5,Reading Railroad,Railroad,281,2.8100
+A,8,10000,6,Oriental Avenue,Property,239,2.3900
+A,8,10000,7,Chance,Chance,108,1.0800
+A,8,10000,8,Vermont Avenue,Property,234,2.3400
+A,8,10000,9,Connecticut Avenue,Property,243,2.4300
+A,8,10000,10,Jail / Just Visiting,Jail,706,7.0600
+A,8,10000,11,St. Charles Place,Property,291,2.9100
+A,8,10000,12,Electric Company,Utility,240,2.4000
+A,8,10000,13,States Avenue,Property,227,2.2700
+A,8,10000,14,Virginia Avenue,Property,237,2.3700
+A,8,10000,15,Pennsylvania Railroad,Railroad,281,2.8100
+A,8,10000,16,St. James Place,Property,284,2.8400
+A,8,10000,17,Community Chest,Community Chest,253,2.5300
+A,8,10000,18,Tennessee Avenue,Property,309,3.0900
+A,8,10000,19,New York Avenue,Property,302,3.0200
+A,8,10000,20,Free Parking,Free Parking,281,2.8100
+A,8,10000,21,Kentucky Avenue,Property,301,3.0100
+A,8,10000,22,Chance,Chance,101,1.0100
+A,8,10000,23,Indiana Avenue,Property,269,2.6900
+A,8,10000,24,Illinois Avenue,Property,299,2.9900
+A,8,10000,25,B&O Railroad,Railroad,297,2.9700
+A,8,10000,26,Atlantic Avenue,Property,263,2.6300
+A,8,10000,27,Ventnor Avenue,Property,271,2.7100
+A,8,10000,28,Water Works,Utility,302,3.0200
+A,8,10000,29,Marvin Gardens,Property,225,2.2500
+A,8,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,8,10000,31,Pacific Avenue,Property,245,2.4500
+A,8,10000,32,North Carolina Avenue,Property,275,2.7500
+A,8,10000,33,Community Chest,Community Chest,215,2.1500
+A,8,10000,34,Pennsylvania Avenue,Property,270,2.7000
+A,8,10000,35,Short Line,Railroad,254,2.5400
+A,8,10000,36,Chance,Chance,87,0.8700
+A,8,10000,37,Park Place,Property,200,2.0000
+A,8,10000,38,Luxury Tax,Tax,204,2.0400
+A,8,10000,39,Boardwalk,Property,262,2.6200
+A,8,100000,0,GO,GO,3104,3.1040
+A,8,100000,1,Mediterranean Avenue,Property,2028,2.0280
+A,8,100000,2,Community Chest,Community Chest,1899,1.8990
+A,8,100000,3,Baltic Avenue,Property,2179,2.1790
+A,8,100000,4,Income Tax,Tax,2385,2.3850
+A,8,100000,5,Reading Railroad,Railroad,2796,2.7960
+A,8,100000,6,Oriental Avenue,Property,2320,2.3200
+A,8,100000,7,Chance,Chance,947,0.9470
+A,8,100000,8,Vermont Avenue,Property,2304,2.3040
+A,8,100000,9,Connecticut Avenue,Property,2341,2.3410
+A,8,100000,10,Jail / Just Visiting,Jail,6873,6.8730
+A,8,100000,11,St. Charles Place,Property,2794,2.7940
+A,8,100000,12,Electric Company,Utility,2449,2.4490
+A,8,100000,13,States Avenue,Property,2354,2.3540
+A,8,100000,14,Virginia Avenue,Property,2353,2.3530
+A,8,100000,15,Pennsylvania Railroad,Railroad,2945,2.9450
+A,8,100000,16,St. James Place,Property,2699,2.6990
+A,8,100000,17,Community Chest,Community Chest,2720,2.7200
+A,8,100000,18,Tennessee Avenue,Property,2926,2.9260
+A,8,100000,19,New York Avenue,Property,3209,3.2090
+A,8,100000,20,Free Parking,Free Parking,2798,2.7980
+A,8,100000,21,Kentucky Avenue,Property,2812,2.8120
+A,8,100000,22,Chance,Chance,1092,1.0920
+A,8,100000,23,Indiana Avenue,Property,2635,2.6350
+A,8,100000,24,Illinois Avenue,Property,3109,3.1090
+A,8,100000,25,B&O Railroad,Railroad,3023,3.0230
+A,8,100000,26,Atlantic Avenue,Property,2736,2.7360
+A,8,100000,27,Ventnor Avenue,Property,2663,2.6630
+A,8,100000,28,Water Works,Utility,2831,2.8310
+A,8,100000,29,Marvin Gardens,Property,2506,2.5060
+A,8,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,8,100000,31,Pacific Avenue,Property,2577,2.5770
+A,8,100000,32,North Carolina Avenue,Property,2731,2.7310
+A,8,100000,33,Community Chest,Community Chest,2269,2.2690
+A,8,100000,34,Pennsylvania Avenue,Property,2588,2.5880
+A,8,100000,35,Short Line,Railroad,2389,2.3890
+A,8,100000,36,Chance,Chance,885,0.8850
+A,8,100000,37,Park Place,Property,2065,2.0650
+A,8,100000,38,Luxury Tax,Tax,2203,2.2030
+A,8,100000,39,Boardwalk,Property,2463,2.4630
+A,8,1000000,0,GO,GO,31124,3.1124
+A,8,1000000,1,Mediterranean Avenue,Property,20628,2.0628
+A,8,1000000,2,Community Chest,Community Chest,19169,1.9169
+A,8,1000000,3,Baltic Avenue,Property,21206,2.1206
+A,8,1000000,4,Income Tax,Tax,22963,2.2963
+A,8,1000000,5,Reading Railroad,Railroad,29035,2.9035
+A,8,1000000,6,Oriental Avenue,Property,22837,2.2837
+A,8,1000000,7,Chance,Chance,9059,0.9059
+A,8,1000000,8,Vermont Avenue,Property,23516,2.3516
+A,8,1000000,9,Connecticut Avenue,Property,23132,2.3132
+A,8,1000000,10,Jail / Just Visiting,Jail,68655,6.8655
+A,8,1000000,11,St. Charles Place,Property,27093,2.7093
+A,8,1000000,12,Electric Company,Utility,24448,2.4448
+A,8,1000000,13,States Avenue,Property,23754,2.3754
+A,8,1000000,14,Virginia Avenue,Property,23695,2.3695
+A,8,1000000,15,Pennsylvania Railroad,Railroad,29475,2.9475
+A,8,1000000,16,St. James Place,Property,27306,2.7306
+A,8,1000000,17,Community Chest,Community Chest,26996,2.6996
+A,8,1000000,18,Tennessee Avenue,Property,28766,2.8766
+A,8,1000000,19,New York Avenue,Property,31567,3.1567
+A,8,1000000,20,Free Parking,Free Parking,27741,2.7741
+A,8,1000000,21,Kentucky Avenue,Property,28456,2.8456
+A,8,1000000,22,Chance,Chance,10523,1.0523
+A,8,1000000,23,Indiana Avenue,Property,26946,2.6946
+A,8,1000000,24,Illinois Avenue,Property,31975,3.1975
+A,8,1000000,25,B&O Railroad,Railroad,29899,2.9899
+A,8,1000000,26,Atlantic Avenue,Property,27252,2.7252
+A,8,1000000,27,Ventnor Avenue,Property,26347,2.6347
+A,8,1000000,28,Water Works,Utility,27926,2.7926
+A,8,1000000,29,Marvin Gardens,Property,25289,2.5289
+A,8,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,8,1000000,31,Pacific Avenue,Property,26315,2.6315
+A,8,1000000,32,North Carolina Avenue,Property,27035,2.7035
+A,8,1000000,33,Community Chest,Community Chest,23067,2.3067
+A,8,1000000,34,Pennsylvania Avenue,Property,25504,2.5504
+A,8,1000000,35,Short Line,Railroad,23739,2.3739
+A,8,1000000,36,Chance,Chance,8990,0.8990
+A,8,1000000,37,Park Place,Property,21112,2.1112
+A,8,1000000,38,Luxury Tax,Tax,22355,2.2355
+A,8,1000000,39,Boardwalk,Property,25105,2.5105
+A,9,1000,0,GO,GO,35,3.5000
+A,9,1000,1,Mediterranean Avenue,Property,20,2.0000
+A,9,1000,2,Community Chest,Community Chest,16,1.6000
+A,9,1000,3,Baltic Avenue,Property,21,2.1000
+A,9,1000,4,Income Tax,Tax,22,2.2000
+A,9,1000,5,Reading Railroad,Railroad,26,2.6000
+A,9,1000,6,Oriental Avenue,Property,25,2.5000
+A,9,1000,7,Chance,Chance,11,1.1000
+A,9,1000,8,Vermont Avenue,Property,32,3.2000
+A,9,1000,9,Connecticut Avenue,Property,26,2.6000
+A,9,1000,10,Jail / Just Visiting,Jail,64,6.4000
+A,9,1000,11,St. Charles Place,Property,25,2.5000
+A,9,1000,12,Electric Company,Utility,27,2.7000
+A,9,1000,13,States Avenue,Property,24,2.4000
+A,9,1000,14,Virginia Avenue,Property,24,2.4000
+A,9,1000,15,Pennsylvania Railroad,Railroad,29,2.9000
+A,9,1000,16,St. James Place,Property,34,3.4000
+A,9,1000,17,Community Chest,Community Chest,29,2.9000
+A,9,1000,18,Tennessee Avenue,Property,24,2.4000
+A,9,1000,19,New York Avenue,Property,31,3.1000
+A,9,1000,20,Free Parking,Free Parking,25,2.5000
+A,9,1000,21,Kentucky Avenue,Property,32,3.2000
+A,9,1000,22,Chance,Chance,15,1.5000
+A,9,1000,23,Indiana Avenue,Property,22,2.2000
+A,9,1000,24,Illinois Avenue,Property,27,2.7000
+A,9,1000,25,B&O Railroad,Railroad,29,2.9000
+A,9,1000,26,Atlantic Avenue,Property,29,2.9000
+A,9,1000,27,Ventnor Avenue,Property,31,3.1000
+A,9,1000,28,Water Works,Utility,22,2.2000
+A,9,1000,29,Marvin Gardens,Property,25,2.5000
+A,9,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,9,1000,31,Pacific Avenue,Property,25,2.5000
+A,9,1000,32,North Carolina Avenue,Property,27,2.7000
+A,9,1000,33,Community Chest,Community Chest,23,2.3000
+A,9,1000,34,Pennsylvania Avenue,Property,20,2.0000
+A,9,1000,35,Short Line,Railroad,33,3.3000
+A,9,1000,36,Chance,Chance,9,0.9000
+A,9,1000,37,Park Place,Property,16,1.6000
+A,9,1000,38,Luxury Tax,Tax,19,1.9000
+A,9,1000,39,Boardwalk,Property,26,2.6000
+A,9,10000,0,GO,GO,312,3.1200
+A,9,10000,1,Mediterranean Avenue,Property,219,2.1900
+A,9,10000,2,Community Chest,Community Chest,171,1.7100
+A,9,10000,3,Baltic Avenue,Property,200,2.0000
+A,9,10000,4,Income Tax,Tax,234,2.3400
+A,9,10000,5,Reading Railroad,Railroad,277,2.7700
+A,9,10000,6,Oriental Avenue,Property,236,2.3600
+A,9,10000,7,Chance,Chance,95,0.9500
+A,9,10000,8,Vermont Avenue,Property,242,2.4200
+A,9,10000,9,Connecticut Avenue,Property,228,2.2800
+A,9,10000,10,Jail / Just Visiting,Jail,718,7.1800
+A,9,10000,11,St. Charles Place,Property,263,2.6300
+A,9,10000,12,Electric Company,Utility,232,2.3200
+A,9,10000,13,States Avenue,Property,240,2.4000
+A,9,10000,14,Virginia Avenue,Property,244,2.4400
+A,9,10000,15,Pennsylvania Railroad,Railroad,280,2.8000
+A,9,10000,16,St. James Place,Property,278,2.7800
+A,9,10000,17,Community Chest,Community Chest,276,2.7600
+A,9,10000,18,Tennessee Avenue,Property,287,2.8700
+A,9,10000,19,New York Avenue,Property,326,3.2600
+A,9,10000,20,Free Parking,Free Parking,315,3.1500
+A,9,10000,21,Kentucky Avenue,Property,293,2.9300
+A,9,10000,22,Chance,Chance,103,1.0300
+A,9,10000,23,Indiana Avenue,Property,252,2.5200
+A,9,10000,24,Illinois Avenue,Property,324,3.2400
+A,9,10000,25,B&O Railroad,Railroad,333,3.3300
+A,9,10000,26,Atlantic Avenue,Property,258,2.5800
+A,9,10000,27,Ventnor Avenue,Property,252,2.5200
+A,9,10000,28,Water Works,Utility,263,2.6300
+A,9,10000,29,Marvin Gardens,Property,239,2.3900
+A,9,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,9,10000,31,Pacific Avenue,Property,255,2.5500
+A,9,10000,32,North Carolina Avenue,Property,281,2.8100
+A,9,10000,33,Community Chest,Community Chest,242,2.4200
+A,9,10000,34,Pennsylvania Avenue,Property,242,2.4200
+A,9,10000,35,Short Line,Railroad,243,2.4300
+A,9,10000,36,Chance,Chance,91,0.9100
+A,9,10000,37,Park Place,Property,202,2.0200
+A,9,10000,38,Luxury Tax,Tax,224,2.2400
+A,9,10000,39,Boardwalk,Property,230,2.3000
+A,9,100000,0,GO,GO,3122,3.1220
+A,9,100000,1,Mediterranean Avenue,Property,2078,2.0780
+A,9,100000,2,Community Chest,Community Chest,1854,1.8540
+A,9,100000,3,Baltic Avenue,Property,2068,2.0680
+A,9,100000,4,Income Tax,Tax,2294,2.2940
+A,9,100000,5,Reading Railroad,Railroad,2903,2.9030
+A,9,100000,6,Oriental Avenue,Property,2300,2.3000
+A,9,100000,7,Chance,Chance,881,0.8810
+A,9,100000,8,Vermont Avenue,Property,2278,2.2780
+A,9,100000,9,Connecticut Avenue,Property,2326,2.3260
+A,9,100000,10,Jail / Just Visiting,Jail,6959,6.9590
+A,9,100000,11,St. Charles Place,Property,2687,2.6870
+A,9,100000,12,Electric Company,Utility,2413,2.4130
+A,9,100000,13,States Avenue,Property,2356,2.3560
+A,9,100000,14,Virginia Avenue,Property,2367,2.3670
+A,9,100000,15,Pennsylvania Railroad,Railroad,2981,2.9810
+A,9,100000,16,St. James Place,Property,2747,2.7470
+A,9,100000,17,Community Chest,Community Chest,2684,2.6840
+A,9,100000,18,Tennessee Avenue,Property,2924,2.9240
+A,9,100000,19,New York Avenue,Property,3149,3.1490
+A,9,100000,20,Free Parking,Free Parking,2851,2.8510
+A,9,100000,21,Kentucky Avenue,Property,2792,2.7920
+A,9,100000,22,Chance,Chance,1055,1.0550
+A,9,100000,23,Indiana Avenue,Property,2719,2.7190
+A,9,100000,24,Illinois Avenue,Property,3174,3.1740
+A,9,100000,25,B&O Railroad,Railroad,3106,3.1060
+A,9,100000,26,Atlantic Avenue,Property,2653,2.6530
+A,9,100000,27,Ventnor Avenue,Property,2593,2.5930
+A,9,100000,28,Water Works,Utility,2763,2.7630
+A,9,100000,29,Marvin Gardens,Property,2523,2.5230
+A,9,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,9,100000,31,Pacific Avenue,Property,2639,2.6390
+A,9,100000,32,North Carolina Avenue,Property,2701,2.7010
+A,9,100000,33,Community Chest,Community Chest,2280,2.2800
+A,9,100000,34,Pennsylvania Avenue,Property,2556,2.5560
+A,9,100000,35,Short Line,Railroad,2394,2.3940
+A,9,100000,36,Chance,Chance,882,0.8820
+A,9,100000,37,Park Place,Property,2091,2.0910
+A,9,100000,38,Luxury Tax,Tax,2257,2.2570
+A,9,100000,39,Boardwalk,Property,2600,2.6000
+A,9,1000000,0,GO,GO,31340,3.1340
+A,9,1000000,1,Mediterranean Avenue,Property,20341,2.0341
+A,9,1000000,2,Community Chest,Community Chest,19148,1.9148
+A,9,1000000,3,Baltic Avenue,Property,21139,2.1139
+A,9,1000000,4,Income Tax,Tax,23093,2.3093
+A,9,1000000,5,Reading Railroad,Railroad,28841,2.8841
+A,9,1000000,6,Oriental Avenue,Property,22704,2.2704
+A,9,1000000,7,Chance,Chance,8967,0.8967
+A,9,1000000,8,Vermont Avenue,Property,23460,2.3460
+A,9,1000000,9,Connecticut Avenue,Property,23219,2.3219
+A,9,1000000,10,Jail / Just Visiting,Jail,69013,6.9013
+A,9,1000000,11,St. Charles Place,Property,26656,2.6656
+A,9,1000000,12,Electric Company,Utility,24763,2.4763
+A,9,1000000,13,States Avenue,Property,23887,2.3887
+A,9,1000000,14,Virginia Avenue,Property,23619,2.3619
+A,9,1000000,15,Pennsylvania Railroad,Railroad,29762,2.9762
+A,9,1000000,16,St. James Place,Property,27015,2.7015
+A,9,1000000,17,Community Chest,Community Chest,27052,2.7052
+A,9,1000000,18,Tennessee Avenue,Property,29018,2.9018
+A,9,1000000,19,New York Avenue,Property,31393,3.1393
+A,9,1000000,20,Free Parking,Free Parking,27855,2.7855
+A,9,1000000,21,Kentucky Avenue,Property,28400,2.8400
+A,9,1000000,22,Chance,Chance,10624,1.0624
+A,9,1000000,23,Indiana Avenue,Property,27009,2.7009
+A,9,1000000,24,Illinois Avenue,Property,31763,3.1763
+A,9,1000000,25,B&O Railroad,Railroad,30015,3.0015
+A,9,1000000,26,Atlantic Avenue,Property,27392,2.7392
+A,9,1000000,27,Ventnor Avenue,Property,26201,2.6201
+A,9,1000000,28,Water Works,Utility,27588,2.7588
+A,9,1000000,29,Marvin Gardens,Property,25315,2.5315
+A,9,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,9,1000000,31,Pacific Avenue,Property,26280,2.6280
+A,9,1000000,32,North Carolina Avenue,Property,27267,2.7267
+A,9,1000000,33,Community Chest,Community Chest,23193,2.3193
+A,9,1000000,34,Pennsylvania Avenue,Property,25527,2.5527
+A,9,1000000,35,Short Line,Railroad,23819,2.3819
+A,9,1000000,36,Chance,Chance,8881,0.8881
+A,9,1000000,37,Park Place,Property,20929,2.0929
+A,9,1000000,38,Luxury Tax,Tax,22091,2.2091
+A,9,1000000,39,Boardwalk,Property,25421,2.5421
+A,10,1000,0,GO,GO,36,3.6000
+A,10,1000,1,Mediterranean Avenue,Property,20,2.0000
+A,10,1000,2,Community Chest,Community Chest,24,2.4000
+A,10,1000,3,Baltic Avenue,Property,15,1.5000
+A,10,1000,4,Income Tax,Tax,27,2.7000
+A,10,1000,5,Reading Railroad,Railroad,24,2.4000
+A,10,1000,6,Oriental Avenue,Property,23,2.3000
+A,10,1000,7,Chance,Chance,13,1.3000
+A,10,1000,8,Vermont Avenue,Property,18,1.8000
+A,10,1000,9,Connecticut Avenue,Property,19,1.9000
+A,10,1000,10,Jail / Just Visiting,Jail,71,7.1000
+A,10,1000,11,St. Charles Place,Property,29,2.9000
+A,10,1000,12,Electric Company,Utility,19,1.9000
+A,10,1000,13,States Avenue,Property,34,3.4000
+A,10,1000,14,Virginia Avenue,Property,19,1.9000
+A,10,1000,15,Pennsylvania Railroad,Railroad,27,2.7000
+A,10,1000,16,St. James Place,Property,27,2.7000
+A,10,1000,17,Community Chest,Community Chest,29,2.9000
+A,10,1000,18,Tennessee Avenue,Property,23,2.3000
+A,10,1000,19,New York Avenue,Property,34,3.4000
+A,10,1000,20,Free Parking,Free Parking,29,2.9000
+A,10,1000,21,Kentucky Avenue,Property,26,2.6000
+A,10,1000,22,Chance,Chance,6,0.6000
+A,10,1000,23,Indiana Avenue,Property,30,3.0000
+A,10,1000,24,Illinois Avenue,Property,30,3.0000
+A,10,1000,25,B&O Railroad,Railroad,37,3.7000
+A,10,1000,26,Atlantic Avenue,Property,27,2.7000
+A,10,1000,27,Ventnor Avenue,Property,32,3.2000
+A,10,1000,28,Water Works,Utility,25,2.5000
+A,10,1000,29,Marvin Gardens,Property,19,1.9000
+A,10,1000,30,Go to Jail,Go to Jail,0,0.0000
+A,10,1000,31,Pacific Avenue,Property,28,2.8000
+A,10,1000,32,North Carolina Avenue,Property,31,3.1000
+A,10,1000,33,Community Chest,Community Chest,26,2.6000
+A,10,1000,34,Pennsylvania Avenue,Property,23,2.3000
+A,10,1000,35,Short Line,Railroad,23,2.3000
+A,10,1000,36,Chance,Chance,10,1.0000
+A,10,1000,37,Park Place,Property,20,2.0000
+A,10,1000,38,Luxury Tax,Tax,21,2.1000
+A,10,1000,39,Boardwalk,Property,26,2.6000
+A,10,10000,0,GO,GO,317,3.1700
+A,10,10000,1,Mediterranean Avenue,Property,207,2.0700
+A,10,10000,2,Community Chest,Community Chest,214,2.1400
+A,10,10000,3,Baltic Avenue,Property,221,2.2100
+A,10,10000,4,Income Tax,Tax,217,2.1700
+A,10,10000,5,Reading Railroad,Railroad,283,2.8300
+A,10,10000,6,Oriental Avenue,Property,209,2.0900
+A,10,10000,7,Chance,Chance,93,0.9300
+A,10,10000,8,Vermont Avenue,Property,230,2.3000
+A,10,10000,9,Connecticut Avenue,Property,222,2.2200
+A,10,10000,10,Jail / Just Visiting,Jail,681,6.8100
+A,10,10000,11,St. Charles Place,Property,265,2.6500
+A,10,10000,12,Electric Company,Utility,220,2.2000
+A,10,10000,13,States Avenue,Property,234,2.3400
+A,10,10000,14,Virginia Avenue,Property,251,2.5100
+A,10,10000,15,Pennsylvania Railroad,Railroad,289,2.8900
+A,10,10000,16,St. James Place,Property,282,2.8200
+A,10,10000,17,Community Chest,Community Chest,262,2.6200
+A,10,10000,18,Tennessee Avenue,Property,268,2.6800
+A,10,10000,19,New York Avenue,Property,319,3.1900
+A,10,10000,20,Free Parking,Free Parking,282,2.8200
+A,10,10000,21,Kentucky Avenue,Property,291,2.9100
+A,10,10000,22,Chance,Chance,92,0.9200
+A,10,10000,23,Indiana Avenue,Property,278,2.7800
+A,10,10000,24,Illinois Avenue,Property,314,3.1400
+A,10,10000,25,B&O Railroad,Railroad,336,3.3600
+A,10,10000,26,Atlantic Avenue,Property,272,2.7200
+A,10,10000,27,Ventnor Avenue,Property,271,2.7100
+A,10,10000,28,Water Works,Utility,272,2.7200
+A,10,10000,29,Marvin Gardens,Property,253,2.5300
+A,10,10000,30,Go to Jail,Go to Jail,0,0.0000
+A,10,10000,31,Pacific Avenue,Property,233,2.3300
+A,10,10000,32,North Carolina Avenue,Property,308,3.0800
+A,10,10000,33,Community Chest,Community Chest,236,2.3600
+A,10,10000,34,Pennsylvania Avenue,Property,268,2.6800
+A,10,10000,35,Short Line,Railroad,228,2.2800
+A,10,10000,36,Chance,Chance,85,0.8500
+A,10,10000,37,Park Place,Property,215,2.1500
+A,10,10000,38,Luxury Tax,Tax,231,2.3100
+A,10,10000,39,Boardwalk,Property,251,2.5100
+A,10,100000,0,GO,GO,3107,3.1070
+A,10,100000,1,Mediterranean Avenue,Property,2023,2.0230
+A,10,100000,2,Community Chest,Community Chest,1976,1.9760
+A,10,100000,3,Baltic Avenue,Property,2130,2.1300
+A,10,100000,4,Income Tax,Tax,2363,2.3630
+A,10,100000,5,Reading Railroad,Railroad,2829,2.8290
+A,10,100000,6,Oriental Avenue,Property,2238,2.2380
+A,10,100000,7,Chance,Chance,872,0.8720
+A,10,100000,8,Vermont Avenue,Property,2331,2.3310
+A,10,100000,9,Connecticut Avenue,Property,2354,2.3540
+A,10,100000,10,Jail / Just Visiting,Jail,6889,6.8890
+A,10,100000,11,St. Charles Place,Property,2716,2.7160
+A,10,100000,12,Electric Company,Utility,2357,2.3570
+A,10,100000,13,States Avenue,Property,2428,2.4280
+A,10,100000,14,Virginia Avenue,Property,2401,2.4010
+A,10,100000,15,Pennsylvania Railroad,Railroad,2888,2.8880
+A,10,100000,16,St. James Place,Property,2710,2.7100
+A,10,100000,17,Community Chest,Community Chest,2634,2.6340
+A,10,100000,18,Tennessee Avenue,Property,2880,2.8800
+A,10,100000,19,New York Avenue,Property,3195,3.1950
+A,10,100000,20,Free Parking,Free Parking,2764,2.7640
+A,10,100000,21,Kentucky Avenue,Property,2941,2.9410
+A,10,100000,22,Chance,Chance,1035,1.0350
+A,10,100000,23,Indiana Avenue,Property,2709,2.7090
+A,10,100000,24,Illinois Avenue,Property,3140,3.1400
+A,10,100000,25,B&O Railroad,Railroad,3103,3.1030
+A,10,100000,26,Atlantic Avenue,Property,2697,2.6970
+A,10,100000,27,Ventnor Avenue,Property,2597,2.5970
+A,10,100000,28,Water Works,Utility,2751,2.7510
+A,10,100000,29,Marvin Gardens,Property,2485,2.4850
+A,10,100000,30,Go to Jail,Go to Jail,0,0.0000
+A,10,100000,31,Pacific Avenue,Property,2573,2.5730
+A,10,100000,32,North Carolina Avenue,Property,2788,2.7880
+A,10,100000,33,Community Chest,Community Chest,2370,2.3700
+A,10,100000,34,Pennsylvania Avenue,Property,2523,2.5230
+A,10,100000,35,Short Line,Railroad,2423,2.4230
+A,10,100000,36,Chance,Chance,867,0.8670
+A,10,100000,37,Park Place,Property,2114,2.1140
+A,10,100000,38,Luxury Tax,Tax,2270,2.2700
+A,10,100000,39,Boardwalk,Property,2529,2.5290
+A,10,1000000,0,GO,GO,31114,3.1114
+A,10,1000000,1,Mediterranean Avenue,Property,20614,2.0614
+A,10,1000000,2,Community Chest,Community Chest,19182,1.9182
+A,10,1000000,3,Baltic Avenue,Property,20967,2.0967
+A,10,1000000,4,Income Tax,Tax,23243,2.3243
+A,10,1000000,5,Reading Railroad,Railroad,29049,2.9049
+A,10,1000000,6,Oriental Avenue,Property,22644,2.2644
+A,10,1000000,7,Chance,Chance,8757,0.8757
+A,10,1000000,8,Vermont Avenue,Property,23625,2.3625
+A,10,1000000,9,Connecticut Avenue,Property,23385,2.3385
+A,10,1000000,10,Jail / Just Visiting,Jail,68714,6.8714
+A,10,1000000,11,St. Charles Place,Property,26760,2.6760
+A,10,1000000,12,Electric Company,Utility,24351,2.4351
+A,10,1000000,13,States Avenue,Property,23905,2.3905
+A,10,1000000,14,Virginia Avenue,Property,23607,2.3607
+A,10,1000000,15,Pennsylvania Railroad,Railroad,29812,2.9812
+A,10,1000000,16,St. James Place,Property,27326,2.7326
+A,10,1000000,17,Community Chest,Community Chest,26993,2.6993
+A,10,1000000,18,Tennessee Avenue,Property,28829,2.8829
+A,10,1000000,19,New York Avenue,Property,31622,3.1622
+A,10,1000000,20,Free Parking,Free Parking,27949,2.7949
+A,10,1000000,21,Kentucky Avenue,Property,28414,2.8414
+A,10,1000000,22,Chance,Chance,10659,1.0659
+A,10,1000000,23,Indiana Avenue,Property,27100,2.7100
+A,10,1000000,24,Illinois Avenue,Property,32045,3.2045
+A,10,1000000,25,B&O Railroad,Railroad,30106,3.0106
+A,10,1000000,26,Atlantic Avenue,Property,27245,2.7245
+A,10,1000000,27,Ventnor Avenue,Property,26144,2.6144
+A,10,1000000,28,Water Works,Utility,27591,2.7591
+A,10,1000000,29,Marvin Gardens,Property,25260,2.5260
+A,10,1000000,30,Go to Jail,Go to Jail,0,0.0000
+A,10,1000000,31,Pacific Avenue,Property,26422,2.6422
+A,10,1000000,32,North Carolina Avenue,Property,27084,2.7084
+A,10,1000000,33,Community Chest,Community Chest,23167,2.3167
+A,10,1000000,34,Pennsylvania Avenue,Property,25389,2.5389
+A,10,1000000,35,Short Line,Railroad,23633,2.3633
+A,10,1000000,36,Chance,Chance,9093,0.9093
+A,10,1000000,37,Park Place,Property,20772,2.0772
+A,10,1000000,38,Luxury Tax,Tax,22292,2.2292
+A,10,1000000,39,Boardwalk,Property,25136,2.5136
+B,1,1000,0,GO,GO,24,2.4000
+B,1,1000,1,Mediterranean Avenue,Property,22,2.2000
+B,1,1000,2,Community Chest,Community Chest,17,1.7000
+B,1,1000,3,Baltic Avenue,Property,21,2.1000
+B,1,1000,4,Income Tax,Tax,31,3.1000
+B,1,1000,5,Reading Railroad,Railroad,27,2.7000
+B,1,1000,6,Oriental Avenue,Property,21,2.1000
+B,1,1000,7,Chance,Chance,4,0.4000
+B,1,1000,8,Vermont Avenue,Property,21,2.1000
+B,1,1000,9,Connecticut Avenue,Property,17,1.7000
+B,1,1000,10,Jail / Just Visiting,Jail,149,14.9000
+B,1,1000,11,St. Charles Place,Property,25,2.5000
+B,1,1000,12,Electric Company,Utility,22,2.2000
+B,1,1000,13,States Avenue,Property,21,2.1000
+B,1,1000,14,Virginia Avenue,Property,31,3.1000
+B,1,1000,15,Pennsylvania Railroad,Railroad,24,2.4000
+B,1,1000,16,St. James Place,Property,26,2.6000
+B,1,1000,17,Community Chest,Community Chest,16,1.6000
+B,1,1000,18,Tennessee Avenue,Property,25,2.5000
+B,1,1000,19,New York Avenue,Property,37,3.7000
+B,1,1000,20,Free Parking,Free Parking,15,1.5000
+B,1,1000,21,Kentucky Avenue,Property,31,3.1000
+B,1,1000,22,Chance,Chance,9,0.9000
+B,1,1000,23,Indiana Avenue,Property,26,2.6000
+B,1,1000,24,Illinois Avenue,Property,24,2.4000
+B,1,1000,25,B&O Railroad,Railroad,29,2.9000
+B,1,1000,26,Atlantic Avenue,Property,26,2.6000
+B,1,1000,27,Ventnor Avenue,Property,22,2.2000
+B,1,1000,28,Water Works,Utility,30,3.0000
+B,1,1000,29,Marvin Gardens,Property,24,2.4000
+B,1,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,1,1000,31,Pacific Avenue,Property,23,2.3000
+B,1,1000,32,North Carolina Avenue,Property,27,2.7000
+B,1,1000,33,Community Chest,Community Chest,22,2.2000
+B,1,1000,34,Pennsylvania Avenue,Property,21,2.1000
+B,1,1000,35,Short Line,Railroad,22,2.2000
+B,1,1000,36,Chance,Chance,12,1.2000
+B,1,1000,37,Park Place,Property,15,1.5000
+B,1,1000,38,Luxury Tax,Tax,26,2.6000
+B,1,1000,39,Boardwalk,Property,15,1.5000
+B,1,10000,0,GO,GO,274,2.7400
+B,1,10000,1,Mediterranean Avenue,Property,180,1.8000
+B,1,10000,2,Community Chest,Community Chest,173,1.7300
+B,1,10000,3,Baltic Avenue,Property,220,2.2000
+B,1,10000,4,Income Tax,Tax,214,2.1400
+B,1,10000,5,Reading Railroad,Railroad,259,2.5900
+B,1,10000,6,Oriental Avenue,Property,207,2.0700
+B,1,10000,7,Chance,Chance,77,0.7700
+B,1,10000,8,Vermont Avenue,Property,208,2.0800
+B,1,10000,9,Connecticut Avenue,Property,222,2.2200
+B,1,10000,10,Jail / Just Visiting,Jail,1377,13.7700
+B,1,10000,11,St. Charles Place,Property,263,2.6300
+B,1,10000,12,Electric Company,Utility,241,2.4100
+B,1,10000,13,States Avenue,Property,216,2.1600
+B,1,10000,14,Virginia Avenue,Property,235,2.3500
+B,1,10000,15,Pennsylvania Railroad,Railroad,279,2.7900
+B,1,10000,16,St. James Place,Property,272,2.7200
+B,1,10000,17,Community Chest,Community Chest,212,2.1200
+B,1,10000,18,Tennessee Avenue,Property,268,2.6800
+B,1,10000,19,New York Avenue,Property,282,2.8200
+B,1,10000,20,Free Parking,Free Parking,279,2.7900
+B,1,10000,21,Kentucky Avenue,Property,264,2.6400
+B,1,10000,22,Chance,Chance,113,1.1300
+B,1,10000,23,Indiana Avenue,Property,279,2.7900
+B,1,10000,24,Illinois Avenue,Property,277,2.7700
+B,1,10000,25,B&O Railroad,Railroad,279,2.7900
+B,1,10000,26,Atlantic Avenue,Property,243,2.4300
+B,1,10000,27,Ventnor Avenue,Property,250,2.5000
+B,1,10000,28,Water Works,Utility,234,2.3400
+B,1,10000,29,Marvin Gardens,Property,258,2.5800
+B,1,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,1,10000,31,Pacific Avenue,Property,255,2.5500
+B,1,10000,32,North Carolina Avenue,Property,244,2.4400
+B,1,10000,33,Community Chest,Community Chest,217,2.1700
+B,1,10000,34,Pennsylvania Avenue,Property,217,2.1700
+B,1,10000,35,Short Line,Railroad,215,2.1500
+B,1,10000,36,Chance,Chance,86,0.8600
+B,1,10000,37,Park Place,Property,191,1.9100
+B,1,10000,38,Luxury Tax,Tax,210,2.1000
+B,1,10000,39,Boardwalk,Property,210,2.1000
+B,1,100000,0,GO,GO,2888,2.8880
+B,1,100000,1,Mediterranean Avenue,Property,1954,1.9540
+B,1,100000,2,Community Chest,Community Chest,1817,1.8170
+B,1,100000,3,Baltic Avenue,Property,1907,1.9070
+B,1,100000,4,Income Tax,Tax,2189,2.1890
+B,1,100000,5,Reading Railroad,Railroad,2780,2.7800
+B,1,100000,6,Oriental Avenue,Property,2105,2.1050
+B,1,100000,7,Chance,Chance,851,0.8510
+B,1,100000,8,Vermont Avenue,Property,2203,2.2030
+B,1,100000,9,Connecticut Avenue,Property,2156,2.1560
+B,1,100000,10,Jail / Just Visiting,Jail,12618,12.6180
+B,1,100000,11,St. Charles Place,Property,2499,2.4990
+B,1,100000,12,Electric Company,Utility,2448,2.4480
+B,1,100000,13,States Avenue,Property,2230,2.2300
+B,1,100000,14,Virginia Avenue,Property,2397,2.3970
+B,1,100000,15,Pennsylvania Railroad,Railroad,2644,2.6440
+B,1,100000,16,St. James Place,Property,2691,2.6910
+B,1,100000,17,Community Chest,Community Chest,2338,2.3380
+B,1,100000,18,Tennessee Avenue,Property,2722,2.7220
+B,1,100000,19,New York Avenue,Property,2825,2.8250
+B,1,100000,20,Free Parking,Free Parking,2740,2.7400
+B,1,100000,21,Kentucky Avenue,Property,2624,2.6240
+B,1,100000,22,Chance,Chance,1034,1.0340
+B,1,100000,23,Indiana Avenue,Property,2634,2.6340
+B,1,100000,24,Illinois Avenue,Property,2928,2.9280
+B,1,100000,25,B&O Railroad,Railroad,2813,2.8130
+B,1,100000,26,Atlantic Avenue,Property,2494,2.4940
+B,1,100000,27,Ventnor Avenue,Property,2494,2.4940
+B,1,100000,28,Water Works,Utility,2577,2.5770
+B,1,100000,29,Marvin Gardens,Property,2453,2.4530
+B,1,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,1,100000,31,Pacific Avenue,Property,2420,2.4200
+B,1,100000,32,North Carolina Avenue,Property,2494,2.4940
+B,1,100000,33,Community Chest,Community Chest,2174,2.1740
+B,1,100000,34,Pennsylvania Avenue,Property,2418,2.4180
+B,1,100000,35,Short Line,Railroad,2226,2.2260
+B,1,100000,36,Chance,Chance,868,0.8680
+B,1,100000,37,Park Place,Property,1932,1.9320
+B,1,100000,38,Luxury Tax,Tax,2074,2.0740
+B,1,100000,39,Boardwalk,Property,2341,2.3410
+B,1,1000000,0,GO,GO,29006,2.9006
+B,1,1000000,1,Mediterranean Avenue,Property,19234,1.9234
+B,1,1000000,2,Community Chest,Community Chest,18069,1.8069
+B,1,1000000,3,Baltic Avenue,Property,19929,1.9929
+B,1,1000000,4,Income Tax,Tax,21543,2.1543
+B,1,1000000,5,Reading Railroad,Railroad,27242,2.7242
+B,1,1000000,6,Oriental Avenue,Property,21136,2.1136
+B,1,1000000,7,Chance,Chance,8432,0.8432
+B,1,1000000,8,Vermont Avenue,Property,21811,2.1811
+B,1,1000000,9,Connecticut Avenue,Property,21688,2.1688
+B,1,1000000,10,Jail / Just Visiting,Jail,125889,12.5889
+B,1,1000000,11,St. Charles Place,Property,24981,2.4981
+B,1,1000000,12,Electric Company,Utility,24933,2.4933
+B,1,1000000,13,States Avenue,Property,22056,2.2056
+B,1,1000000,14,Virginia Avenue,Property,23512,2.3512
+B,1,1000000,15,Pennsylvania Railroad,Railroad,26416,2.6416
+B,1,1000000,16,St. James Place,Property,26246,2.6246
+B,1,1000000,17,Community Chest,Community Chest,23562,2.3562
+B,1,1000000,18,Tennessee Avenue,Property,27532,2.7532
+B,1,1000000,19,New York Avenue,Property,28797,2.8797
+B,1,1000000,20,Free Parking,Free Parking,27617,2.7617
+B,1,1000000,21,Kentucky Avenue,Property,26112,2.6112
+B,1,1000000,22,Chance,Chance,10588,1.0588
+B,1,1000000,23,Indiana Avenue,Property,25450,2.5450
+B,1,1000000,24,Illinois Avenue,Property,29444,2.9444
+B,1,1000000,25,B&O Railroad,Railroad,28346,2.8346
+B,1,1000000,26,Atlantic Avenue,Property,25241,2.5241
+B,1,1000000,27,Ventnor Avenue,Property,24738,2.4738
+B,1,1000000,28,Water Works,Utility,26104,2.6104
+B,1,1000000,29,Marvin Gardens,Property,23889,2.3889
+B,1,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,1,1000000,31,Pacific Avenue,Property,24439,2.4439
+B,1,1000000,32,North Carolina Avenue,Property,25349,2.5349
+B,1,1000000,33,Community Chest,Community Chest,21750,2.1750
+B,1,1000000,34,Pennsylvania Avenue,Property,23981,2.3981
+B,1,1000000,35,Short Line,Railroad,22313,2.2313
+B,1,1000000,36,Chance,Chance,8544,0.8544
+B,1,1000000,37,Park Place,Property,19611,1.9611
+B,1,1000000,38,Luxury Tax,Tax,20556,2.0556
+B,1,1000000,39,Boardwalk,Property,23914,2.3914
+B,2,1000,0,GO,GO,34,3.4000
+B,2,1000,1,Mediterranean Avenue,Property,19,1.9000
+B,2,1000,2,Community Chest,Community Chest,16,1.6000
+B,2,1000,3,Baltic Avenue,Property,17,1.7000
+B,2,1000,4,Income Tax,Tax,18,1.8000
+B,2,1000,5,Reading Railroad,Railroad,23,2.3000
+B,2,1000,6,Oriental Avenue,Property,28,2.8000
+B,2,1000,7,Chance,Chance,8,0.8000
+B,2,1000,8,Vermont Avenue,Property,22,2.2000
+B,2,1000,9,Connecticut Avenue,Property,23,2.3000
+B,2,1000,10,Jail / Just Visiting,Jail,116,11.6000
+B,2,1000,11,St. Charles Place,Property,24,2.4000
+B,2,1000,12,Electric Company,Utility,22,2.2000
+B,2,1000,13,States Avenue,Property,31,3.1000
+B,2,1000,14,Virginia Avenue,Property,35,3.5000
+B,2,1000,15,Pennsylvania Railroad,Railroad,21,2.1000
+B,2,1000,16,St. James Place,Property,20,2.0000
+B,2,1000,17,Community Chest,Community Chest,26,2.6000
+B,2,1000,18,Tennessee Avenue,Property,32,3.2000
+B,2,1000,19,New York Avenue,Property,23,2.3000
+B,2,1000,20,Free Parking,Free Parking,28,2.8000
+B,2,1000,21,Kentucky Avenue,Property,30,3.0000
+B,2,1000,22,Chance,Chance,7,0.7000
+B,2,1000,23,Indiana Avenue,Property,19,1.9000
+B,2,1000,24,Illinois Avenue,Property,35,3.5000
+B,2,1000,25,B&O Railroad,Railroad,18,1.8000
+B,2,1000,26,Atlantic Avenue,Property,37,3.7000
+B,2,1000,27,Ventnor Avenue,Property,15,1.5000
+B,2,1000,28,Water Works,Utility,24,2.4000
+B,2,1000,29,Marvin Gardens,Property,32,3.2000
+B,2,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,2,1000,31,Pacific Avenue,Property,20,2.0000
+B,2,1000,32,North Carolina Avenue,Property,24,2.4000
+B,2,1000,33,Community Chest,Community Chest,20,2.0000
+B,2,1000,34,Pennsylvania Avenue,Property,30,3.0000
+B,2,1000,35,Short Line,Railroad,31,3.1000
+B,2,1000,36,Chance,Chance,8,0.8000
+B,2,1000,37,Park Place,Property,15,1.5000
+B,2,1000,38,Luxury Tax,Tax,17,1.7000
+B,2,1000,39,Boardwalk,Property,32,3.2000
+B,2,10000,0,GO,GO,320,3.2000
+B,2,10000,1,Mediterranean Avenue,Property,164,1.6400
+B,2,10000,2,Community Chest,Community Chest,176,1.7600
+B,2,10000,3,Baltic Avenue,Property,193,1.9300
+B,2,10000,4,Income Tax,Tax,213,2.1300
+B,2,10000,5,Reading Railroad,Railroad,268,2.6800
+B,2,10000,6,Oriental Avenue,Property,223,2.2300
+B,2,10000,7,Chance,Chance,95,0.9500
+B,2,10000,8,Vermont Avenue,Property,232,2.3200
+B,2,10000,9,Connecticut Avenue,Property,202,2.0200
+B,2,10000,10,Jail / Just Visiting,Jail,1244,12.4400
+B,2,10000,11,St. Charles Place,Property,238,2.3800
+B,2,10000,12,Electric Company,Utility,252,2.5200
+B,2,10000,13,States Avenue,Property,232,2.3200
+B,2,10000,14,Virginia Avenue,Property,285,2.8500
+B,2,10000,15,Pennsylvania Railroad,Railroad,229,2.2900
+B,2,10000,16,St. James Place,Property,256,2.5600
+B,2,10000,17,Community Chest,Community Chest,225,2.2500
+B,2,10000,18,Tennessee Avenue,Property,285,2.8500
+B,2,10000,19,New York Avenue,Property,286,2.8600
+B,2,10000,20,Free Parking,Free Parking,251,2.5100
+B,2,10000,21,Kentucky Avenue,Property,269,2.6900
+B,2,10000,22,Chance,Chance,92,0.9200
+B,2,10000,23,Indiana Avenue,Property,258,2.5800
+B,2,10000,24,Illinois Avenue,Property,307,3.0700
+B,2,10000,25,B&O Railroad,Railroad,259,2.5900
+B,2,10000,26,Atlantic Avenue,Property,266,2.6600
+B,2,10000,27,Ventnor Avenue,Property,220,2.2000
+B,2,10000,28,Water Works,Utility,265,2.6500
+B,2,10000,29,Marvin Gardens,Property,258,2.5800
+B,2,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,2,10000,31,Pacific Avenue,Property,235,2.3500
+B,2,10000,32,North Carolina Avenue,Property,233,2.3300
+B,2,10000,33,Community Chest,Community Chest,216,2.1600
+B,2,10000,34,Pennsylvania Avenue,Property,277,2.7700
+B,2,10000,35,Short Line,Railroad,230,2.3000
+B,2,10000,36,Chance,Chance,87,0.8700
+B,2,10000,37,Park Place,Property,198,1.9800
+B,2,10000,38,Luxury Tax,Tax,204,2.0400
+B,2,10000,39,Boardwalk,Property,257,2.5700
+B,2,100000,0,GO,GO,2936,2.9360
+B,2,100000,1,Mediterranean Avenue,Property,1931,1.9310
+B,2,100000,2,Community Chest,Community Chest,1784,1.7840
+B,2,100000,3,Baltic Avenue,Property,1910,1.9100
+B,2,100000,4,Income Tax,Tax,2189,2.1890
+B,2,100000,5,Reading Railroad,Railroad,2824,2.8240
+B,2,100000,6,Oriental Avenue,Property,2164,2.1640
+B,2,100000,7,Chance,Chance,846,0.8460
+B,2,100000,8,Vermont Avenue,Property,2284,2.2840
+B,2,100000,9,Connecticut Avenue,Property,2166,2.1660
+B,2,100000,10,Jail / Just Visiting,Jail,12310,12.3100
+B,2,100000,11,St. Charles Place,Property,2495,2.4950
+B,2,100000,12,Electric Company,Utility,2504,2.5040
+B,2,100000,13,States Avenue,Property,2283,2.2830
+B,2,100000,14,Virginia Avenue,Property,2406,2.4060
+B,2,100000,15,Pennsylvania Railroad,Railroad,2661,2.6610
+B,2,100000,16,St. James Place,Property,2602,2.6020
+B,2,100000,17,Community Chest,Community Chest,2274,2.2740
+B,2,100000,18,Tennessee Avenue,Property,2725,2.7250
+B,2,100000,19,New York Avenue,Property,2855,2.8550
+B,2,100000,20,Free Parking,Free Parking,2755,2.7550
+B,2,100000,21,Kentucky Avenue,Property,2685,2.6850
+B,2,100000,22,Chance,Chance,1032,1.0320
+B,2,100000,23,Indiana Avenue,Property,2485,2.4850
+B,2,100000,24,Illinois Avenue,Property,3034,3.0340
+B,2,100000,25,B&O Railroad,Railroad,2774,2.7740
+B,2,100000,26,Atlantic Avenue,Property,2496,2.4960
+B,2,100000,27,Ventnor Avenue,Property,2408,2.4080
+B,2,100000,28,Water Works,Utility,2593,2.5930
+B,2,100000,29,Marvin Gardens,Property,2404,2.4040
+B,2,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,2,100000,31,Pacific Avenue,Property,2443,2.4430
+B,2,100000,32,North Carolina Avenue,Property,2559,2.5590
+B,2,100000,33,Community Chest,Community Chest,2149,2.1490
+B,2,100000,34,Pennsylvania Avenue,Property,2370,2.3700
+B,2,100000,35,Short Line,Railroad,2282,2.2820
+B,2,100000,36,Chance,Chance,890,0.8900
+B,2,100000,37,Park Place,Property,1958,1.9580
+B,2,100000,38,Luxury Tax,Tax,2098,2.0980
+B,2,100000,39,Boardwalk,Property,2436,2.4360
+B,2,1000000,0,GO,GO,29259,2.9259
+B,2,1000000,1,Mediterranean Avenue,Property,19548,1.9548
+B,2,1000000,2,Community Chest,Community Chest,17901,1.7901
+B,2,1000000,3,Baltic Avenue,Property,19580,1.9580
+B,2,1000000,4,Income Tax,Tax,21738,2.1738
+B,2,1000000,5,Reading Railroad,Railroad,27265,2.7265
+B,2,1000000,6,Oriental Avenue,Property,21554,2.1554
+B,2,1000000,7,Chance,Chance,8347,0.8347
+B,2,1000000,8,Vermont Avenue,Property,21959,2.1959
+B,2,1000000,9,Connecticut Avenue,Property,21676,2.1676
+B,2,1000000,10,Jail / Just Visiting,Jail,124938,12.4938
+B,2,1000000,11,St. Charles Place,Property,25287,2.5287
+B,2,1000000,12,Electric Company,Utility,24721,2.4721
+B,2,1000000,13,States Avenue,Property,22031,2.2031
+B,2,1000000,14,Virginia Avenue,Property,23462,2.3462
+B,2,1000000,15,Pennsylvania Railroad,Railroad,26670,2.6670
+B,2,1000000,16,St. James Place,Property,26289,2.6289
+B,2,1000000,17,Community Chest,Community Chest,23435,2.3435
+B,2,1000000,18,Tennessee Avenue,Property,27598,2.7598
+B,2,1000000,19,New York Avenue,Property,28670,2.8670
+B,2,1000000,20,Free Parking,Free Parking,27566,2.7566
+B,2,1000000,21,Kentucky Avenue,Property,26349,2.6349
+B,2,1000000,22,Chance,Chance,10709,1.0709
+B,2,1000000,23,Indiana Avenue,Property,25161,2.5161
+B,2,1000000,24,Illinois Avenue,Property,29697,2.9697
+B,2,1000000,25,B&O Railroad,Railroad,28289,2.8289
+B,2,1000000,26,Atlantic Avenue,Property,25159,2.5159
+B,2,1000000,27,Ventnor Avenue,Property,24716,2.4716
+B,2,1000000,28,Water Works,Utility,26023,2.6023
+B,2,1000000,29,Marvin Gardens,Property,23722,2.3722
+B,2,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,2,1000000,31,Pacific Avenue,Property,24610,2.4610
+B,2,1000000,32,North Carolina Avenue,Property,25207,2.5207
+B,2,1000000,33,Community Chest,Community Chest,21786,2.1786
+B,2,1000000,34,Pennsylvania Avenue,Property,24089,2.4089
+B,2,1000000,35,Short Line,Railroad,22166,2.2166
+B,2,1000000,36,Chance,Chance,8476,0.8476
+B,2,1000000,37,Park Place,Property,19736,1.9736
+B,2,1000000,38,Luxury Tax,Tax,20824,2.0824
+B,2,1000000,39,Boardwalk,Property,23787,2.3787
+B,3,1000,0,GO,GO,35,3.5000
+B,3,1000,1,Mediterranean Avenue,Property,14,1.4000
+B,3,1000,2,Community Chest,Community Chest,16,1.6000
+B,3,1000,3,Baltic Avenue,Property,21,2.1000
+B,3,1000,4,Income Tax,Tax,27,2.7000
+B,3,1000,5,Reading Railroad,Railroad,29,2.9000
+B,3,1000,6,Oriental Avenue,Property,21,2.1000
+B,3,1000,7,Chance,Chance,9,0.9000
+B,3,1000,8,Vermont Avenue,Property,21,2.1000
+B,3,1000,9,Connecticut Avenue,Property,25,2.5000
+B,3,1000,10,Jail / Just Visiting,Jail,104,10.4000
+B,3,1000,11,St. Charles Place,Property,29,2.9000
+B,3,1000,12,Electric Company,Utility,20,2.0000
+B,3,1000,13,States Avenue,Property,29,2.9000
+B,3,1000,14,Virginia Avenue,Property,17,1.7000
+B,3,1000,15,Pennsylvania Railroad,Railroad,27,2.7000
+B,3,1000,16,St. James Place,Property,27,2.7000
+B,3,1000,17,Community Chest,Community Chest,31,3.1000
+B,3,1000,18,Tennessee Avenue,Property,25,2.5000
+B,3,1000,19,New York Avenue,Property,23,2.3000
+B,3,1000,20,Free Parking,Free Parking,35,3.5000
+B,3,1000,21,Kentucky Avenue,Property,17,1.7000
+B,3,1000,22,Chance,Chance,10,1.0000
+B,3,1000,23,Indiana Avenue,Property,23,2.3000
+B,3,1000,24,Illinois Avenue,Property,34,3.4000
+B,3,1000,25,B&O Railroad,Railroad,32,3.2000
+B,3,1000,26,Atlantic Avenue,Property,22,2.2000
+B,3,1000,27,Ventnor Avenue,Property,31,3.1000
+B,3,1000,28,Water Works,Utility,25,2.5000
+B,3,1000,29,Marvin Gardens,Property,21,2.1000
+B,3,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,3,1000,31,Pacific Avenue,Property,22,2.2000
+B,3,1000,32,North Carolina Avenue,Property,31,3.1000
+B,3,1000,33,Community Chest,Community Chest,23,2.3000
+B,3,1000,34,Pennsylvania Avenue,Property,27,2.7000
+B,3,1000,35,Short Line,Railroad,29,2.9000
+B,3,1000,36,Chance,Chance,8,0.8000
+B,3,1000,37,Park Place,Property,14,1.4000
+B,3,1000,38,Luxury Tax,Tax,25,2.5000
+B,3,1000,39,Boardwalk,Property,21,2.1000
+B,3,10000,0,GO,GO,304,3.0400
+B,3,10000,1,Mediterranean Avenue,Property,183,1.8300
+B,3,10000,2,Community Chest,Community Chest,161,1.6100
+B,3,10000,3,Baltic Avenue,Property,181,1.8100
+B,3,10000,4,Income Tax,Tax,219,2.1900
+B,3,10000,5,Reading Railroad,Railroad,312,3.1200
+B,3,10000,6,Oriental Avenue,Property,219,2.1900
+B,3,10000,7,Chance,Chance,75,0.7500
+B,3,10000,8,Vermont Avenue,Property,217,2.1700
+B,3,10000,9,Connecticut Avenue,Property,224,2.2400
+B,3,10000,10,Jail / Just Visiting,Jail,1160,11.6000
+B,3,10000,11,St. Charles Place,Property,244,2.4400
+B,3,10000,12,Electric Company,Utility,262,2.6200
+B,3,10000,13,States Avenue,Property,231,2.3100
+B,3,10000,14,Virginia Avenue,Property,248,2.4800
+B,3,10000,15,Pennsylvania Railroad,Railroad,259,2.5900
+B,3,10000,16,St. James Place,Property,258,2.5800
+B,3,10000,17,Community Chest,Community Chest,250,2.5000
+B,3,10000,18,Tennessee Avenue,Property,254,2.5400
+B,3,10000,19,New York Avenue,Property,278,2.7800
+B,3,10000,20,Free Parking,Free Parking,307,3.0700
+B,3,10000,21,Kentucky Avenue,Property,239,2.3900
+B,3,10000,22,Chance,Chance,108,1.0800
+B,3,10000,23,Indiana Avenue,Property,247,2.4700
+B,3,10000,24,Illinois Avenue,Property,304,3.0400
+B,3,10000,25,B&O Railroad,Railroad,303,3.0300
+B,3,10000,26,Atlantic Avenue,Property,221,2.2100
+B,3,10000,27,Ventnor Avenue,Property,253,2.5300
+B,3,10000,28,Water Works,Utility,230,2.3000
+B,3,10000,29,Marvin Gardens,Property,260,2.6000
+B,3,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,3,10000,31,Pacific Avenue,Property,243,2.4300
+B,3,10000,32,North Carolina Avenue,Property,292,2.9200
+B,3,10000,33,Community Chest,Community Chest,204,2.0400
+B,3,10000,34,Pennsylvania Avenue,Property,253,2.5300
+B,3,10000,35,Short Line,Railroad,215,2.1500
+B,3,10000,36,Chance,Chance,84,0.8400
+B,3,10000,37,Park Place,Property,213,2.1300
+B,3,10000,38,Luxury Tax,Tax,235,2.3500
+B,3,10000,39,Boardwalk,Property,250,2.5000
+B,3,100000,0,GO,GO,2892,2.8920
+B,3,100000,1,Mediterranean Avenue,Property,1894,1.8940
+B,3,100000,2,Community Chest,Community Chest,1801,1.8010
+B,3,100000,3,Baltic Avenue,Property,1959,1.9590
+B,3,100000,4,Income Tax,Tax,2185,2.1850
+B,3,100000,5,Reading Railroad,Railroad,2802,2.8020
+B,3,100000,6,Oriental Avenue,Property,2112,2.1120
+B,3,100000,7,Chance,Chance,832,0.8320
+B,3,100000,8,Vermont Avenue,Property,2172,2.1720
+B,3,100000,9,Connecticut Avenue,Property,2133,2.1330
+B,3,100000,10,Jail / Just Visiting,Jail,12622,12.6220
+B,3,100000,11,St. Charles Place,Property,2491,2.4910
+B,3,100000,12,Electric Company,Utility,2523,2.5230
+B,3,100000,13,States Avenue,Property,2210,2.2100
+B,3,100000,14,Virginia Avenue,Property,2273,2.2730
+B,3,100000,15,Pennsylvania Railroad,Railroad,2737,2.7370
+B,3,100000,16,St. James Place,Property,2655,2.6550
+B,3,100000,17,Community Chest,Community Chest,2406,2.4060
+B,3,100000,18,Tennessee Avenue,Property,2734,2.7340
+B,3,100000,19,New York Avenue,Property,2781,2.7810
+B,3,100000,20,Free Parking,Free Parking,2760,2.7600
+B,3,100000,21,Kentucky Avenue,Property,2602,2.6020
+B,3,100000,22,Chance,Chance,1092,1.0920
+B,3,100000,23,Indiana Avenue,Property,2531,2.5310
+B,3,100000,24,Illinois Avenue,Property,2910,2.9100
+B,3,100000,25,B&O Railroad,Railroad,2918,2.9180
+B,3,100000,26,Atlantic Avenue,Property,2450,2.4500
+B,3,100000,27,Ventnor Avenue,Property,2517,2.5170
+B,3,100000,28,Water Works,Utility,2631,2.6310
+B,3,100000,29,Marvin Gardens,Property,2379,2.3790
+B,3,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,3,100000,31,Pacific Avenue,Property,2368,2.3680
+B,3,100000,32,North Carolina Avenue,Property,2583,2.5830
+B,3,100000,33,Community Chest,Community Chest,2123,2.1230
+B,3,100000,34,Pennsylvania Avenue,Property,2402,2.4020
+B,3,100000,35,Short Line,Railroad,2241,2.2410
+B,3,100000,36,Chance,Chance,833,0.8330
+B,3,100000,37,Park Place,Property,1959,1.9590
+B,3,100000,38,Luxury Tax,Tax,2104,2.1040
+B,3,100000,39,Boardwalk,Property,2383,2.3830
+B,3,1000000,0,GO,GO,29026,2.9026
+B,3,1000000,1,Mediterranean Avenue,Property,19140,1.9140
+B,3,1000000,2,Community Chest,Community Chest,18261,1.8261
+B,3,1000000,3,Baltic Avenue,Property,19707,1.9707
+B,3,1000000,4,Income Tax,Tax,21716,2.1716
+B,3,1000000,5,Reading Railroad,Railroad,27201,2.7201
+B,3,1000000,6,Oriental Avenue,Property,21273,2.1273
+B,3,1000000,7,Chance,Chance,8301,0.8301
+B,3,1000000,8,Vermont Avenue,Property,22001,2.2001
+B,3,1000000,9,Connecticut Avenue,Property,21981,2.1981
+B,3,1000000,10,Jail / Just Visiting,Jail,125972,12.5972
+B,3,1000000,11,St. Charles Place,Property,25082,2.5082
+B,3,1000000,12,Electric Company,Utility,24948,2.4948
+B,3,1000000,13,States Avenue,Property,21775,2.1775
+B,3,1000000,14,Virginia Avenue,Property,23471,2.3471
+B,3,1000000,15,Pennsylvania Railroad,Railroad,26225,2.6225
+B,3,1000000,16,St. James Place,Property,26308,2.6308
+B,3,1000000,17,Community Chest,Community Chest,23507,2.3507
+B,3,1000000,18,Tennessee Avenue,Property,27764,2.7764
+B,3,1000000,19,New York Avenue,Property,28789,2.8789
+B,3,1000000,20,Free Parking,Free Parking,27522,2.7522
+B,3,1000000,21,Kentucky Avenue,Property,26122,2.6122
+B,3,1000000,22,Chance,Chance,10577,1.0577
+B,3,1000000,23,Indiana Avenue,Property,25368,2.5368
+B,3,1000000,24,Illinois Avenue,Property,29586,2.9586
+B,3,1000000,25,B&O Railroad,Railroad,28751,2.8751
+B,3,1000000,26,Atlantic Avenue,Property,24925,2.4925
+B,3,1000000,27,Ventnor Avenue,Property,24659,2.4659
+B,3,1000000,28,Water Works,Utility,26255,2.6255
+B,3,1000000,29,Marvin Gardens,Property,23752,2.3752
+B,3,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,3,1000000,31,Pacific Avenue,Property,24399,2.4399
+B,3,1000000,32,North Carolina Avenue,Property,25109,2.5109
+B,3,1000000,33,Community Chest,Community Chest,21570,2.1570
+B,3,1000000,34,Pennsylvania Avenue,Property,23940,2.3940
+B,3,1000000,35,Short Line,Railroad,22048,2.2048
+B,3,1000000,36,Chance,Chance,8460,0.8460
+B,3,1000000,37,Park Place,Property,19523,1.9523
+B,3,1000000,38,Luxury Tax,Tax,21066,2.1066
+B,3,1000000,39,Boardwalk,Property,23920,2.3920
+B,4,1000,0,GO,GO,25,2.5000
+B,4,1000,1,Mediterranean Avenue,Property,15,1.5000
+B,4,1000,2,Community Chest,Community Chest,22,2.2000
+B,4,1000,3,Baltic Avenue,Property,18,1.8000
+B,4,1000,4,Income Tax,Tax,28,2.8000
+B,4,1000,5,Reading Railroad,Railroad,29,2.9000
+B,4,1000,6,Oriental Avenue,Property,26,2.6000
+B,4,1000,7,Chance,Chance,9,0.9000
+B,4,1000,8,Vermont Avenue,Property,19,1.9000
+B,4,1000,9,Connecticut Avenue,Property,17,1.7000
+B,4,1000,10,Jail / Just Visiting,Jail,113,11.3000
+B,4,1000,11,St. Charles Place,Property,35,3.5000
+B,4,1000,12,Electric Company,Utility,25,2.5000
+B,4,1000,13,States Avenue,Property,30,3.0000
+B,4,1000,14,Virginia Avenue,Property,19,1.9000
+B,4,1000,15,Pennsylvania Railroad,Railroad,26,2.6000
+B,4,1000,16,St. James Place,Property,24,2.4000
+B,4,1000,17,Community Chest,Community Chest,21,2.1000
+B,4,1000,18,Tennessee Avenue,Property,24,2.4000
+B,4,1000,19,New York Avenue,Property,24,2.4000
+B,4,1000,20,Free Parking,Free Parking,33,3.3000
+B,4,1000,21,Kentucky Avenue,Property,26,2.6000
+B,4,1000,22,Chance,Chance,10,1.0000
+B,4,1000,23,Indiana Avenue,Property,19,1.9000
+B,4,1000,24,Illinois Avenue,Property,25,2.5000
+B,4,1000,25,B&O Railroad,Railroad,33,3.3000
+B,4,1000,26,Atlantic Avenue,Property,24,2.4000
+B,4,1000,27,Ventnor Avenue,Property,32,3.2000
+B,4,1000,28,Water Works,Utility,24,2.4000
+B,4,1000,29,Marvin Gardens,Property,25,2.5000
+B,4,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,4,1000,31,Pacific Avenue,Property,25,2.5000
+B,4,1000,32,North Carolina Avenue,Property,30,3.0000
+B,4,1000,33,Community Chest,Community Chest,25,2.5000
+B,4,1000,34,Pennsylvania Avenue,Property,21,2.1000
+B,4,1000,35,Short Line,Railroad,28,2.8000
+B,4,1000,36,Chance,Chance,6,0.6000
+B,4,1000,37,Park Place,Property,22,2.2000
+B,4,1000,38,Luxury Tax,Tax,18,1.8000
+B,4,1000,39,Boardwalk,Property,25,2.5000
+B,4,10000,0,GO,GO,305,3.0500
+B,4,10000,1,Mediterranean Avenue,Property,189,1.8900
+B,4,10000,2,Community Chest,Community Chest,167,1.6700
+B,4,10000,3,Baltic Avenue,Property,190,1.9000
+B,4,10000,4,Income Tax,Tax,224,2.2400
+B,4,10000,5,Reading Railroad,Railroad,256,2.5600
+B,4,10000,6,Oriental Avenue,Property,224,2.2400
+B,4,10000,7,Chance,Chance,94,0.9400
+B,4,10000,8,Vermont Avenue,Property,241,2.4100
+B,4,10000,9,Connecticut Avenue,Property,216,2.1600
+B,4,10000,10,Jail / Just Visiting,Jail,1252,12.5200
+B,4,10000,11,St. Charles Place,Property,258,2.5800
+B,4,10000,12,Electric Company,Utility,246,2.4600
+B,4,10000,13,States Avenue,Property,228,2.2800
+B,4,10000,14,Virginia Avenue,Property,229,2.2900
+B,4,10000,15,Pennsylvania Railroad,Railroad,247,2.4700
+B,4,10000,16,St. James Place,Property,259,2.5900
+B,4,10000,17,Community Chest,Community Chest,238,2.3800
+B,4,10000,18,Tennessee Avenue,Property,281,2.8100
+B,4,10000,19,New York Avenue,Property,277,2.7700
+B,4,10000,20,Free Parking,Free Parking,269,2.6900
+B,4,10000,21,Kentucky Avenue,Property,271,2.7100
+B,4,10000,22,Chance,Chance,104,1.0400
+B,4,10000,23,Indiana Avenue,Property,243,2.4300
+B,4,10000,24,Illinois Avenue,Property,290,2.9000
+B,4,10000,25,B&O Railroad,Railroad,295,2.9500
+B,4,10000,26,Atlantic Avenue,Property,256,2.5600
+B,4,10000,27,Ventnor Avenue,Property,257,2.5700
+B,4,10000,28,Water Works,Utility,260,2.6000
+B,4,10000,29,Marvin Gardens,Property,220,2.2000
+B,4,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,4,10000,31,Pacific Avenue,Property,259,2.5900
+B,4,10000,32,North Carolina Avenue,Property,270,2.7000
+B,4,10000,33,Community Chest,Community Chest,209,2.0900
+B,4,10000,34,Pennsylvania Avenue,Property,258,2.5800
+B,4,10000,35,Short Line,Railroad,220,2.2000
+B,4,10000,36,Chance,Chance,84,0.8400
+B,4,10000,37,Park Place,Property,172,1.7200
+B,4,10000,38,Luxury Tax,Tax,186,1.8600
+B,4,10000,39,Boardwalk,Property,256,2.5600
+B,4,100000,0,GO,GO,2913,2.9130
+B,4,100000,1,Mediterranean Avenue,Property,2001,2.0010
+B,4,100000,2,Community Chest,Community Chest,1771,1.7710
+B,4,100000,3,Baltic Avenue,Property,1999,1.9990
+B,4,100000,4,Income Tax,Tax,2231,2.2310
+B,4,100000,5,Reading Railroad,Railroad,2755,2.7550
+B,4,100000,6,Oriental Avenue,Property,2105,2.1050
+B,4,100000,7,Chance,Chance,845,0.8450
+B,4,100000,8,Vermont Avenue,Property,2227,2.2270
+B,4,100000,9,Connecticut Avenue,Property,2211,2.2110
+B,4,100000,10,Jail / Just Visiting,Jail,12406,12.4060
+B,4,100000,11,St. Charles Place,Property,2559,2.5590
+B,4,100000,12,Electric Company,Utility,2437,2.4370
+B,4,100000,13,States Avenue,Property,2166,2.1660
+B,4,100000,14,Virginia Avenue,Property,2412,2.4120
+B,4,100000,15,Pennsylvania Railroad,Railroad,2572,2.5720
+B,4,100000,16,St. James Place,Property,2548,2.5480
+B,4,100000,17,Community Chest,Community Chest,2318,2.3180
+B,4,100000,18,Tennessee Avenue,Property,2839,2.8390
+B,4,100000,19,New York Avenue,Property,2858,2.8580
+B,4,100000,20,Free Parking,Free Parking,2762,2.7620
+B,4,100000,21,Kentucky Avenue,Property,2584,2.5840
+B,4,100000,22,Chance,Chance,1079,1.0790
+B,4,100000,23,Indiana Avenue,Property,2578,2.5780
+B,4,100000,24,Illinois Avenue,Property,2938,2.9380
+B,4,100000,25,B&O Railroad,Railroad,2954,2.9540
+B,4,100000,26,Atlantic Avenue,Property,2491,2.4910
+B,4,100000,27,Ventnor Avenue,Property,2381,2.3810
+B,4,100000,28,Water Works,Utility,2619,2.6190
+B,4,100000,29,Marvin Gardens,Property,2336,2.3360
+B,4,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,4,100000,31,Pacific Avenue,Property,2542,2.5420
+B,4,100000,32,North Carolina Avenue,Property,2600,2.6000
+B,4,100000,33,Community Chest,Community Chest,2119,2.1190
+B,4,100000,34,Pennsylvania Avenue,Property,2369,2.3690
+B,4,100000,35,Short Line,Railroad,2252,2.2520
+B,4,100000,36,Chance,Chance,856,0.8560
+B,4,100000,37,Park Place,Property,1921,1.9210
+B,4,100000,38,Luxury Tax,Tax,2073,2.0730
+B,4,100000,39,Boardwalk,Property,2373,2.3730
+B,4,1000000,0,GO,GO,29512,2.9512
+B,4,1000000,1,Mediterranean Avenue,Property,19263,1.9263
+B,4,1000000,2,Community Chest,Community Chest,17903,1.7903
+B,4,1000000,3,Baltic Avenue,Property,19757,1.9757
+B,4,1000000,4,Income Tax,Tax,21841,2.1841
+B,4,1000000,5,Reading Railroad,Railroad,27432,2.7432
+B,4,1000000,6,Oriental Avenue,Property,21071,2.1071
+B,4,1000000,7,Chance,Chance,8419,0.8419
+B,4,1000000,8,Vermont Avenue,Property,21920,2.1920
+B,4,1000000,9,Connecticut Avenue,Property,21713,2.1713
+B,4,1000000,10,Jail / Just Visiting,Jail,124268,12.4268
+B,4,1000000,11,St. Charles Place,Property,25403,2.5403
+B,4,1000000,12,Electric Company,Utility,24744,2.4744
+B,4,1000000,13,States Avenue,Property,21701,2.1701
+B,4,1000000,14,Virginia Avenue,Property,23448,2.3448
+B,4,1000000,15,Pennsylvania Railroad,Railroad,26670,2.6670
+B,4,1000000,16,St. James Place,Property,26142,2.6142
+B,4,1000000,17,Community Chest,Community Chest,23455,2.3455
+B,4,1000000,18,Tennessee Avenue,Property,27751,2.7751
+B,4,1000000,19,New York Avenue,Property,28761,2.8761
+B,4,1000000,20,Free Parking,Free Parking,27769,2.7769
+B,4,1000000,21,Kentucky Avenue,Property,26192,2.6192
+B,4,1000000,22,Chance,Chance,10673,1.0673
+B,4,1000000,23,Indiana Avenue,Property,25390,2.5390
+B,4,1000000,24,Illinois Avenue,Property,29322,2.9322
+B,4,1000000,25,B&O Railroad,Railroad,28433,2.8433
+B,4,1000000,26,Atlantic Avenue,Property,25402,2.5402
+B,4,1000000,27,Ventnor Avenue,Property,24524,2.4524
+B,4,1000000,28,Water Works,Utility,26410,2.6410
+B,4,1000000,29,Marvin Gardens,Property,23693,2.3693
+B,4,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,4,1000000,31,Pacific Avenue,Property,24718,2.4718
+B,4,1000000,32,North Carolina Avenue,Property,25393,2.5393
+B,4,1000000,33,Community Chest,Community Chest,21689,2.1689
+B,4,1000000,34,Pennsylvania Avenue,Property,24172,2.4172
+B,4,1000000,35,Short Line,Railroad,22362,2.2362
+B,4,1000000,36,Chance,Chance,8594,0.8594
+B,4,1000000,37,Park Place,Property,19634,1.9634
+B,4,1000000,38,Luxury Tax,Tax,20712,2.0712
+B,4,1000000,39,Boardwalk,Property,23744,2.3744
+B,5,1000,0,GO,GO,34,3.4000
+B,5,1000,1,Mediterranean Avenue,Property,17,1.7000
+B,5,1000,2,Community Chest,Community Chest,19,1.9000
+B,5,1000,3,Baltic Avenue,Property,14,1.4000
+B,5,1000,4,Income Tax,Tax,20,2.0000
+B,5,1000,5,Reading Railroad,Railroad,36,3.6000
+B,5,1000,6,Oriental Avenue,Property,18,1.8000
+B,5,1000,7,Chance,Chance,7,0.7000
+B,5,1000,8,Vermont Avenue,Property,27,2.7000
+B,5,1000,9,Connecticut Avenue,Property,22,2.2000
+B,5,1000,10,Jail / Just Visiting,Jail,115,11.5000
+B,5,1000,11,St. Charles Place,Property,25,2.5000
+B,5,1000,12,Electric Company,Utility,27,2.7000
+B,5,1000,13,States Avenue,Property,17,1.7000
+B,5,1000,14,Virginia Avenue,Property,22,2.2000
+B,5,1000,15,Pennsylvania Railroad,Railroad,35,3.5000
+B,5,1000,16,St. James Place,Property,24,2.4000
+B,5,1000,17,Community Chest,Community Chest,27,2.7000
+B,5,1000,18,Tennessee Avenue,Property,35,3.5000
+B,5,1000,19,New York Avenue,Property,32,3.2000
+B,5,1000,20,Free Parking,Free Parking,21,2.1000
+B,5,1000,21,Kentucky Avenue,Property,21,2.1000
+B,5,1000,22,Chance,Chance,9,0.9000
+B,5,1000,23,Indiana Avenue,Property,21,2.1000
+B,5,1000,24,Illinois Avenue,Property,38,3.8000
+B,5,1000,25,B&O Railroad,Railroad,26,2.6000
+B,5,1000,26,Atlantic Avenue,Property,27,2.7000
+B,5,1000,27,Ventnor Avenue,Property,22,2.2000
+B,5,1000,28,Water Works,Utility,34,3.4000
+B,5,1000,29,Marvin Gardens,Property,21,2.1000
+B,5,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,5,1000,31,Pacific Avenue,Property,15,1.5000
+B,5,1000,32,North Carolina Avenue,Property,27,2.7000
+B,5,1000,33,Community Chest,Community Chest,24,2.4000
+B,5,1000,34,Pennsylvania Avenue,Property,39,3.9000
+B,5,1000,35,Short Line,Railroad,14,1.4000
+B,5,1000,36,Chance,Chance,8,0.8000
+B,5,1000,37,Park Place,Property,15,1.5000
+B,5,1000,38,Luxury Tax,Tax,19,1.9000
+B,5,1000,39,Boardwalk,Property,26,2.6000
+B,5,10000,0,GO,GO,303,3.0300
+B,5,10000,1,Mediterranean Avenue,Property,163,1.6300
+B,5,10000,2,Community Chest,Community Chest,171,1.7100
+B,5,10000,3,Baltic Avenue,Property,180,1.8000
+B,5,10000,4,Income Tax,Tax,206,2.0600
+B,5,10000,5,Reading Railroad,Railroad,300,3.0000
+B,5,10000,6,Oriental Avenue,Property,202,2.0200
+B,5,10000,7,Chance,Chance,91,0.9100
+B,5,10000,8,Vermont Avenue,Property,234,2.3400
+B,5,10000,9,Connecticut Avenue,Property,216,2.1600
+B,5,10000,10,Jail / Just Visiting,Jail,1261,12.6100
+B,5,10000,11,St. Charles Place,Property,246,2.4600
+B,5,10000,12,Electric Company,Utility,258,2.5800
+B,5,10000,13,States Avenue,Property,201,2.0100
+B,5,10000,14,Virginia Avenue,Property,218,2.1800
+B,5,10000,15,Pennsylvania Railroad,Railroad,281,2.8100
+B,5,10000,16,St. James Place,Property,272,2.7200
+B,5,10000,17,Community Chest,Community Chest,236,2.3600
+B,5,10000,18,Tennessee Avenue,Property,257,2.5700
+B,5,10000,19,New York Avenue,Property,325,3.2500
+B,5,10000,20,Free Parking,Free Parking,263,2.6300
+B,5,10000,21,Kentucky Avenue,Property,277,2.7700
+B,5,10000,22,Chance,Chance,94,0.9400
+B,5,10000,23,Indiana Avenue,Property,270,2.7000
+B,5,10000,24,Illinois Avenue,Property,293,2.9300
+B,5,10000,25,B&O Railroad,Railroad,278,2.7800
+B,5,10000,26,Atlantic Avenue,Property,248,2.4800
+B,5,10000,27,Ventnor Avenue,Property,246,2.4600
+B,5,10000,28,Water Works,Utility,269,2.6900
+B,5,10000,29,Marvin Gardens,Property,241,2.4100
+B,5,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,5,10000,31,Pacific Avenue,Property,225,2.2500
+B,5,10000,32,North Carolina Avenue,Property,261,2.6100
+B,5,10000,33,Community Chest,Community Chest,223,2.2300
+B,5,10000,34,Pennsylvania Avenue,Property,243,2.4300
+B,5,10000,35,Short Line,Railroad,200,2.0000
+B,5,10000,36,Chance,Chance,89,0.8900
+B,5,10000,37,Park Place,Property,185,1.8500
+B,5,10000,38,Luxury Tax,Tax,227,2.2700
+B,5,10000,39,Boardwalk,Property,247,2.4700
+B,5,100000,0,GO,GO,3011,3.0110
+B,5,100000,1,Mediterranean Avenue,Property,1936,1.9360
+B,5,100000,2,Community Chest,Community Chest,1754,1.7540
+B,5,100000,3,Baltic Avenue,Property,1972,1.9720
+B,5,100000,4,Income Tax,Tax,2195,2.1950
+B,5,100000,5,Reading Railroad,Railroad,2773,2.7730
+B,5,100000,6,Oriental Avenue,Property,2063,2.0630
+B,5,100000,7,Chance,Chance,896,0.8960
+B,5,100000,8,Vermont Avenue,Property,2251,2.2510
+B,5,100000,9,Connecticut Avenue,Property,2080,2.0800
+B,5,100000,10,Jail / Just Visiting,Jail,12496,12.4960
+B,5,100000,11,St. Charles Place,Property,2398,2.3980
+B,5,100000,12,Electric Company,Utility,2575,2.5750
+B,5,100000,13,States Avenue,Property,2133,2.1330
+B,5,100000,14,Virginia Avenue,Property,2336,2.3360
+B,5,100000,15,Pennsylvania Railroad,Railroad,2678,2.6780
+B,5,100000,16,St. James Place,Property,2618,2.6180
+B,5,100000,17,Community Chest,Community Chest,2351,2.3510
+B,5,100000,18,Tennessee Avenue,Property,2804,2.8040
+B,5,100000,19,New York Avenue,Property,2928,2.9280
+B,5,100000,20,Free Parking,Free Parking,2668,2.6680
+B,5,100000,21,Kentucky Avenue,Property,2677,2.6770
+B,5,100000,22,Chance,Chance,1045,1.0450
+B,5,100000,23,Indiana Avenue,Property,2507,2.5070
+B,5,100000,24,Illinois Avenue,Property,2965,2.9650
+B,5,100000,25,B&O Railroad,Railroad,2830,2.8300
+B,5,100000,26,Atlantic Avenue,Property,2528,2.5280
+B,5,100000,27,Ventnor Avenue,Property,2434,2.4340
+B,5,100000,28,Water Works,Utility,2602,2.6020
+B,5,100000,29,Marvin Gardens,Property,2413,2.4130
+B,5,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,5,100000,31,Pacific Avenue,Property,2513,2.5130
+B,5,100000,32,North Carolina Avenue,Property,2568,2.5680
+B,5,100000,33,Community Chest,Community Chest,2155,2.1550
+B,5,100000,34,Pennsylvania Avenue,Property,2432,2.4320
+B,5,100000,35,Short Line,Railroad,2157,2.1570
+B,5,100000,36,Chance,Chance,816,0.8160
+B,5,100000,37,Park Place,Property,1974,1.9740
+B,5,100000,38,Luxury Tax,Tax,2144,2.1440
+B,5,100000,39,Boardwalk,Property,2324,2.3240
+B,5,1000000,0,GO,GO,29365,2.9365
+B,5,1000000,1,Mediterranean Avenue,Property,19322,1.9322
+B,5,1000000,2,Community Chest,Community Chest,18115,1.8115
+B,5,1000000,3,Baltic Avenue,Property,19681,1.9681
+B,5,1000000,4,Income Tax,Tax,21830,2.1830
+B,5,1000000,5,Reading Railroad,Railroad,27365,2.7365
+B,5,1000000,6,Oriental Avenue,Property,20995,2.0995
+B,5,1000000,7,Chance,Chance,8287,0.8287
+B,5,1000000,8,Vermont Avenue,Property,21959,2.1959
+B,5,1000000,9,Connecticut Avenue,Property,21648,2.1648
+B,5,1000000,10,Jail / Just Visiting,Jail,126013,12.6013
+B,5,1000000,11,St. Charles Place,Property,24980,2.4980
+B,5,1000000,12,Electric Company,Utility,24665,2.4665
+B,5,1000000,13,States Avenue,Property,21741,2.1741
+B,5,1000000,14,Virginia Avenue,Property,23536,2.3536
+B,5,1000000,15,Pennsylvania Railroad,Railroad,26722,2.6722
+B,5,1000000,16,St. James Place,Property,26233,2.6233
+B,5,1000000,17,Community Chest,Community Chest,23309,2.3309
+B,5,1000000,18,Tennessee Avenue,Property,27818,2.7818
+B,5,1000000,19,New York Avenue,Property,28862,2.8862
+B,5,1000000,20,Free Parking,Free Parking,27453,2.7453
+B,5,1000000,21,Kentucky Avenue,Property,26249,2.6249
+B,5,1000000,22,Chance,Chance,10630,1.0630
+B,5,1000000,23,Indiana Avenue,Property,25215,2.5215
+B,5,1000000,24,Illinois Avenue,Property,29453,2.9453
+B,5,1000000,25,B&O Railroad,Railroad,28415,2.8415
+B,5,1000000,26,Atlantic Avenue,Property,25461,2.5461
+B,5,1000000,27,Ventnor Avenue,Property,24499,2.4499
+B,5,1000000,28,Water Works,Utility,26017,2.6017
+B,5,1000000,29,Marvin Gardens,Property,23659,2.3659
+B,5,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,5,1000000,31,Pacific Avenue,Property,24795,2.4795
+B,5,1000000,32,North Carolina Avenue,Property,25474,2.5474
+B,5,1000000,33,Community Chest,Community Chest,21765,2.1765
+B,5,1000000,34,Pennsylvania Avenue,Property,23924,2.3924
+B,5,1000000,35,Short Line,Railroad,22051,2.2051
+B,5,1000000,36,Chance,Chance,8399,0.8399
+B,5,1000000,37,Park Place,Property,19718,1.9718
+B,5,1000000,38,Luxury Tax,Tax,20689,2.0689
+B,5,1000000,39,Boardwalk,Property,23688,2.3688
+B,6,1000,0,GO,GO,35,3.5000
+B,6,1000,1,Mediterranean Avenue,Property,18,1.8000
+B,6,1000,2,Community Chest,Community Chest,16,1.6000
+B,6,1000,3,Baltic Avenue,Property,24,2.4000
+B,6,1000,4,Income Tax,Tax,16,1.6000
+B,6,1000,5,Reading Railroad,Railroad,26,2.6000
+B,6,1000,6,Oriental Avenue,Property,20,2.0000
+B,6,1000,7,Chance,Chance,6,0.6000
+B,6,1000,8,Vermont Avenue,Property,20,2.0000
+B,6,1000,9,Connecticut Avenue,Property,25,2.5000
+B,6,1000,10,Jail / Just Visiting,Jail,136,13.6000
+B,6,1000,11,St. Charles Place,Property,20,2.0000
+B,6,1000,12,Electric Company,Utility,32,3.2000
+B,6,1000,13,States Avenue,Property,18,1.8000
+B,6,1000,14,Virginia Avenue,Property,19,1.9000
+B,6,1000,15,Pennsylvania Railroad,Railroad,24,2.4000
+B,6,1000,16,St. James Place,Property,21,2.1000
+B,6,1000,17,Community Chest,Community Chest,30,3.0000
+B,6,1000,18,Tennessee Avenue,Property,31,3.1000
+B,6,1000,19,New York Avenue,Property,22,2.2000
+B,6,1000,20,Free Parking,Free Parking,32,3.2000
+B,6,1000,21,Kentucky Avenue,Property,22,2.2000
+B,6,1000,22,Chance,Chance,13,1.3000
+B,6,1000,23,Indiana Avenue,Property,30,3.0000
+B,6,1000,24,Illinois Avenue,Property,26,2.6000
+B,6,1000,25,B&O Railroad,Railroad,34,3.4000
+B,6,1000,26,Atlantic Avenue,Property,27,2.7000
+B,6,1000,27,Ventnor Avenue,Property,26,2.6000
+B,6,1000,28,Water Works,Utility,24,2.4000
+B,6,1000,29,Marvin Gardens,Property,18,1.8000
+B,6,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,6,1000,31,Pacific Avenue,Property,25,2.5000
+B,6,1000,32,North Carolina Avenue,Property,19,1.9000
+B,6,1000,33,Community Chest,Community Chest,25,2.5000
+B,6,1000,34,Pennsylvania Avenue,Property,21,2.1000
+B,6,1000,35,Short Line,Railroad,24,2.4000
+B,6,1000,36,Chance,Chance,8,0.8000
+B,6,1000,37,Park Place,Property,25,2.5000
+B,6,1000,38,Luxury Tax,Tax,20,2.0000
+B,6,1000,39,Boardwalk,Property,22,2.2000
+B,6,10000,0,GO,GO,276,2.7600
+B,6,10000,1,Mediterranean Avenue,Property,187,1.8700
+B,6,10000,2,Community Chest,Community Chest,179,1.7900
+B,6,10000,3,Baltic Avenue,Property,201,2.0100
+B,6,10000,4,Income Tax,Tax,206,2.0600
+B,6,10000,5,Reading Railroad,Railroad,273,2.7300
+B,6,10000,6,Oriental Avenue,Property,220,2.2000
+B,6,10000,7,Chance,Chance,84,0.8400
+B,6,10000,8,Vermont Avenue,Property,197,1.9700
+B,6,10000,9,Connecticut Avenue,Property,223,2.2300
+B,6,10000,10,Jail / Just Visiting,Jail,1304,13.0400
+B,6,10000,11,St. Charles Place,Property,270,2.7000
+B,6,10000,12,Electric Company,Utility,246,2.4600
+B,6,10000,13,States Avenue,Property,200,2.0000
+B,6,10000,14,Virginia Avenue,Property,243,2.4300
+B,6,10000,15,Pennsylvania Railroad,Railroad,283,2.8300
+B,6,10000,16,St. James Place,Property,264,2.6400
+B,6,10000,17,Community Chest,Community Chest,247,2.4700
+B,6,10000,18,Tennessee Avenue,Property,286,2.8600
+B,6,10000,19,New York Avenue,Property,258,2.5800
+B,6,10000,20,Free Parking,Free Parking,276,2.7600
+B,6,10000,21,Kentucky Avenue,Property,224,2.2400
+B,6,10000,22,Chance,Chance,105,1.0500
+B,6,10000,23,Indiana Avenue,Property,273,2.7300
+B,6,10000,24,Illinois Avenue,Property,284,2.8400
+B,6,10000,25,B&O Railroad,Railroad,299,2.9900
+B,6,10000,26,Atlantic Avenue,Property,254,2.5400
+B,6,10000,27,Ventnor Avenue,Property,247,2.4700
+B,6,10000,28,Water Works,Utility,244,2.4400
+B,6,10000,29,Marvin Gardens,Property,218,2.1800
+B,6,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,6,10000,31,Pacific Avenue,Property,240,2.4000
+B,6,10000,32,North Carolina Avenue,Property,239,2.3900
+B,6,10000,33,Community Chest,Community Chest,218,2.1800
+B,6,10000,34,Pennsylvania Avenue,Property,249,2.4900
+B,6,10000,35,Short Line,Railroad,218,2.1800
+B,6,10000,36,Chance,Chance,110,1.1000
+B,6,10000,37,Park Place,Property,198,1.9800
+B,6,10000,38,Luxury Tax,Tax,218,2.1800
+B,6,10000,39,Boardwalk,Property,239,2.3900
+B,6,100000,0,GO,GO,2991,2.9910
+B,6,100000,1,Mediterranean Avenue,Property,1899,1.8990
+B,6,100000,2,Community Chest,Community Chest,1839,1.8390
+B,6,100000,3,Baltic Avenue,Property,1973,1.9730
+B,6,100000,4,Income Tax,Tax,2155,2.1550
+B,6,100000,5,Reading Railroad,Railroad,2784,2.7840
+B,6,100000,6,Oriental Avenue,Property,2085,2.0850
+B,6,100000,7,Chance,Chance,858,0.8580
+B,6,100000,8,Vermont Avenue,Property,2161,2.1610
+B,6,100000,9,Connecticut Avenue,Property,2243,2.2430
+B,6,100000,10,Jail / Just Visiting,Jail,12366,12.3660
+B,6,100000,11,St. Charles Place,Property,2601,2.6010
+B,6,100000,12,Electric Company,Utility,2492,2.4920
+B,6,100000,13,States Avenue,Property,2060,2.0600
+B,6,100000,14,Virginia Avenue,Property,2313,2.3130
+B,6,100000,15,Pennsylvania Railroad,Railroad,2707,2.7070
+B,6,100000,16,St. James Place,Property,2605,2.6050
+B,6,100000,17,Community Chest,Community Chest,2363,2.3630
+B,6,100000,18,Tennessee Avenue,Property,2801,2.8010
+B,6,100000,19,New York Avenue,Property,2822,2.8220
+B,6,100000,20,Free Parking,Free Parking,2805,2.8050
+B,6,100000,21,Kentucky Avenue,Property,2631,2.6310
+B,6,100000,22,Chance,Chance,1041,1.0410
+B,6,100000,23,Indiana Avenue,Property,2497,2.4970
+B,6,100000,24,Illinois Avenue,Property,2907,2.9070
+B,6,100000,25,B&O Railroad,Railroad,2872,2.8720
+B,6,100000,26,Atlantic Avenue,Property,2550,2.5500
+B,6,100000,27,Ventnor Avenue,Property,2447,2.4470
+B,6,100000,28,Water Works,Utility,2676,2.6760
+B,6,100000,29,Marvin Gardens,Property,2315,2.3150
+B,6,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,6,100000,31,Pacific Avenue,Property,2473,2.4730
+B,6,100000,32,North Carolina Avenue,Property,2534,2.5340
+B,6,100000,33,Community Chest,Community Chest,2154,2.1540
+B,6,100000,34,Pennsylvania Avenue,Property,2437,2.4370
+B,6,100000,35,Short Line,Railroad,2209,2.2090
+B,6,100000,36,Chance,Chance,910,0.9100
+B,6,100000,37,Park Place,Property,1916,1.9160
+B,6,100000,38,Luxury Tax,Tax,2138,2.1380
+B,6,100000,39,Boardwalk,Property,2370,2.3700
+B,6,1000000,0,GO,GO,29150,2.9150
+B,6,1000000,1,Mediterranean Avenue,Property,19154,1.9154
+B,6,1000000,2,Community Chest,Community Chest,18000,1.8000
+B,6,1000000,3,Baltic Avenue,Property,19891,1.9891
+B,6,1000000,4,Income Tax,Tax,21534,2.1534
+B,6,1000000,5,Reading Railroad,Railroad,27263,2.7263
+B,6,1000000,6,Oriental Avenue,Property,21291,2.1291
+B,6,1000000,7,Chance,Chance,8399,0.8399
+B,6,1000000,8,Vermont Avenue,Property,21845,2.1845
+B,6,1000000,9,Connecticut Avenue,Property,21746,2.1746
+B,6,1000000,10,Jail / Just Visiting,Jail,125725,12.5725
+B,6,1000000,11,St. Charles Place,Property,25582,2.5582
+B,6,1000000,12,Electric Company,Utility,24877,2.4877
+B,6,1000000,13,States Avenue,Property,21574,2.1574
+B,6,1000000,14,Virginia Avenue,Property,23230,2.3230
+B,6,1000000,15,Pennsylvania Railroad,Railroad,26760,2.6760
+B,6,1000000,16,St. James Place,Property,26100,2.6100
+B,6,1000000,17,Community Chest,Community Chest,23817,2.3817
+B,6,1000000,18,Tennessee Avenue,Property,27682,2.7682
+B,6,1000000,19,New York Avenue,Property,28478,2.8478
+B,6,1000000,20,Free Parking,Free Parking,27611,2.7611
+B,6,1000000,21,Kentucky Avenue,Property,26171,2.6171
+B,6,1000000,22,Chance,Chance,10452,1.0452
+B,6,1000000,23,Indiana Avenue,Property,25173,2.5173
+B,6,1000000,24,Illinois Avenue,Property,29607,2.9607
+B,6,1000000,25,B&O Railroad,Railroad,28580,2.8580
+B,6,1000000,26,Atlantic Avenue,Property,25297,2.5297
+B,6,1000000,27,Ventnor Avenue,Property,24694,2.4694
+B,6,1000000,28,Water Works,Utility,26207,2.6207
+B,6,1000000,29,Marvin Gardens,Property,23470,2.3470
+B,6,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,6,1000000,31,Pacific Avenue,Property,24512,2.4512
+B,6,1000000,32,North Carolina Avenue,Property,25273,2.5273
+B,6,1000000,33,Community Chest,Community Chest,21632,2.1632
+B,6,1000000,34,Pennsylvania Avenue,Property,24211,2.4211
+B,6,1000000,35,Short Line,Railroad,22094,2.2094
+B,6,1000000,36,Chance,Chance,8620,0.8620
+B,6,1000000,37,Park Place,Property,19595,1.9595
+B,6,1000000,38,Luxury Tax,Tax,20857,2.0857
+B,6,1000000,39,Boardwalk,Property,23846,2.3846
+B,7,1000,0,GO,GO,28,2.8000
+B,7,1000,1,Mediterranean Avenue,Property,21,2.1000
+B,7,1000,2,Community Chest,Community Chest,24,2.4000
+B,7,1000,3,Baltic Avenue,Property,21,2.1000
+B,7,1000,4,Income Tax,Tax,24,2.4000
+B,7,1000,5,Reading Railroad,Railroad,20,2.0000
+B,7,1000,6,Oriental Avenue,Property,20,2.0000
+B,7,1000,7,Chance,Chance,8,0.8000
+B,7,1000,8,Vermont Avenue,Property,28,2.8000
+B,7,1000,9,Connecticut Avenue,Property,21,2.1000
+B,7,1000,10,Jail / Just Visiting,Jail,128,12.8000
+B,7,1000,11,St. Charles Place,Property,25,2.5000
+B,7,1000,12,Electric Company,Utility,22,2.2000
+B,7,1000,13,States Avenue,Property,21,2.1000
+B,7,1000,14,Virginia Avenue,Property,20,2.0000
+B,7,1000,15,Pennsylvania Railroad,Railroad,37,3.7000
+B,7,1000,16,St. James Place,Property,21,2.1000
+B,7,1000,17,Community Chest,Community Chest,20,2.0000
+B,7,1000,18,Tennessee Avenue,Property,34,3.4000
+B,7,1000,19,New York Avenue,Property,19,1.9000
+B,7,1000,20,Free Parking,Free Parking,29,2.9000
+B,7,1000,21,Kentucky Avenue,Property,27,2.7000
+B,7,1000,22,Chance,Chance,11,1.1000
+B,7,1000,23,Indiana Avenue,Property,23,2.3000
+B,7,1000,24,Illinois Avenue,Property,31,3.1000
+B,7,1000,25,B&O Railroad,Railroad,31,3.1000
+B,7,1000,26,Atlantic Avenue,Property,27,2.7000
+B,7,1000,27,Ventnor Avenue,Property,23,2.3000
+B,7,1000,28,Water Works,Utility,35,3.5000
+B,7,1000,29,Marvin Gardens,Property,15,1.5000
+B,7,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,7,1000,31,Pacific Avenue,Property,25,2.5000
+B,7,1000,32,North Carolina Avenue,Property,32,3.2000
+B,7,1000,33,Community Chest,Community Chest,21,2.1000
+B,7,1000,34,Pennsylvania Avenue,Property,29,2.9000
+B,7,1000,35,Short Line,Railroad,19,1.9000
+B,7,1000,36,Chance,Chance,10,1.0000
+B,7,1000,37,Park Place,Property,17,1.7000
+B,7,1000,38,Luxury Tax,Tax,17,1.7000
+B,7,1000,39,Boardwalk,Property,16,1.6000
+B,7,10000,0,GO,GO,279,2.7900
+B,7,10000,1,Mediterranean Avenue,Property,209,2.0900
+B,7,10000,2,Community Chest,Community Chest,180,1.8000
+B,7,10000,3,Baltic Avenue,Property,207,2.0700
+B,7,10000,4,Income Tax,Tax,214,2.1400
+B,7,10000,5,Reading Railroad,Railroad,268,2.6800
+B,7,10000,6,Oriental Avenue,Property,223,2.2300
+B,7,10000,7,Chance,Chance,90,0.9000
+B,7,10000,8,Vermont Avenue,Property,225,2.2500
+B,7,10000,9,Connecticut Avenue,Property,201,2.0100
+B,7,10000,10,Jail / Just Visiting,Jail,1215,12.1500
+B,7,10000,11,St. Charles Place,Property,259,2.5900
+B,7,10000,12,Electric Company,Utility,271,2.7100
+B,7,10000,13,States Avenue,Property,208,2.0800
+B,7,10000,14,Virginia Avenue,Property,226,2.2600
+B,7,10000,15,Pennsylvania Railroad,Railroad,275,2.7500
+B,7,10000,16,St. James Place,Property,264,2.6400
+B,7,10000,17,Community Chest,Community Chest,222,2.2200
+B,7,10000,18,Tennessee Avenue,Property,301,3.0100
+B,7,10000,19,New York Avenue,Property,266,2.6600
+B,7,10000,20,Free Parking,Free Parking,272,2.7200
+B,7,10000,21,Kentucky Avenue,Property,252,2.5200
+B,7,10000,22,Chance,Chance,102,1.0200
+B,7,10000,23,Indiana Avenue,Property,270,2.7000
+B,7,10000,24,Illinois Avenue,Property,293,2.9300
+B,7,10000,25,B&O Railroad,Railroad,298,2.9800
+B,7,10000,26,Atlantic Avenue,Property,265,2.6500
+B,7,10000,27,Ventnor Avenue,Property,250,2.5000
+B,7,10000,28,Water Works,Utility,250,2.5000
+B,7,10000,29,Marvin Gardens,Property,229,2.2900
+B,7,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,7,10000,31,Pacific Avenue,Property,259,2.5900
+B,7,10000,32,North Carolina Avenue,Property,262,2.6200
+B,7,10000,33,Community Chest,Community Chest,202,2.0200
+B,7,10000,34,Pennsylvania Avenue,Property,257,2.5700
+B,7,10000,35,Short Line,Railroad,217,2.1700
+B,7,10000,36,Chance,Chance,87,0.8700
+B,7,10000,37,Park Place,Property,207,2.0700
+B,7,10000,38,Luxury Tax,Tax,198,1.9800
+B,7,10000,39,Boardwalk,Property,227,2.2700
+B,7,100000,0,GO,GO,2918,2.9180
+B,7,100000,1,Mediterranean Avenue,Property,1963,1.9630
+B,7,100000,2,Community Chest,Community Chest,1780,1.7800
+B,7,100000,3,Baltic Avenue,Property,2006,2.0060
+B,7,100000,4,Income Tax,Tax,2173,2.1730
+B,7,100000,5,Reading Railroad,Railroad,2772,2.7720
+B,7,100000,6,Oriental Avenue,Property,2079,2.0790
+B,7,100000,7,Chance,Chance,842,0.8420
+B,7,100000,8,Vermont Avenue,Property,2243,2.2430
+B,7,100000,9,Connecticut Avenue,Property,2171,2.1710
+B,7,100000,10,Jail / Just Visiting,Jail,12550,12.5500
+B,7,100000,11,St. Charles Place,Property,2467,2.4670
+B,7,100000,12,Electric Company,Utility,2504,2.5040
+B,7,100000,13,States Avenue,Property,2119,2.1190
+B,7,100000,14,Virginia Avenue,Property,2364,2.3640
+B,7,100000,15,Pennsylvania Railroad,Railroad,2738,2.7380
+B,7,100000,16,St. James Place,Property,2652,2.6520
+B,7,100000,17,Community Chest,Community Chest,2343,2.3430
+B,7,100000,18,Tennessee Avenue,Property,2804,2.8040
+B,7,100000,19,New York Avenue,Property,2798,2.7980
+B,7,100000,20,Free Parking,Free Parking,2776,2.7760
+B,7,100000,21,Kentucky Avenue,Property,2563,2.5630
+B,7,100000,22,Chance,Chance,1003,1.0030
+B,7,100000,23,Indiana Avenue,Property,2514,2.5140
+B,7,100000,24,Illinois Avenue,Property,3011,3.0110
+B,7,100000,25,B&O Railroad,Railroad,2895,2.8950
+B,7,100000,26,Atlantic Avenue,Property,2513,2.5130
+B,7,100000,27,Ventnor Avenue,Property,2495,2.4950
+B,7,100000,28,Water Works,Utility,2592,2.5920
+B,7,100000,29,Marvin Gardens,Property,2368,2.3680
+B,7,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,7,100000,31,Pacific Avenue,Property,2441,2.4410
+B,7,100000,32,North Carolina Avenue,Property,2537,2.5370
+B,7,100000,33,Community Chest,Community Chest,2191,2.1910
+B,7,100000,34,Pennsylvania Avenue,Property,2452,2.4520
+B,7,100000,35,Short Line,Railroad,2214,2.2140
+B,7,100000,36,Chance,Chance,856,0.8560
+B,7,100000,37,Park Place,Property,1881,1.8810
+B,7,100000,38,Luxury Tax,Tax,1993,1.9930
+B,7,100000,39,Boardwalk,Property,2419,2.4190
+B,7,1000000,0,GO,GO,29120,2.9120
+B,7,1000000,1,Mediterranean Avenue,Property,19338,1.9338
+B,7,1000000,2,Community Chest,Community Chest,18014,1.8014
+B,7,1000000,3,Baltic Avenue,Property,19923,1.9923
+B,7,1000000,4,Income Tax,Tax,21547,2.1547
+B,7,1000000,5,Reading Railroad,Railroad,27150,2.7150
+B,7,1000000,6,Oriental Avenue,Property,21319,2.1319
+B,7,1000000,7,Chance,Chance,8307,0.8307
+B,7,1000000,8,Vermont Avenue,Property,21839,2.1839
+B,7,1000000,9,Connecticut Avenue,Property,21826,2.1826
+B,7,1000000,10,Jail / Just Visiting,Jail,125392,12.5392
+B,7,1000000,11,St. Charles Place,Property,25107,2.5107
+B,7,1000000,12,Electric Company,Utility,24872,2.4872
+B,7,1000000,13,States Avenue,Property,21776,2.1776
+B,7,1000000,14,Virginia Avenue,Property,23407,2.3407
+B,7,1000000,15,Pennsylvania Railroad,Railroad,26569,2.6569
+B,7,1000000,16,St. James Place,Property,26326,2.6326
+B,7,1000000,17,Community Chest,Community Chest,23444,2.3444
+B,7,1000000,18,Tennessee Avenue,Property,27848,2.7848
+B,7,1000000,19,New York Avenue,Property,28632,2.8632
+B,7,1000000,20,Free Parking,Free Parking,27517,2.7517
+B,7,1000000,21,Kentucky Avenue,Property,26376,2.6376
+B,7,1000000,22,Chance,Chance,10510,1.0510
+B,7,1000000,23,Indiana Avenue,Property,25521,2.5521
+B,7,1000000,24,Illinois Avenue,Property,29608,2.9608
+B,7,1000000,25,B&O Railroad,Railroad,28427,2.8427
+B,7,1000000,26,Atlantic Avenue,Property,25290,2.5290
+B,7,1000000,27,Ventnor Avenue,Property,24745,2.4745
+B,7,1000000,28,Water Works,Utility,26072,2.6072
+B,7,1000000,29,Marvin Gardens,Property,23810,2.3810
+B,7,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,7,1000000,31,Pacific Avenue,Property,24978,2.4978
+B,7,1000000,32,North Carolina Avenue,Property,25347,2.5347
+B,7,1000000,33,Community Chest,Community Chest,21571,2.1571
+B,7,1000000,34,Pennsylvania Avenue,Property,24032,2.4032
+B,7,1000000,35,Short Line,Railroad,21947,2.1947
+B,7,1000000,36,Chance,Chance,8418,0.8418
+B,7,1000000,37,Park Place,Property,19615,1.9615
+B,7,1000000,38,Luxury Tax,Tax,20569,2.0569
+B,7,1000000,39,Boardwalk,Property,23891,2.3891
+B,8,1000,0,GO,GO,28,2.8000
+B,8,1000,1,Mediterranean Avenue,Property,9,0.9000
+B,8,1000,2,Community Chest,Community Chest,20,2.0000
+B,8,1000,3,Baltic Avenue,Property,17,1.7000
+B,8,1000,4,Income Tax,Tax,28,2.8000
+B,8,1000,5,Reading Railroad,Railroad,28,2.8000
+B,8,1000,6,Oriental Avenue,Property,21,2.1000
+B,8,1000,7,Chance,Chance,9,0.9000
+B,8,1000,8,Vermont Avenue,Property,14,1.4000
+B,8,1000,9,Connecticut Avenue,Property,19,1.9000
+B,8,1000,10,Jail / Just Visiting,Jail,152,15.2000
+B,8,1000,11,St. Charles Place,Property,20,2.0000
+B,8,1000,12,Electric Company,Utility,23,2.3000
+B,8,1000,13,States Avenue,Property,19,1.9000
+B,8,1000,14,Virginia Avenue,Property,19,1.9000
+B,8,1000,15,Pennsylvania Railroad,Railroad,39,3.9000
+B,8,1000,16,St. James Place,Property,29,2.9000
+B,8,1000,17,Community Chest,Community Chest,26,2.6000
+B,8,1000,18,Tennessee Avenue,Property,24,2.4000
+B,8,1000,19,New York Avenue,Property,30,3.0000
+B,8,1000,20,Free Parking,Free Parking,25,2.5000
+B,8,1000,21,Kentucky Avenue,Property,21,2.1000
+B,8,1000,22,Chance,Chance,13,1.3000
+B,8,1000,23,Indiana Avenue,Property,24,2.4000
+B,8,1000,24,Illinois Avenue,Property,32,3.2000
+B,8,1000,25,B&O Railroad,Railroad,28,2.8000
+B,8,1000,26,Atlantic Avenue,Property,21,2.1000
+B,8,1000,27,Ventnor Avenue,Property,26,2.6000
+B,8,1000,28,Water Works,Utility,22,2.2000
+B,8,1000,29,Marvin Gardens,Property,24,2.4000
+B,8,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,8,1000,31,Pacific Avenue,Property,29,2.9000
+B,8,1000,32,North Carolina Avenue,Property,24,2.4000
+B,8,1000,33,Community Chest,Community Chest,12,1.2000
+B,8,1000,34,Pennsylvania Avenue,Property,20,2.0000
+B,8,1000,35,Short Line,Railroad,21,2.1000
+B,8,1000,36,Chance,Chance,6,0.6000
+B,8,1000,37,Park Place,Property,26,2.6000
+B,8,1000,38,Luxury Tax,Tax,21,2.1000
+B,8,1000,39,Boardwalk,Property,31,3.1000
+B,8,10000,0,GO,GO,288,2.8800
+B,8,10000,1,Mediterranean Avenue,Property,178,1.7800
+B,8,10000,2,Community Chest,Community Chest,174,1.7400
+B,8,10000,3,Baltic Avenue,Property,193,1.9300
+B,8,10000,4,Income Tax,Tax,223,2.2300
+B,8,10000,5,Reading Railroad,Railroad,250,2.5000
+B,8,10000,6,Oriental Avenue,Property,230,2.3000
+B,8,10000,7,Chance,Chance,80,0.8000
+B,8,10000,8,Vermont Avenue,Property,218,2.1800
+B,8,10000,9,Connecticut Avenue,Property,218,2.1800
+B,8,10000,10,Jail / Just Visiting,Jail,1360,13.6000
+B,8,10000,11,St. Charles Place,Property,251,2.5100
+B,8,10000,12,Electric Company,Utility,247,2.4700
+B,8,10000,13,States Avenue,Property,231,2.3100
+B,8,10000,14,Virginia Avenue,Property,235,2.3500
+B,8,10000,15,Pennsylvania Railroad,Railroad,272,2.7200
+B,8,10000,16,St. James Place,Property,267,2.6700
+B,8,10000,17,Community Chest,Community Chest,233,2.3300
+B,8,10000,18,Tennessee Avenue,Property,274,2.7400
+B,8,10000,19,New York Avenue,Property,280,2.8000
+B,8,10000,20,Free Parking,Free Parking,264,2.6400
+B,8,10000,21,Kentucky Avenue,Property,265,2.6500
+B,8,10000,22,Chance,Chance,95,0.9500
+B,8,10000,23,Indiana Avenue,Property,239,2.3900
+B,8,10000,24,Illinois Avenue,Property,288,2.8800
+B,8,10000,25,B&O Railroad,Railroad,295,2.9500
+B,8,10000,26,Atlantic Avenue,Property,232,2.3200
+B,8,10000,27,Ventnor Avenue,Property,256,2.5600
+B,8,10000,28,Water Works,Utility,255,2.5500
+B,8,10000,29,Marvin Gardens,Property,205,2.0500
+B,8,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,8,10000,31,Pacific Avenue,Property,278,2.7800
+B,8,10000,32,North Carolina Avenue,Property,267,2.6700
+B,8,10000,33,Community Chest,Community Chest,193,1.9300
+B,8,10000,34,Pennsylvania Avenue,Property,211,2.1100
+B,8,10000,35,Short Line,Railroad,206,2.0600
+B,8,10000,36,Chance,Chance,72,0.7200
+B,8,10000,37,Park Place,Property,224,2.2400
+B,8,10000,38,Luxury Tax,Tax,218,2.1800
+B,8,10000,39,Boardwalk,Property,235,2.3500
+B,8,100000,0,GO,GO,2884,2.8840
+B,8,100000,1,Mediterranean Avenue,Property,1960,1.9600
+B,8,100000,2,Community Chest,Community Chest,1814,1.8140
+B,8,100000,3,Baltic Avenue,Property,1939,1.9390
+B,8,100000,4,Income Tax,Tax,2165,2.1650
+B,8,100000,5,Reading Railroad,Railroad,2713,2.7130
+B,8,100000,6,Oriental Avenue,Property,2227,2.2270
+B,8,100000,7,Chance,Chance,829,0.8290
+B,8,100000,8,Vermont Avenue,Property,2211,2.2110
+B,8,100000,9,Connecticut Avenue,Property,2131,2.1310
+B,8,100000,10,Jail / Just Visiting,Jail,12430,12.4300
+B,8,100000,11,St. Charles Place,Property,2481,2.4810
+B,8,100000,12,Electric Company,Utility,2533,2.5330
+B,8,100000,13,States Avenue,Property,2226,2.2260
+B,8,100000,14,Virginia Avenue,Property,2330,2.3300
+B,8,100000,15,Pennsylvania Railroad,Railroad,2632,2.6320
+B,8,100000,16,St. James Place,Property,2606,2.6060
+B,8,100000,17,Community Chest,Community Chest,2360,2.3600
+B,8,100000,18,Tennessee Avenue,Property,2813,2.8130
+B,8,100000,19,New York Avenue,Property,2842,2.8420
+B,8,100000,20,Free Parking,Free Parking,2738,2.7380
+B,8,100000,21,Kentucky Avenue,Property,2594,2.5940
+B,8,100000,22,Chance,Chance,1077,1.0770
+B,8,100000,23,Indiana Avenue,Property,2516,2.5160
+B,8,100000,24,Illinois Avenue,Property,2919,2.9190
+B,8,100000,25,B&O Railroad,Railroad,2946,2.9460
+B,8,100000,26,Atlantic Avenue,Property,2439,2.4390
+B,8,100000,27,Ventnor Avenue,Property,2468,2.4680
+B,8,100000,28,Water Works,Utility,2685,2.6850
+B,8,100000,29,Marvin Gardens,Property,2288,2.2880
+B,8,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,8,100000,31,Pacific Avenue,Property,2510,2.5100
+B,8,100000,32,North Carolina Avenue,Property,2559,2.5590
+B,8,100000,33,Community Chest,Community Chest,2159,2.1590
+B,8,100000,34,Pennsylvania Avenue,Property,2439,2.4390
+B,8,100000,35,Short Line,Railroad,2210,2.2100
+B,8,100000,36,Chance,Chance,863,0.8630
+B,8,100000,37,Park Place,Property,1963,1.9630
+B,8,100000,38,Luxury Tax,Tax,2126,2.1260
+B,8,100000,39,Boardwalk,Property,2375,2.3750
+B,8,1000000,0,GO,GO,29117,2.9117
+B,8,1000000,1,Mediterranean Avenue,Property,19252,1.9252
+B,8,1000000,2,Community Chest,Community Chest,17928,1.7928
+B,8,1000000,3,Baltic Avenue,Property,19796,1.9796
+B,8,1000000,4,Income Tax,Tax,21626,2.1626
+B,8,1000000,5,Reading Railroad,Railroad,27246,2.7246
+B,8,1000000,6,Oriental Avenue,Property,21439,2.1439
+B,8,1000000,7,Chance,Chance,8270,0.8270
+B,8,1000000,8,Vermont Avenue,Property,22100,2.2100
+B,8,1000000,9,Connecticut Avenue,Property,21770,2.1770
+B,8,1000000,10,Jail / Just Visiting,Jail,125176,12.5176
+B,8,1000000,11,St. Charles Place,Property,24985,2.4985
+B,8,1000000,12,Electric Company,Utility,25042,2.5042
+B,8,1000000,13,States Avenue,Property,21929,2.1929
+B,8,1000000,14,Virginia Avenue,Property,23579,2.3579
+B,8,1000000,15,Pennsylvania Railroad,Railroad,26601,2.6601
+B,8,1000000,16,St. James Place,Property,26263,2.6263
+B,8,1000000,17,Community Chest,Community Chest,23570,2.3570
+B,8,1000000,18,Tennessee Avenue,Property,27573,2.7573
+B,8,1000000,19,New York Avenue,Property,28615,2.8615
+B,8,1000000,20,Free Parking,Free Parking,27491,2.7491
+B,8,1000000,21,Kentucky Avenue,Property,26004,2.6004
+B,8,1000000,22,Chance,Chance,10624,1.0624
+B,8,1000000,23,Indiana Avenue,Property,25222,2.5222
+B,8,1000000,24,Illinois Avenue,Property,29827,2.9827
+B,8,1000000,25,B&O Railroad,Railroad,28216,2.8216
+B,8,1000000,26,Atlantic Avenue,Property,25257,2.5257
+B,8,1000000,27,Ventnor Avenue,Property,24867,2.4867
+B,8,1000000,28,Water Works,Utility,26112,2.6112
+B,8,1000000,29,Marvin Gardens,Property,23585,2.3585
+B,8,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,8,1000000,31,Pacific Avenue,Property,24728,2.4728
+B,8,1000000,32,North Carolina Avenue,Property,25306,2.5306
+B,8,1000000,33,Community Chest,Community Chest,21663,2.1663
+B,8,1000000,34,Pennsylvania Avenue,Property,23985,2.3985
+B,8,1000000,35,Short Line,Railroad,22319,2.2319
+B,8,1000000,36,Chance,Chance,8484,0.8484
+B,8,1000000,37,Park Place,Property,19604,1.9604
+B,8,1000000,38,Luxury Tax,Tax,20881,2.0881
+B,8,1000000,39,Boardwalk,Property,23948,2.3948
+B,9,1000,0,GO,GO,32,3.2000
+B,9,1000,1,Mediterranean Avenue,Property,20,2.0000
+B,9,1000,2,Community Chest,Community Chest,22,2.2000
+B,9,1000,3,Baltic Avenue,Property,16,1.6000
+B,9,1000,4,Income Tax,Tax,17,1.7000
+B,9,1000,5,Reading Railroad,Railroad,20,2.0000
+B,9,1000,6,Oriental Avenue,Property,30,3.0000
+B,9,1000,7,Chance,Chance,6,0.6000
+B,9,1000,8,Vermont Avenue,Property,24,2.4000
+B,9,1000,9,Connecticut Avenue,Property,30,3.0000
+B,9,1000,10,Jail / Just Visiting,Jail,130,13.0000
+B,9,1000,11,St. Charles Place,Property,17,1.7000
+B,9,1000,12,Electric Company,Utility,33,3.3000
+B,9,1000,13,States Avenue,Property,20,2.0000
+B,9,1000,14,Virginia Avenue,Property,19,1.9000
+B,9,1000,15,Pennsylvania Railroad,Railroad,33,3.3000
+B,9,1000,16,St. James Place,Property,26,2.6000
+B,9,1000,17,Community Chest,Community Chest,19,1.9000
+B,9,1000,18,Tennessee Avenue,Property,27,2.7000
+B,9,1000,19,New York Avenue,Property,28,2.8000
+B,9,1000,20,Free Parking,Free Parking,28,2.8000
+B,9,1000,21,Kentucky Avenue,Property,24,2.4000
+B,9,1000,22,Chance,Chance,10,1.0000
+B,9,1000,23,Indiana Avenue,Property,22,2.2000
+B,9,1000,24,Illinois Avenue,Property,25,2.5000
+B,9,1000,25,B&O Railroad,Railroad,39,3.9000
+B,9,1000,26,Atlantic Avenue,Property,23,2.3000
+B,9,1000,27,Ventnor Avenue,Property,24,2.4000
+B,9,1000,28,Water Works,Utility,17,1.7000
+B,9,1000,29,Marvin Gardens,Property,19,1.9000
+B,9,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,9,1000,31,Pacific Avenue,Property,23,2.3000
+B,9,1000,32,North Carolina Avenue,Property,21,2.1000
+B,9,1000,33,Community Chest,Community Chest,30,3.0000
+B,9,1000,34,Pennsylvania Avenue,Property,25,2.5000
+B,9,1000,35,Short Line,Railroad,27,2.7000
+B,9,1000,36,Chance,Chance,7,0.7000
+B,9,1000,37,Park Place,Property,20,2.0000
+B,9,1000,38,Luxury Tax,Tax,19,1.9000
+B,9,1000,39,Boardwalk,Property,28,2.8000
+B,9,10000,0,GO,GO,305,3.0500
+B,9,10000,1,Mediterranean Avenue,Property,175,1.7500
+B,9,10000,2,Community Chest,Community Chest,185,1.8500
+B,9,10000,3,Baltic Avenue,Property,205,2.0500
+B,9,10000,4,Income Tax,Tax,188,1.8800
+B,9,10000,5,Reading Railroad,Railroad,278,2.7800
+B,9,10000,6,Oriental Avenue,Property,222,2.2200
+B,9,10000,7,Chance,Chance,81,0.8100
+B,9,10000,8,Vermont Avenue,Property,240,2.4000
+B,9,10000,9,Connecticut Avenue,Property,218,2.1800
+B,9,10000,10,Jail / Just Visiting,Jail,1250,12.5000
+B,9,10000,11,St. Charles Place,Property,268,2.6800
+B,9,10000,12,Electric Company,Utility,253,2.5300
+B,9,10000,13,States Avenue,Property,211,2.1100
+B,9,10000,14,Virginia Avenue,Property,229,2.2900
+B,9,10000,15,Pennsylvania Railroad,Railroad,294,2.9400
+B,9,10000,16,St. James Place,Property,277,2.7700
+B,9,10000,17,Community Chest,Community Chest,231,2.3100
+B,9,10000,18,Tennessee Avenue,Property,269,2.6900
+B,9,10000,19,New York Avenue,Property,291,2.9100
+B,9,10000,20,Free Parking,Free Parking,264,2.6400
+B,9,10000,21,Kentucky Avenue,Property,261,2.6100
+B,9,10000,22,Chance,Chance,100,1.0000
+B,9,10000,23,Indiana Avenue,Property,256,2.5600
+B,9,10000,24,Illinois Avenue,Property,296,2.9600
+B,9,10000,25,B&O Railroad,Railroad,284,2.8400
+B,9,10000,26,Atlantic Avenue,Property,264,2.6400
+B,9,10000,27,Ventnor Avenue,Property,268,2.6800
+B,9,10000,28,Water Works,Utility,198,1.9800
+B,9,10000,29,Marvin Gardens,Property,248,2.4800
+B,9,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,9,10000,31,Pacific Avenue,Property,249,2.4900
+B,9,10000,32,North Carolina Avenue,Property,242,2.4200
+B,9,10000,33,Community Chest,Community Chest,220,2.2000
+B,9,10000,34,Pennsylvania Avenue,Property,230,2.3000
+B,9,10000,35,Short Line,Railroad,223,2.2300
+B,9,10000,36,Chance,Chance,77,0.7700
+B,9,10000,37,Park Place,Property,196,1.9600
+B,9,10000,38,Luxury Tax,Tax,183,1.8300
+B,9,10000,39,Boardwalk,Property,271,2.7100
+B,9,100000,0,GO,GO,2921,2.9210
+B,9,100000,1,Mediterranean Avenue,Property,1922,1.9220
+B,9,100000,2,Community Chest,Community Chest,1775,1.7750
+B,9,100000,3,Baltic Avenue,Property,1926,1.9260
+B,9,100000,4,Income Tax,Tax,2131,2.1310
+B,9,100000,5,Reading Railroad,Railroad,2809,2.8090
+B,9,100000,6,Oriental Avenue,Property,2023,2.0230
+B,9,100000,7,Chance,Chance,814,0.8140
+B,9,100000,8,Vermont Avenue,Property,2260,2.2600
+B,9,100000,9,Connecticut Avenue,Property,2152,2.1520
+B,9,100000,10,Jail / Just Visiting,Jail,12695,12.6950
+B,9,100000,11,St. Charles Place,Property,2470,2.4700
+B,9,100000,12,Electric Company,Utility,2538,2.5380
+B,9,100000,13,States Avenue,Property,2175,2.1750
+B,9,100000,14,Virginia Avenue,Property,2375,2.3750
+B,9,100000,15,Pennsylvania Railroad,Railroad,2621,2.6210
+B,9,100000,16,St. James Place,Property,2610,2.6100
+B,9,100000,17,Community Chest,Community Chest,2437,2.4370
+B,9,100000,18,Tennessee Avenue,Property,2690,2.6900
+B,9,100000,19,New York Avenue,Property,2946,2.9460
+B,9,100000,20,Free Parking,Free Parking,2782,2.7820
+B,9,100000,21,Kentucky Avenue,Property,2652,2.6520
+B,9,100000,22,Chance,Chance,1003,1.0030
+B,9,100000,23,Indiana Avenue,Property,2534,2.5340
+B,9,100000,24,Illinois Avenue,Property,3009,3.0090
+B,9,100000,25,B&O Railroad,Railroad,2859,2.8590
+B,9,100000,26,Atlantic Avenue,Property,2526,2.5260
+B,9,100000,27,Ventnor Avenue,Property,2535,2.5350
+B,9,100000,28,Water Works,Utility,2537,2.5370
+B,9,100000,29,Marvin Gardens,Property,2370,2.3700
+B,9,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,9,100000,31,Pacific Avenue,Property,2433,2.4330
+B,9,100000,32,North Carolina Avenue,Property,2460,2.4600
+B,9,100000,33,Community Chest,Community Chest,2186,2.1860
+B,9,100000,34,Pennsylvania Avenue,Property,2346,2.3460
+B,9,100000,35,Short Line,Railroad,2316,2.3160
+B,9,100000,36,Chance,Chance,845,0.8450
+B,9,100000,37,Park Place,Property,1910,1.9100
+B,9,100000,38,Luxury Tax,Tax,2064,2.0640
+B,9,100000,39,Boardwalk,Property,2343,2.3430
+B,9,1000000,0,GO,GO,28980,2.8980
+B,9,1000000,1,Mediterranean Avenue,Property,19309,1.9309
+B,9,1000000,2,Community Chest,Community Chest,18141,1.8141
+B,9,1000000,3,Baltic Avenue,Property,19728,1.9728
+B,9,1000000,4,Income Tax,Tax,21416,2.1416
+B,9,1000000,5,Reading Railroad,Railroad,27325,2.7325
+B,9,1000000,6,Oriental Avenue,Property,21062,2.1062
+B,9,1000000,7,Chance,Chance,8207,0.8207
+B,9,1000000,8,Vermont Avenue,Property,22429,2.2429
+B,9,1000000,9,Connecticut Avenue,Property,21653,2.1653
+B,9,1000000,10,Jail / Just Visiting,Jail,125304,12.5304
+B,9,1000000,11,St. Charles Place,Property,25075,2.5075
+B,9,1000000,12,Electric Company,Utility,24995,2.4995
+B,9,1000000,13,States Avenue,Property,21880,2.1880
+B,9,1000000,14,Virginia Avenue,Property,23639,2.3639
+B,9,1000000,15,Pennsylvania Railroad,Railroad,26399,2.6399
+B,9,1000000,16,St. James Place,Property,25962,2.5962
+B,9,1000000,17,Community Chest,Community Chest,23796,2.3796
+B,9,1000000,18,Tennessee Avenue,Property,27771,2.7771
+B,9,1000000,19,New York Avenue,Property,28934,2.8934
+B,9,1000000,20,Free Parking,Free Parking,27588,2.7588
+B,9,1000000,21,Kentucky Avenue,Property,26155,2.6155
+B,9,1000000,22,Chance,Chance,10402,1.0402
+B,9,1000000,23,Indiana Avenue,Property,25337,2.5337
+B,9,1000000,24,Illinois Avenue,Property,29958,2.9958
+B,9,1000000,25,B&O Railroad,Railroad,28344,2.8344
+B,9,1000000,26,Atlantic Avenue,Property,25085,2.5085
+B,9,1000000,27,Ventnor Avenue,Property,24913,2.4913
+B,9,1000000,28,Water Works,Utility,25961,2.5961
+B,9,1000000,29,Marvin Gardens,Property,23893,2.3893
+B,9,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,9,1000000,31,Pacific Avenue,Property,24755,2.4755
+B,9,1000000,32,North Carolina Avenue,Property,25171,2.5171
+B,9,1000000,33,Community Chest,Community Chest,21539,2.1539
+B,9,1000000,34,Pennsylvania Avenue,Property,23961,2.3961
+B,9,1000000,35,Short Line,Railroad,22243,2.2243
+B,9,1000000,36,Chance,Chance,8528,0.8528
+B,9,1000000,37,Park Place,Property,19601,1.9601
+B,9,1000000,38,Luxury Tax,Tax,20820,2.0820
+B,9,1000000,39,Boardwalk,Property,23741,2.3741
+B,10,1000,0,GO,GO,31,3.1000
+B,10,1000,1,Mediterranean Avenue,Property,22,2.2000
+B,10,1000,2,Community Chest,Community Chest,19,1.9000
+B,10,1000,3,Baltic Avenue,Property,21,2.1000
+B,10,1000,4,Income Tax,Tax,22,2.2000
+B,10,1000,5,Reading Railroad,Railroad,34,3.4000
+B,10,1000,6,Oriental Avenue,Property,28,2.8000
+B,10,1000,7,Chance,Chance,17,1.7000
+B,10,1000,8,Vermont Avenue,Property,19,1.9000
+B,10,1000,9,Connecticut Avenue,Property,18,1.8000
+B,10,1000,10,Jail / Just Visiting,Jail,104,10.4000
+B,10,1000,11,St. Charles Place,Property,26,2.6000
+B,10,1000,12,Electric Company,Utility,33,3.3000
+B,10,1000,13,States Avenue,Property,17,1.7000
+B,10,1000,14,Virginia Avenue,Property,29,2.9000
+B,10,1000,15,Pennsylvania Railroad,Railroad,23,2.3000
+B,10,1000,16,St. James Place,Property,24,2.4000
+B,10,1000,17,Community Chest,Community Chest,21,2.1000
+B,10,1000,18,Tennessee Avenue,Property,21,2.1000
+B,10,1000,19,New York Avenue,Property,26,2.6000
+B,10,1000,20,Free Parking,Free Parking,38,3.8000
+B,10,1000,21,Kentucky Avenue,Property,32,3.2000
+B,10,1000,22,Chance,Chance,6,0.6000
+B,10,1000,23,Indiana Avenue,Property,22,2.2000
+B,10,1000,24,Illinois Avenue,Property,24,2.4000
+B,10,1000,25,B&O Railroad,Railroad,34,3.4000
+B,10,1000,26,Atlantic Avenue,Property,25,2.5000
+B,10,1000,27,Ventnor Avenue,Property,25,2.5000
+B,10,1000,28,Water Works,Utility,14,1.4000
+B,10,1000,29,Marvin Gardens,Property,30,3.0000
+B,10,1000,30,Go to Jail,Go to Jail,0,0.0000
+B,10,1000,31,Pacific Avenue,Property,22,2.2000
+B,10,1000,32,North Carolina Avenue,Property,35,3.5000
+B,10,1000,33,Community Chest,Community Chest,20,2.0000
+B,10,1000,34,Pennsylvania Avenue,Property,27,2.7000
+B,10,1000,35,Short Line,Railroad,22,2.2000
+B,10,1000,36,Chance,Chance,3,0.3000
+B,10,1000,37,Park Place,Property,18,1.8000
+B,10,1000,38,Luxury Tax,Tax,20,2.0000
+B,10,1000,39,Boardwalk,Property,28,2.8000
+B,10,10000,0,GO,GO,291,2.9100
+B,10,10000,1,Mediterranean Avenue,Property,192,1.9200
+B,10,10000,2,Community Chest,Community Chest,188,1.8800
+B,10,10000,3,Baltic Avenue,Property,192,1.9200
+B,10,10000,4,Income Tax,Tax,220,2.2000
+B,10,10000,5,Reading Railroad,Railroad,271,2.7100
+B,10,10000,6,Oriental Avenue,Property,198,1.9800
+B,10,10000,7,Chance,Chance,102,1.0200
+B,10,10000,8,Vermont Avenue,Property,226,2.2600
+B,10,10000,9,Connecticut Avenue,Property,217,2.1700
+B,10,10000,10,Jail / Just Visiting,Jail,1255,12.5500
+B,10,10000,11,St. Charles Place,Property,248,2.4800
+B,10,10000,12,Electric Company,Utility,260,2.6000
+B,10,10000,13,States Avenue,Property,233,2.3300
+B,10,10000,14,Virginia Avenue,Property,215,2.1500
+B,10,10000,15,Pennsylvania Railroad,Railroad,260,2.6000
+B,10,10000,16,St. James Place,Property,252,2.5200
+B,10,10000,17,Community Chest,Community Chest,228,2.2800
+B,10,10000,18,Tennessee Avenue,Property,284,2.8400
+B,10,10000,19,New York Avenue,Property,292,2.9200
+B,10,10000,20,Free Parking,Free Parking,286,2.8600
+B,10,10000,21,Kentucky Avenue,Property,277,2.7700
+B,10,10000,22,Chance,Chance,96,0.9600
+B,10,10000,23,Indiana Avenue,Property,269,2.6900
+B,10,10000,24,Illinois Avenue,Property,287,2.8700
+B,10,10000,25,B&O Railroad,Railroad,282,2.8200
+B,10,10000,26,Atlantic Avenue,Property,236,2.3600
+B,10,10000,27,Ventnor Avenue,Property,255,2.5500
+B,10,10000,28,Water Works,Utility,247,2.4700
+B,10,10000,29,Marvin Gardens,Property,216,2.1600
+B,10,10000,30,Go to Jail,Go to Jail,0,0.0000
+B,10,10000,31,Pacific Avenue,Property,263,2.6300
+B,10,10000,32,North Carolina Avenue,Property,254,2.5400
+B,10,10000,33,Community Chest,Community Chest,241,2.4100
+B,10,10000,34,Pennsylvania Avenue,Property,240,2.4000
+B,10,10000,35,Short Line,Railroad,203,2.0300
+B,10,10000,36,Chance,Chance,84,0.8400
+B,10,10000,37,Park Place,Property,189,1.8900
+B,10,10000,38,Luxury Tax,Tax,220,2.2000
+B,10,10000,39,Boardwalk,Property,231,2.3100
+B,10,100000,0,GO,GO,2880,2.8800
+B,10,100000,1,Mediterranean Avenue,Property,1906,1.9060
+B,10,100000,2,Community Chest,Community Chest,1773,1.7730
+B,10,100000,3,Baltic Avenue,Property,2035,2.0350
+B,10,100000,4,Income Tax,Tax,2190,2.1900
+B,10,100000,5,Reading Railroad,Railroad,2753,2.7530
+B,10,100000,6,Oriental Avenue,Property,2151,2.1510
+B,10,100000,7,Chance,Chance,816,0.8160
+B,10,100000,8,Vermont Avenue,Property,2195,2.1950
+B,10,100000,9,Connecticut Avenue,Property,2116,2.1160
+B,10,100000,10,Jail / Just Visiting,Jail,12459,12.4590
+B,10,100000,11,St. Charles Place,Property,2575,2.5750
+B,10,100000,12,Electric Company,Utility,2548,2.5480
+B,10,100000,13,States Avenue,Property,2201,2.2010
+B,10,100000,14,Virginia Avenue,Property,2257,2.2570
+B,10,100000,15,Pennsylvania Railroad,Railroad,2697,2.6970
+B,10,100000,16,St. James Place,Property,2647,2.6470
+B,10,100000,17,Community Chest,Community Chest,2391,2.3910
+B,10,100000,18,Tennessee Avenue,Property,2731,2.7310
+B,10,100000,19,New York Avenue,Property,2914,2.9140
+B,10,100000,20,Free Parking,Free Parking,2746,2.7460
+B,10,100000,21,Kentucky Avenue,Property,2588,2.5880
+B,10,100000,22,Chance,Chance,1037,1.0370
+B,10,100000,23,Indiana Avenue,Property,2605,2.6050
+B,10,100000,24,Illinois Avenue,Property,3059,3.0590
+B,10,100000,25,B&O Railroad,Railroad,2745,2.7450
+B,10,100000,26,Atlantic Avenue,Property,2462,2.4620
+B,10,100000,27,Ventnor Avenue,Property,2479,2.4790
+B,10,100000,28,Water Works,Utility,2576,2.5760
+B,10,100000,29,Marvin Gardens,Property,2413,2.4130
+B,10,100000,30,Go to Jail,Go to Jail,0,0.0000
+B,10,100000,31,Pacific Avenue,Property,2446,2.4460
+B,10,100000,32,North Carolina Avenue,Property,2545,2.5450
+B,10,100000,33,Community Chest,Community Chest,2176,2.1760
+B,10,100000,34,Pennsylvania Avenue,Property,2417,2.4170
+B,10,100000,35,Short Line,Railroad,2239,2.2390
+B,10,100000,36,Chance,Chance,869,0.8690
+B,10,100000,37,Park Place,Property,1968,1.9680
+B,10,100000,38,Luxury Tax,Tax,2010,2.0100
+B,10,100000,39,Boardwalk,Property,2385,2.3850
+B,10,1000000,0,GO,GO,29126,2.9126
+B,10,1000000,1,Mediterranean Avenue,Property,19377,1.9377
+B,10,1000000,2,Community Chest,Community Chest,18117,1.8117
+B,10,1000000,3,Baltic Avenue,Property,19843,1.9843
+B,10,1000000,4,Income Tax,Tax,21738,2.1738
+B,10,1000000,5,Reading Railroad,Railroad,27394,2.7394
+B,10,1000000,6,Oriental Avenue,Property,21306,2.1306
+B,10,1000000,7,Chance,Chance,8229,0.8229
+B,10,1000000,8,Vermont Avenue,Property,21726,2.1726
+B,10,1000000,9,Connecticut Avenue,Property,21753,2.1753
+B,10,1000000,10,Jail / Just Visiting,Jail,125104,12.5104
+B,10,1000000,11,St. Charles Place,Property,25313,2.5313
+B,10,1000000,12,Electric Company,Utility,24633,2.4633
+B,10,1000000,13,States Avenue,Property,22012,2.2012
+B,10,1000000,14,Virginia Avenue,Property,23386,2.3386
+B,10,1000000,15,Pennsylvania Railroad,Railroad,26729,2.6729
+B,10,1000000,16,St. James Place,Property,26069,2.6069
+B,10,1000000,17,Community Chest,Community Chest,23601,2.3601
+B,10,1000000,18,Tennessee Avenue,Property,27623,2.7623
+B,10,1000000,19,New York Avenue,Property,28763,2.8763
+B,10,1000000,20,Free Parking,Free Parking,27609,2.7609
+B,10,1000000,21,Kentucky Avenue,Property,26253,2.6253
+B,10,1000000,22,Chance,Chance,10500,1.0500
+B,10,1000000,23,Indiana Avenue,Property,25647,2.5647
+B,10,1000000,24,Illinois Avenue,Property,29739,2.9739
+B,10,1000000,25,B&O Railroad,Railroad,28270,2.8270
+B,10,1000000,26,Atlantic Avenue,Property,24939,2.4939
+B,10,1000000,27,Ventnor Avenue,Property,24811,2.4811
+B,10,1000000,28,Water Works,Utility,25954,2.5954
+B,10,1000000,29,Marvin Gardens,Property,23657,2.3657
+B,10,1000000,30,Go to Jail,Go to Jail,0,0.0000
+B,10,1000000,31,Pacific Avenue,Property,24791,2.4791
+B,10,1000000,32,North Carolina Avenue,Property,25318,2.5318
+B,10,1000000,33,Community Chest,Community Chest,21502,2.1502
+B,10,1000000,34,Pennsylvania Avenue,Property,24153,2.4153
+B,10,1000000,35,Short Line,Railroad,22255,2.2255
+B,10,1000000,36,Chance,Chance,8568,0.8568
+B,10,1000000,37,Park Place,Property,19543,1.9543
+B,10,1000000,38,Luxury Tax,Tax,20813,2.0813
+B,10,1000000,39,Boardwalk,Property,23836,2.3836
