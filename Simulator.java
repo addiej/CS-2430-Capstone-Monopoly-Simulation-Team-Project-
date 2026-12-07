@@ -43,8 +43,8 @@ public class Simulator {
 	 */
 
 	public static void main(String[] args) throws IOException {
-
-		Path out = Path.of("output");
+		//changed line so code work with Java 8 in IDE
+		Path out = Paths.get("output");
 		Files.createDirectories(out);
 
 		/*
