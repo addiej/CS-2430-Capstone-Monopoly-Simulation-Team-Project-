@@ -7,7 +7,7 @@ public class Game {
 	/*
 	 * The Game class
 	 *
-	 * Acually handels the movement logic and card interactions of game.
+	 * Acually handles the movement logic and card interactions of game.
 	 *
 	 */
 
