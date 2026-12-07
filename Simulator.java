@@ -184,7 +184,7 @@ public class Simulator {
 
 		summary.close();
 
-		System.out.println(Files.readString(out.resolve("summary.txt")));
+	System.out.println(new String(Files.readAllBytes(out.resolve("summary.txt"))));
 	}
 
 	static Integer[] rankSquares(double[] percentages) {
